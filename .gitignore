@@ -1,0 +1,6 @@
+data/
+*.pkl
+*.mat
+__pycache__/
+.ipynb_checkpoints/
+.vscode/

@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+h5py
+pyarrow
+ruptures
+torch  # pip install torch --index-url https://download.pytorch.org/whl/cpu
