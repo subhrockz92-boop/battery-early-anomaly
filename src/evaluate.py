@@ -32,7 +32,7 @@ LABELS = ROOT / "data" / "processed" / "labels.csv"
 RESULTS = ROOT / "results" / "results.csv"
 
 SPLITS = ["train", "test", "secondary_test"]
-CUTOFFS = [400, 550, 700]   # report several, so conclusions don't hinge on one number
+CUTOFFS = [550, 700]   # report several, so conclusions don't hinge on one number
 MIN_PER_CLASS = 3
 
 
