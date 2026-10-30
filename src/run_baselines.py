@@ -12,6 +12,9 @@ Unsupervised (never see labels):
 Supervised reference (USES labels, so it is NOT our method; it shows the ceiling):
   logreg_SUPERVISED  logistic regression trained on the train cells' short-life labels
 
+Step 6 adds "_dq" versions of isolation_forest, lof, mahalanobis and logreg that use only the five
+delta-Q(V) degradation features (start-of-life features like IR at cycle 2 and charge time dropped).
+
 Every fitted model (scaler included) is fit on TRAIN cells only, then scores all cells.
 
 Run from the project root:
@@ -78,6 +81,16 @@ def logreg_supervised(tr, al, y):
     return m.predict_proba(Xal)[:, 1]
 
 
+# Step 6: degradation-only versions. These use just the delta-Q(V) features, which describe how the
+# cell is CHANGING. The start-of-life features (IR at cycle 2, charge time, initial capacity) are
+# dropped because they describe the cell's starting state / batch, not its degradation.
+DQ_COLS = ["dq_logvar", "dq_logmin", "dq_mean", "dq_skew", "dq_kurt"]
+
+
+def _dq_only(model):
+    return lambda tr, al, y: model(tr[DQ_COLS], al[DQ_COLS], y)
+
+
 MODELS = {
     "capacity_slope": capacity_slope,
     "dq_logvar": dq_logvar,
@@ -85,6 +98,10 @@ MODELS = {
     "lof": lof,
     "mahalanobis": mahalanobis,
     "logreg_SUPERVISED": logreg_supervised,
+    "isolation_forest_dq": _dq_only(isolation_forest),
+    "lof_dq": _dq_only(lof),
+    "mahalanobis_dq": _dq_only(mahalanobis),
+    "logreg_SUPERVISED_dq": _dq_only(logreg_supervised),
 }
 
 
