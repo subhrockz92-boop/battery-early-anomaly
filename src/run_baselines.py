@@ -1,0 +1,149 @@
+"""Step 4: run the baseline models for every N and grade them all the same way.
+
+Every model gives each cell a score (HIGHER = more likely to die early).
+
+Unsupervised (never see labels):
+  capacity_slope     how fast capacity is fading over cycles 2..N (score = -slope)
+  dq_logvar          Severson's strongest single feature, used directly as the score
+  isolation_forest   flags cells that are unusual across all 15 features
+  lof                Local Outlier Factor: unusual compared with nearby cells
+  mahalanobis        distance from the "average" training cell
+
+Supervised reference (USES labels, so it is NOT our method; it shows the ceiling):
+  logreg_SUPERVISED  logistic regression trained on the train cells' short-life labels
+
+Every fitted model (scaler included) is fit on TRAIN cells only, then scores all cells.
+
+Run from the project root:
+    python src/run_baselines.py
+Outputs:
+    results/results.csv   every metric for every model / N / split / cutoff (rewritten each run)
+    results/auc_vs_n.png  the main figure
+"""
+from pathlib import Path
+
+import matplotlib
+import numpy as np
+import pandas as pd
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from sklearn.covariance import LedoitWolf
+from sklearn.ensemble import IsolationForest
+from sklearn.linear_model import LogisticRegression
+from sklearn.neighbors import LocalOutlierFactor
+from sklearn.preprocessing import StandardScaler
+
+from evaluate import RESULTS, evaluate_all, load_labels, log_result
+
+ROOT = Path(__file__).resolve().parents[1]
+FEATURES = ROOT / "data" / "processed" / "features.csv"
+FIGURE = ROOT / "results" / "auc_vs_n.png"
+
+
+# ---- models: each takes (train features, all features, train labels) and returns scores for all cells
+def capacity_slope(tr, al, y):
+    return -al["qd_slope"].to_numpy()
+
+
+def dq_logvar(tr, al, y):
+    return al["dq_logvar"].to_numpy()
+
+
+def _scaled(tr, al):
+    sc = StandardScaler().fit(tr)
+    return sc.transform(tr), sc.transform(al)
+
+
+def isolation_forest(tr, al, y):
+    Xtr, Xal = _scaled(tr, al)
+    m = IsolationForest(n_estimators=500, random_state=0).fit(Xtr)
+    return -m.score_samples(Xal)
+
+
+def lof(tr, al, y):
+    Xtr, Xal = _scaled(tr, al)
+    m = LocalOutlierFactor(n_neighbors=10, novelty=True).fit(Xtr)
+    return -m.score_samples(Xal)
+
+
+def mahalanobis(tr, al, y):
+    Xtr, Xal = _scaled(tr, al)
+    return LedoitWolf().fit(Xtr).mahalanobis(Xal)   # shrinkage: only 41 cells for 15 features
+
+
+def logreg_supervised(tr, al, y):
+    Xtr, Xal = _scaled(tr, al)
+    m = LogisticRegression(C=0.5, max_iter=5000).fit(Xtr, y)
+    return m.predict_proba(Xal)[:, 1]
+
+
+MODELS = {
+    "capacity_slope": capacity_slope,
+    "dq_logvar": dq_logvar,
+    "isolation_forest": isolation_forest,
+    "lof": lof,
+    "mahalanobis": mahalanobis,
+    "logreg_SUPERVISED": logreg_supervised,
+}
+
+
+def main():
+    feats = pd.read_csv(FEATURES)
+    labels = load_labels().set_index("cell_id")
+    cols = [c for c in feats.columns if c not in ("cell_id", "N")]
+    train_ids = labels.index[labels["split"] == "train"]
+    y_train = (labels.loc[train_ids, "cycle_life"] < 550).astype(int).to_numpy()
+
+    if RESULTS.exists():
+        RESULTS.unlink()   # start fresh so reruns don't duplicate rows
+
+    for N in sorted(feats["N"].unique()):
+        df = feats[feats["N"] == N].set_index("cell_id").loc[labels.index, cols]
+        tr = df.loc[train_ids]
+        for name, fn in MODELS.items():
+            scores = pd.Series(fn(tr, df, y_train), index=df.index)
+            log_result(name, N, evaluate_all(scores))
+        print(f"N = {N:3d}: all models done")
+
+    r = pd.read_csv(RESULTS)
+    order = list(MODELS)
+
+    def table(split, cutoff, metric):
+        t = r[(r.split == split) & (r.cutoff == cutoff)].pivot(index="model", columns="N", values=metric)
+        return t.loc[order].round(2)
+
+    print("\nTest set, ROC-AUC at cutoff 550 (0.5 = random, 1.0 = perfect):")
+    print(table("test", 550, "auc").to_string())
+    print("\nTest set, rank correlation with lifetime (0 = none, 1 = perfect order):")
+    print(table("test", 550, "rank_corr").to_string())
+    print("\nSecondary test set (batch 3), rank correlation:")
+    print(table("secondary_test", 550, "rank_corr").to_string())
+    print("\nNote: train-set numbers for fitted models are optimistic (they were fit on those cells); "
+          "judge models on test and secondary_test.")
+
+    # ---- figure
+    fig, axes = plt.subplots(1, 2, figsize=(13, 4.8))
+    for name in order:
+        t = r[(r.model == name) & (r.split == "test") & (r.cutoff == 550)].sort_values("N")
+        style = "--" if "SUPERVISED" in name else "-"
+        axes[0].plot(t.N, t.auc, style, marker="o", label=name)
+        axes[0].fill_between(t.N, t.auc_lo, t.auc_hi, alpha=0.08)
+        s = r[(r.model == name) & (r.split == "secondary_test") & (r.cutoff == 550)].sort_values("N")
+        axes[1].plot(s.N, s.rank_corr, style, marker="o", label=name)
+    axes[0].axhline(0.5, color="grey", lw=0.8, ls=":")
+    axes[0].axhline(0.8, color="grey", lw=0.8, ls="--")
+    axes[0].set(title="Test set: ROC-AUC (short life < 550 cycles)", xlabel="Cycles used (N)",
+                ylabel="ROC-AUC", ylim=(0.2, 1.02))
+    axes[1].axhline(0, color="grey", lw=0.8, ls=":")
+    axes[1].set(title="Secondary test (batch 3): rank correlation with lifetime",
+                xlabel="Cycles used (N)", ylabel="Spearman rank correlation", ylim=(-0.6, 1.02))
+    axes[0].legend(fontsize=8, loc="lower right")
+    fig.tight_layout()
+    FIGURE.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(FIGURE, dpi=150)
+    print(f"\nSaved {RESULTS}\nSaved {FIGURE}")
+
+
+if __name__ == "__main__":
+    main()
