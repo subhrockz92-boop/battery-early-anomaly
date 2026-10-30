@@ -130,32 +130,35 @@ def main():
         t = r[(r.split == split) & (r.cutoff == cutoff)].pivot(index="model", columns="N", values=metric)
         return t.loc[order].round(2)
 
-    print("\nTest set, ROC-AUC at cutoff 550 (0.5 = random, 1.0 = perfect):")
+    print("\n=== MAIN (batch-safe) METRICS ===")
+    print("\n1. Test set: within-batch rank correlation (0 = none, 1 = perfect order):")
+    print(table("test", 550, "rank_corr_within").to_string())
+    print("\n2. Batch 3: within-batch rank correlation:")
+    print(table("secondary_test", 550, "rank_corr_within").to_string())
+    print("\n3. Test set: ROC-AUC for 'bottom 25% of its own batch' (0.5 = random, 1.0 = perfect):")
+    print(table("test", 550, "auc_rel").to_string())
+    print("\n4. Batch 3: ROC-AUC for 'bottom 25% of its own batch':")
+    print(table("secondary_test", 550, "auc_rel").to_string())
+    print("\n=== OLD METRIC (confounded with batch on the test set; reference only) ===")
+    print("Test set, ROC-AUC at cutoff 550:")
     print(table("test", 550, "auc").to_string())
-    print("\nTest set, rank correlation with lifetime (0 = none, 1 = perfect order):")
-    print(table("test", 550, "rank_corr").to_string())
-    print("\nSecondary test set (batch 3), rank correlation:")
-    print(table("secondary_test", 550, "rank_corr").to_string())
     print("\nNote: train-set numbers for fitted models are optimistic (they were fit on those cells); "
           "judge models on test and secondary_test.")
 
-    # ---- figure
+    # ---- figure: batch-safe AUC with 95% CIs, test set and batch 3
     fig, axes = plt.subplots(1, 2, figsize=(13, 4.8))
     for name in order:
-        t = r[(r.model == name) & (r.split == "test") & (r.cutoff == 550)].sort_values("N")
         style = "--" if "SUPERVISED" in name else "-"
-        axes[0].plot(t.N, t.auc, style, marker="o", label=name)
-        axes[0].fill_between(t.N, t.auc_lo, t.auc_hi, alpha=0.08)
-        s = r[(r.model == name) & (r.split == "secondary_test") & (r.cutoff == 550)].sort_values("N")
-        axes[1].plot(s.N, s.rank_corr, style, marker="o", label=name)
-    axes[0].axhline(0.5, color="grey", lw=0.8, ls=":")
-    axes[0].axhline(0.8, color="grey", lw=0.8, ls="--")
-    axes[0].set(title="Test set: ROC-AUC (short life < 550 cycles)", xlabel="Cycles used (N)",
-                ylabel="ROC-AUC", ylim=(0.2, 1.02))
-    axes[1].axhline(0, color="grey", lw=0.8, ls=":")
-    axes[1].set(title="Secondary test (batch 3): rank correlation with lifetime",
-                xlabel="Cycles used (N)", ylabel="Spearman rank correlation", ylim=(-0.6, 1.02))
-    axes[0].legend(fontsize=8, loc="lower right")
+        for ax, split in zip(axes, ["test", "secondary_test"]):
+            t = r[(r.model == name) & (r.split == split) & (r.cutoff == 550)].sort_values("N")
+            ax.plot(t.N, t.auc_rel, style, marker="o", label=name)
+            ax.fill_between(t.N, t.auc_rel_lo, t.auc_rel_hi, alpha=0.06)
+    for ax, title in zip(axes, ["Test set (batches 1 + 2)", "Secondary test (batch 3)"]):
+        ax.axhline(0.5, color="grey", lw=0.8, ls=":")
+        ax.axhline(0.8, color="grey", lw=0.8, ls="--")
+        ax.set(title=f"{title}: AUC, bottom 25% of own batch", xlabel="Cycles used (N)",
+               ylabel="ROC-AUC", ylim=(0.0, 1.02))
+    axes[0].legend(fontsize=7, loc="lower right")
     fig.tight_layout()
     FIGURE.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(FIGURE, dpi=150)
