@@ -1,4 +1,8 @@
-"""Step 13: are the differences between models real? Paired bootstrap tests against dq_logvar.
+"""Steps 13 and 14: are the differences between models real? Paired bootstrap tests.
+
+Part 1 (Step 13): every method against the Severson drift formula, dq_logvar.
+Part 2 (Step 14): OUR TRAINED MODEL, the PCA drift detector (pca_drift, Step 11), against every
+                  other method, including the formula. Positive Delta = our model is better.
 
 The confidence interval of ONE model's AUC is wide (about +-0.15), but two models scored on the
 SAME cells are strongly correlated, so their DIFFERENCE can be estimated much more precisely.
@@ -16,13 +20,19 @@ Note: logreg_SUPERVISED is trained on the old 550-cycle label, as in Step 4.
 
 Run from the project root:
     python src/compare.py
-Output:
-    results/comparisons.csv
+Outputs:
+    results/comparisons.csv            Part 1
+    results/comparisons_pca_drift.csv  Part 2
+    results/pca_drift_vs_baselines.png Part 2 as a figure (N = 40 and 60)
 """
 from pathlib import Path
 
+import matplotlib
 import numpy as np
 import pandas as pd
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
 from scipy.stats import rankdata, spearmanr
 from sklearn.decomposition import PCA
 from sklearn.linear_model import LogisticRegression
@@ -34,10 +44,15 @@ from trajectory import CURVES, logvar_per_cycle, scores_at
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results" / "comparisons.csv"
+OUT2 = ROOT / "results" / "comparisons_pca_drift.csv"
+FIGURE = ROOT / "results" / "pca_drift_vs_baselines.png"
 NS = [20, 40, 60, 100]
 BASE = "dq_logvar"
-COMPARE = ["pc3_signed", "pca_lr_SUPERVISED", "dq_logvar_smooth",
+COMPARE = ["pca_drift", "pc3_signed", "pca_lr_SUPERVISED", "dq_logvar_smooth",
            "logreg_SUPERVISED", "isolation_forest", "capacity_slope"]
+OURS = "pca_drift"
+VERSUS = ["dq_logvar", "dq_logvar_smooth", "pca_lr_SUPERVISED", "logreg_SUPERVISED",
+          "isolation_forest", "lof", "mahalanobis", "capacity_slope"]
 SPLITS = {"test": "Test set", "secondary_test": "Batch 3"}
 N_BOOT = 2000
 REF, K = 10, 5
@@ -123,9 +138,11 @@ def all_scores(labels):
         df = feats[feats["N"] == N].set_index("cell_id").loc[ids, cols]
         tr = df.loc[train_ids]
         s = {name: pd.Series(MODELS[name](tr, df, y550), index=ids)
-             for name in [BASE, "logreg_SUPERVISED", "isolation_forest", "capacity_slope"]}
+             for name in [BASE, "logreg_SUPERVISED", "isolation_forest", "lof", "mahalanobis",
+                          "capacity_slope"]}
         s["dq_logvar_smooth"] = pd.Series(scores_at(lv, N)["dq_logvar_smooth"], index=cid)
         z = dQ[:, N - 1, :] @ W.T
+        s["pca_drift"] = pd.Series(np.log10(np.linalg.norm(z, axis=1) + 1e-12), index=cid)
         s["pc3_signed"] = pd.Series(z[:, 2] * sign_on_train(z[:, 2]), index=cid)
         sc = StandardScaler().fit(z[train])
         m = LogisticRegression(C=1.0, class_weight="balanced", max_iter=5000).fit(sc.transform(z[train]), y_rel)
@@ -134,37 +151,85 @@ def all_scores(labels):
     return out
 
 
-def main():
-    labels = load_labels()
-    scores = all_scores(labels)
-    rng = np.random.default_rng(0)
-
+def run_table(scores, labels, reference, others, rng, ours_first):
+    """Paired tests of `others` against `reference`. ours_first: Delta = AUC(reference) - AUC(other)."""
     rows = []
     for split in SPLITS:
         d = labels[labels["split"] == split]
         y, batch, ids = d["short_rel"].to_numpy(), d["batch"].to_numpy(), d["cell_id"]
         for N in NS:
-            base = scores[N][BASE].loc[ids].to_numpy()
-            for name in COMPARE:
-                delta, lo, hi, p = paired_test(scores[N][name].loc[ids].to_numpy(), base, y, batch, rng)
+            ref = scores[N][reference].loc[ids].to_numpy()
+            for name in others:
+                other = scores[N][name].loc[ids].to_numpy()
+                a, b = (ref, other) if ours_first else (other, ref)
+                delta, lo, hi, p = paired_test(a, b, y, batch, rng)
                 rows.append({"split": split, "model": name, "N": N, "delta": delta,
                              "lo": lo, "hi": hi, "p": p})
-        print(f"{SPLITS[split]}: done")
-
     res = pd.DataFrame(rows)
     res["p_holm"] = res.groupby("split")["p"].transform(holm)
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    res.to_csv(OUT, index=False)
+    return res
 
+
+def print_table(res, order, title):
     for split, name in SPLITS.items():
         t = res[res.split == split].copy()
         t["cell"] = (t.delta.map("{:+.2f}".format) + " [" + t.lo.map("{:+.2f}".format) + ", "
                      + t.hi.map("{:+.2f}".format) + "]" + np.where(t.p_holm < 0.05, " *", "  "))
-        print(f"\n{name}: AUC(model) - AUC({BASE}), 95% interval   (* = significant after Holm correction)")
-        print(t.pivot(index="model", columns="N", values="cell").reindex(COMPARE).to_string())
-        print("   raw p-values:")
-        print(t.pivot(index="model", columns="N", values="p").reindex(COMPARE).round(3).to_string())
-    print(f"\nSaved {OUT}")
+        print(f"\n{name}: {title}, 95% interval   (* = significant after Holm correction)")
+        print(t.pivot(index="model", columns="N", values="cell").reindex(order).to_string())
+        print("   Holm-corrected p-values:")
+        print(t.pivot(index="model", columns="N", values="p_holm").reindex(order).round(3).to_string())
+
+
+def main():
+    labels = load_labels()
+    scores = all_scores(labels)
+    rng = np.random.default_rng(0)
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+
+    print("=" * 30, "PART 1: every method vs the drift formula (dq_logvar)", "=" * 30)
+    res1 = run_table(scores, labels, BASE, COMPARE, rng, ours_first=False)
+    res1.to_csv(OUT, index=False)
+    print_table(res1, COMPARE, f"AUC(model) - AUC({BASE})")
+
+    print("\n" + "=" * 30, f"PART 2: OUR MODEL ({OURS}) vs every other method", "=" * 30)
+    res2 = run_table(scores, labels, OURS, VERSUS, rng, ours_first=True)
+    res2.to_csv(OUT2, index=False)
+    print_table(res2, VERSUS, f"AUC({OURS}) - AUC(model)   [positive = our model is better]")
+
+    # also print our model's own AUCs, so the table has absolute numbers too
+    print(f"\n{OURS}: batch-safe AUC on its own")
+    own = []
+    for split, name in SPLITS.items():
+        d = labels[labels["split"] == split]
+        y, batch, ids = d["short_rel"].to_numpy(), d["batch"].to_numpy(), d["cell_id"]
+        own.append({"split": name, **{f"N={N}": round(auc_within(y, scores[N][OURS].loc[ids].to_numpy(), batch), 2)
+                                       for N in NS}})
+    print(pd.DataFrame(own).set_index("split").to_string())
+
+    # ---- forest plot of Part 2
+    fig, axes = plt.subplots(1, 2, figsize=(13, 5), sharey=True)
+    ypos = np.arange(len(VERSUS))[::-1]
+    for ax, (split, name) in zip(axes, SPLITS.items()):
+        for N, off, color in [(40, 0.15, "#1f77b4"), (60, -0.15, "#ff7f0e")]:
+            t = res2[(res2.split == split) & (res2.N == N)].set_index("model").loc[VERSUS]
+            ax.errorbar(t.delta, ypos + off, xerr=[t.delta - t.lo, t.hi - t.delta], fmt="o",
+                        color=color, capsize=3, label=f"N = {N}")
+            for yy, (_, row) in zip(ypos + off, t.iterrows()):
+                if row.p_holm < 0.05:
+                    ax.text(row.hi + 0.02, yy, "*", va="center", fontsize=14, color=color)
+        ax.axvline(0, color="grey", lw=1)
+        t_all = res2[(res2.split == split) & res2.N.isin([40, 60])]
+        ax.set_xlim(min(-0.1, t_all.lo.min() - 0.05), t_all.hi.max() + 0.12)
+        ax.set(title=f"{name}: AUC({OURS}) - AUC(other)\nright of 0 = our model better",
+               xlabel="Difference in batch-safe AUC (95% interval)")
+    axes[0].set_yticks(ypos)
+    axes[0].set_yticklabels(VERSUS)
+    handles, labs = axes[0].get_legend_handles_labels()
+    fig.legend(handles, labs, loc="lower center", ncol=2, frameon=False)
+    fig.tight_layout(rect=[0, 0.06, 1, 1])
+    fig.savefig(FIGURE, dpi=150)
+    print(f"\nSaved {OUT}\nSaved {OUT2}\nSaved {FIGURE}")
 
 
 if __name__ == "__main__":
