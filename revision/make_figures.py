@@ -228,6 +228,34 @@ def fig_e1(png=None):
     save(fig, "fig_e1_confound", [csv], png)
 
 
+# ------------------------------------------------------------------ E9 figure: distance from the centre (R18)
+def fig_e9(png=None):
+    csv = "E9_distance"
+    df = load(csv)
+    d = df[df.metric == "distance"].copy()
+    d["short"] = d.notes.str.contains("short_rel=1")
+    fig, axes = plt.subplots(1, 2, figsize=(COL_W, 2.4), sharey=True)
+    rng = np.random.default_rng(2027)
+    for ax, sp in zip(axes, ["test", "validation"]):
+        for i, N in enumerate([40, 60, 100]):
+            for j, (short, c, mk) in enumerate([(True, SLOT[1], "s"), (False, SLOT[0], "o")]):
+                v = d[(d.split == sp) & (d.N == N) & (d.short == short)].value.to_numpy()
+                x = i + (j - 0.5) * 0.36
+                ax.boxplot(v, positions=[x], widths=0.28, showfliers=False, patch_artist=True,
+                           boxprops=dict(facecolor="none", edgecolor=INK2, lw=0.6), medianprops=dict(color=INK, lw=1.0),
+                           whiskerprops=dict(color=INK2, lw=0.6), capprops=dict(color=INK2, lw=0.6))
+                ax.scatter(x + rng.uniform(-0.08, 0.08, len(v)), v, s=7, color=c, marker=mk, alpha=0.75, lw=0,
+                           zorder=3, label=("Short-lived" if short else "Other cells") if i == 0 else None)
+        ax.set_yscale("log")
+        ax.set_xticks(range(3), ["40", "60", "100"])
+        ax.set(title=names.SPLIT_LONG[sp].replace("--", "\u2013"), xlabel="Cycles used, $N$")
+    axes[0].set_ylabel("Distance from training centre\n(training SDs, log scale)")
+    h, lab = axes[0].get_legend_handles_labels()
+    fig.legend(h, lab, loc="lower center", ncol=2, bbox_to_anchor=(0.5, -0.1), markerscale=1.6)
+    fig.tight_layout(w_pad=0.5)
+    save(fig, "fig_e9_distance", [csv], png)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--png", help="also write PNG previews to this directory")
@@ -235,7 +263,7 @@ def main():
     if a.png:
         Path(a.png).mkdir(parents=True, exist_ok=True)
     setup()
-    for f in [fig2, fig3, fig4, fig5, fig6, fig_e1]:
+    for f in [fig2, fig3, fig4, fig5, fig6, fig_e1, fig_e9]:
         f(a.png)
 
 
