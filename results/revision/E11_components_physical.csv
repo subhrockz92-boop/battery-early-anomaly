@@ -1,0 +1,36 @@
+experiment,method,input,dataset,split,N,metric,value,ci_low,ci_high,p_holm,notes,p_raw,family,versus,key
+E11_components_physical,pca_z1,cap_loss,severson,train,,spearman_pooled,-0.9441135667485931,,,,"main W; training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); cap_loss in Ah; PC sign is arbitrary",,,,main W
+E11_components_physical,pca_z1,cap_loss,severson,train,,spearman_within_cell_median,-0.9924764374202576,,,,"main W; training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); cap_loss in Ah; PC sign is arbitrary; median over 41 cells of the per-cell rho over cycles",,,,main W
+E11_components_physical,pca_z1,cap_loss,severson,train,,spearman_within_cell_q1,-0.9959501172984317,,,,,,,,main W
+E11_components_physical,pca_z1,cap_loss,severson,train,,spearman_within_cell_q3,-0.9790920689797095,,,,,,,,main W
+E11_components_physical,pca_z1,peak_shift_mV,severson,train,,spearman_pooled,0.6420741697231421,,,,"main W; training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); peak_shift_mV in mV; PC sign is arbitrary",,,,main W
+E11_components_physical,pca_z1,peak_shift_mV,severson,train,,spearman_within_cell_median,0.7143021772235255,,,,"main W; training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); peak_shift_mV in mV; PC sign is arbitrary; median over 41 cells of the per-cell rho over cycles",,,,main W
+E11_components_physical,pca_z1,peak_shift_mV,severson,train,,spearman_within_cell_q1,0.6100917808782977,,,,,,,,main W
+E11_components_physical,pca_z1,peak_shift_mV,severson,train,,spearman_within_cell_q3,0.845658835546476,,,,,,,,main W
+E11_components_physical,pca_z2,cap_loss,severson,train,,spearman_pooled,-0.801646597408704,,,,"main W; training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); cap_loss in Ah; PC sign is arbitrary",,,,main W
+E11_components_physical,pca_z2,cap_loss,severson,train,,spearman_within_cell_median,-0.9360579495410956,,,,"main W; training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); cap_loss in Ah; PC sign is arbitrary; median over 41 cells of the per-cell rho over cycles",,,,main W
+E11_components_physical,pca_z2,cap_loss,severson,train,,spearman_within_cell_q1,-0.9539202370663045,,,,,,,,main W
+E11_components_physical,pca_z2,cap_loss,severson,train,,spearman_within_cell_q3,-0.8747005803185579,,,,,,,,main W
+E11_components_physical,pca_z2,peak_shift_mV,severson,train,,spearman_pooled,0.7112139212940172,,,,"main W; training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); peak_shift_mV in mV; PC sign is arbitrary",,,,main W
+E11_components_physical,pca_z2,peak_shift_mV,severson,train,,spearman_within_cell_median,0.7914968926204881,,,,"main W; training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); peak_shift_mV in mV; PC sign is arbitrary; median over 41 cells of the per-cell rho over cycles",,,,main W
+E11_components_physical,pca_z2,peak_shift_mV,severson,train,,spearman_within_cell_q1,0.6689961723669589,,,,,,,,main W
+E11_components_physical,pca_z2,peak_shift_mV,severson,train,,spearman_within_cell_q3,0.8869160801745072,,,,,,,,main W
+E11_components_physical,pca_z1,cap_loss,severson,train,,spearman_pooled,-0.9314685773566241,,,,"W after cleaning (D4b); training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); cap_loss in Ah; PC sign is arbitrary",,,,W after cleaning (D4b)
+E11_components_physical,pca_z1,cap_loss,severson,train,,spearman_within_cell_median,-0.9888052022883482,,,,"W after cleaning (D4b); training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); cap_loss in Ah; PC sign is arbitrary; median over 41 cells of the per-cell rho over cycles",,,,W after cleaning (D4b)
+E11_components_physical,pca_z1,cap_loss,severson,train,,spearman_within_cell_q1,-0.993546528377989,,,,,,,,W after cleaning (D4b)
+E11_components_physical,pca_z1,cap_loss,severson,train,,spearman_within_cell_q3,-0.9747952422109725,,,,,,,,W after cleaning (D4b)
+E11_components_physical,pca_z1,peak_shift_mV,severson,train,,spearman_pooled,0.6533353597685805,,,,"W after cleaning (D4b); training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); peak_shift_mV in mV; PC sign is arbitrary",,,,W after cleaning (D4b)
+E11_components_physical,pca_z1,peak_shift_mV,severson,train,,spearman_within_cell_median,0.7293493023830101,,,,"W after cleaning (D4b); training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); peak_shift_mV in mV; PC sign is arbitrary; median over 41 cells of the per-cell rho over cycles",,,,W after cleaning (D4b)
+E11_components_physical,pca_z1,peak_shift_mV,severson,train,,spearman_within_cell_q1,0.6287772152940692,,,,,,,,W after cleaning (D4b)
+E11_components_physical,pca_z1,peak_shift_mV,severson,train,,spearman_within_cell_q3,0.8501532175689481,,,,,,,,W after cleaning (D4b)
+E11_components_physical,pca_z2,cap_loss,severson,train,,spearman_pooled,0.09971427262607435,,,,"W after cleaning (D4b); training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); cap_loss in Ah; PC sign is arbitrary",,,,W after cleaning (D4b)
+E11_components_physical,pca_z2,cap_loss,severson,train,,spearman_within_cell_median,-0.17352740892066737,,,,"W after cleaning (D4b); training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); cap_loss in Ah; PC sign is arbitrary; median over 41 cells of the per-cell rho over cycles",,,,W after cleaning (D4b)
+E11_components_physical,pca_z2,cap_loss,severson,train,,spearman_within_cell_q1,-0.4839135856878689,,,,,,,,W after cleaning (D4b)
+E11_components_physical,pca_z2,cap_loss,severson,train,,spearman_within_cell_q3,0.3290365065645964,,,,,,,,W after cleaning (D4b)
+E11_components_physical,pca_z2,peak_shift_mV,severson,train,,spearman_pooled,0.2552351762599167,,,,"W after cleaning (D4b); training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); peak_shift_mV in mV; PC sign is arbitrary",,,,W after cleaning (D4b)
+E11_components_physical,pca_z2,peak_shift_mV,severson,train,,spearman_within_cell_median,0.4006667489813557,,,,"W after cleaning (D4b); training cells, cycles 11-100, 3687 cell-cycles (3 corrupt excluded); peak_shift_mV in mV; PC sign is arbitrary; median over 41 cells of the per-cell rho over cycles",,,,W after cleaning (D4b)
+E11_components_physical,pca_z2,peak_shift_mV,severson,train,,spearman_within_cell_q1,0.028983002016709877,,,,,,,,W after cleaning (D4b)
+E11_components_physical,pca_z2,peak_shift_mV,severson,train,,spearman_within_cell_q3,0.6394122731201383,,,,,,,,W after cleaning (D4b)
+E11_components_physical,peak,V,severson,train,,median_peak_voltage_cycle10,3.1499535606599545,,,,median dQ/dV peak voltage at cycle 10 (training cells),,,,
+E11_components_physical,peak,mV,severson,train,,median_peak_shift_cycle100_mV,-3.7266658130667984,,,,,,,,
+E11_components_physical,capacity,Ah,severson,train,,median_cap_loss_cycle100_Ah,0.008919715881347656,,,,,,,,

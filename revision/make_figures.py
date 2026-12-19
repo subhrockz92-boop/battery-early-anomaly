@@ -256,6 +256,28 @@ def fig_e9(png=None):
     save(fig, "fig_e9_distance", [csv], png)
 
 
+# ------------------------------------------------------------------ E11 figure: PC amounts vs physical quantities
+def fig_e11(png=None):
+    P = pd.read_csv(OUTDIR / "E11_points.csv")
+    reg = load("E11_components_physical")
+    fig, axes = plt.subplots(1, 2, figsize=(COL_W, 2.2))
+    for ax, z, q, xl, (tx, ty, ha, va) in [
+            (axes[0], "z1", "cap_loss", "Capacity loss\nsince cycle 10 (mAh)", (0.04, 0.04, "left", "bottom")),
+            (axes[1], "z2", "peak_shift_mV", "dQ/dV peak shift\nsince cycle 10 (mV)", (0.97, 0.04, "right", "bottom"))]:
+        x = P[q] * (1000 if q == "cap_loss" else 1)
+        ax.scatter(x, P[f"main W|{z}"], s=1.2, color=SLOT[0], alpha=0.35, lw=0, rasterized=True)
+        r = reg[(reg.method == f"pca_{z}") & (reg.input == q) & (reg.key == "main W")]
+        rp = r[r.metric == "spearman_pooled"].value.iloc[0]
+        rw = r[r.metric == "spearman_within_cell_median"].value.iloc[0]
+        fm = lambda v: f"{v:.2f}".replace("-", "\u2212")  # noqa: E731
+        ax.text(tx, ty, f"$\\rho$ = {fm(rp)} pooled\n{fm(rw)} within cell", transform=ax.transAxes,
+                va=va, ha=ha, fontsize=8, color=INK)
+        ax.set(xlabel=xl, ylabel=f"PC{z[1]} amount, $z_{z[1]}$")
+        ax.grid(axis="x", color=GRID, lw=0.5)
+    fig.tight_layout(w_pad=0.8)
+    save(fig, "fig_e11_components", ["E11_components_physical"], png)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--png", help="also write PNG previews to this directory")
@@ -263,7 +285,7 @@ def main():
     if a.png:
         Path(a.png).mkdir(parents=True, exist_ok=True)
     setup()
-    for f in [fig2, fig3, fig4, fig5, fig6, fig_e1, fig_e9]:
+    for f in [fig2, fig3, fig4, fig5, fig6, fig_e1, fig_e9, fig_e11]:
         f(a.png)
 
 
