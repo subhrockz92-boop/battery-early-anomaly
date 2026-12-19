@@ -1,0 +1,107 @@
+experiment,method,input,dataset,split,N,metric,value,ci_low,ci_high,p_holm,notes,p_raw,family,versus,key
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,0.9594634691860836,,,,main data,,main data,,PC1
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,0.04047995576573284,,,,main data,,main data,,PC2
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,4.966826123254946e-05,,,,main data,,main data,,PC3
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,2.6080810464323325e-06,,,,main data,,main data,,PC4
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,2.0222259274265747e-06,,,,main data,,main data,,PC5
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,1.140112860953993e-06,,,,main data,,main data,,PC6
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,7.32047761202198e-07,,,,main data,,main data,,PC7
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,1.5903656244775127e-07,,,,main data,,main data,,PC8
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,7.845442004305671e-08,,,,main data,,main data,,PC9
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,4.372855550336421e-08,,,,main data,,main data,,PC10
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,0.9593288968086023,,,,clean corrupt curves,,clean corrupt curves,,PC1
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,0.02280741846204554,,,,clean corrupt curves,,clean corrupt curves,,PC2
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,0.009559254521164202,,,,clean corrupt curves,,clean corrupt curves,,PC3
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,0.006166878559253494,,,,clean corrupt curves,,clean corrupt curves,,PC4
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,0.0012767612811486228,,,,clean corrupt curves,,clean corrupt curves,,PC5
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,0.00036431165632770977,,,,clean corrupt curves,,clean corrupt curves,,PC6
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,0.0001293941316816197,,,,clean corrupt curves,,clean corrupt curves,,PC7
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,0.000114302041955421,,,,clean corrupt curves,,clean corrupt curves,,PC8
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,5.362985102354624e-05,,,,clean corrupt curves,,clean corrupt curves,,PC9
+E6_ablation,pca_drift,"dQ curve, 200 pts",severson,train,,explained_variance_ratio,3.695959115042059e-05,,,,clean corrupt curves,,clean corrupt curves,,PC10
+E6_ablation,pca_drift,charge1c,hust,hust,,explained_variance_ratio,0.8825390475787731,,,,exploratory (not pre-registered); mean over the 5 cross-fitting folds,,main data,,PC1
+E6_ablation,pca_drift,charge1c,hust,hust,,explained_variance_ratio,0.10787852146348216,,,,exploratory (not pre-registered); mean over the 5 cross-fitting folds,,main data,,PC2
+E6_ablation,pca_drift,charge1c,hust,hust,,explained_variance_ratio,0.0074907881093278835,,,,exploratory (not pre-registered); mean over the 5 cross-fitting folds,,main data,,PC3
+E6_ablation,pca_drift,charge1c,hust,hust,,explained_variance_ratio,0.0010389060766979653,,,,exploratory (not pre-registered); mean over the 5 cross-fitting folds,,main data,,PC4
+E6_ablation,pca_drift,charge1c,hust,hust,,explained_variance_ratio,0.0003931057905365987,,,,exploratory (not pre-registered); mean over the 5 cross-fitting folds,,main data,,PC5
+E6_ablation,pca_drift,charge1c,hust,hust,,explained_variance_ratio,0.0001760634427565546,,,,exploratory (not pre-registered); mean over the 5 cross-fitting folds,,main data,,PC6
+E6_ablation,pca_drift,charge1c,hust,hust,,explained_variance_ratio,0.00011275715275843245,,,,exploratory (not pre-registered); mean over the 5 cross-fitting folds,,main data,,PC7
+E6_ablation,pca_drift,charge1c,hust,hust,,explained_variance_ratio,5.119358677128547e-05,,,,exploratory (not pre-registered); mean over the 5 cross-fitting folds,,main data,,PC8
+E6_ablation,pca_drift,charge1c,hust,hust,,explained_variance_ratio,2.619039353971616e-05,,,,exploratory (not pre-registered); mean over the 5 cross-fitting folds,,main data,,PC9
+E6_ablation,pca_drift,charge1c,hust,hust,,explained_variance_ratio,2.148986486037234e-05,,,,exploratory (not pre-registered); mean over the 5 cross-fitting folds,,main data,,PC10
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-100, clean=False",severson,test,40,auc_batchsafe,0.9398907103825137,0.8333333333333334,1.0,,main configuration,,,,main
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-100, clean=False",severson,test,60,auc_batchsafe,0.9562841530054644,0.8785666023166023,1.0,,main configuration,,,,main
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-100, clean=False",severson,test,100,auc_batchsafe,0.9617486338797814,0.8883677596417738,1.0,,main configuration,,,,main
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-100, clean=False",severson,validation,40,auc_batchsafe,0.7933333333333333,0.6127086022496774,0.952981730015674,,main configuration,,,,main
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-100, clean=False",severson,validation,60,auc_batchsafe,0.7966666666666666,0.613282131661442,0.956989247311828,,main configuration,,,,main
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-100, clean=False",severson,validation,100,auc_batchsafe,0.7833333333333333,0.5757005539263604,0.9609375,,main configuration,,,,main
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-100, clean=False (1C charge segment)",hust,hust,100,auc,0.8666666666666667,0.7777777777777778,0.9380104903688505,,exploratory (not pre-registered); 5-fold cross-fitting,,,,main
+E6_ablation,pca_drift,"K=1, ref=10, grid=200, window=11-100, clean=False",severson,test,40,auc_batchsafe,0.9180327868852459,0.8055357142857144,1.0,,ablation,,,,K=1
+E6_ablation,pca_drift,"K=1, ref=10, grid=200, window=11-100, clean=False",severson,test,60,auc_batchsafe,0.9453551912568307,0.8579203639645059,1.0,,ablation,,,,K=1
+E6_ablation,pca_drift,"K=1, ref=10, grid=200, window=11-100, clean=False",severson,test,100,auc_batchsafe,0.9508196721311475,0.8684171131421368,1.0,,ablation,,,,K=1
+E6_ablation,pca_drift,"K=1, ref=10, grid=200, window=11-100, clean=False",severson,validation,40,auc_batchsafe,0.7733333333333333,0.579953125,0.946236559139785,,ablation,,,,K=1
+E6_ablation,pca_drift,"K=1, ref=10, grid=200, window=11-100, clean=False",severson,validation,60,auc_batchsafe,0.7733333333333333,0.5799345238095238,0.9428787878787878,,ablation,,,,K=1
+E6_ablation,pca_drift,"K=1, ref=10, grid=200, window=11-100, clean=False",severson,validation,100,auc_batchsafe,0.7866666666666666,0.579953125,0.9609375,,ablation,,,,K=1
+E6_ablation,pca_drift,"K=1, ref=10, grid=200, window=11-100, clean=False (1C charge segment)",hust,hust,100,auc,0.874561403508772,0.7940529635569283,0.9433962264150944,,exploratory (not pre-registered); 5-fold cross-fitting,,,,K=1
+E6_ablation,pca_drift,"K=2, ref=10, grid=200, window=11-100, clean=False",severson,test,40,auc_batchsafe,0.9289617486338798,0.8086044973544974,1.0,,ablation,,,,K=2
+E6_ablation,pca_drift,"K=2, ref=10, grid=200, window=11-100, clean=False",severson,test,60,auc_batchsafe,0.9562841530054644,0.8783633633633634,1.0,,ablation,,,,K=2
+E6_ablation,pca_drift,"K=2, ref=10, grid=200, window=11-100, clean=False",severson,test,100,auc_batchsafe,0.9508196721311475,0.8684171131421368,1.0,,ablation,,,,K=2
+E6_ablation,pca_drift,"K=2, ref=10, grid=200, window=11-100, clean=False",severson,validation,40,auc_batchsafe,0.7733333333333333,0.5757511007511008,0.9485876116071428,,ablation,,,,K=2
+E6_ablation,pca_drift,"K=2, ref=10, grid=200, window=11-100, clean=False",severson,validation,60,auc_batchsafe,0.78,0.586200161637931,0.9453463541666665,,ablation,,,,K=2
+E6_ablation,pca_drift,"K=2, ref=10, grid=200, window=11-100, clean=False",severson,validation,100,auc_batchsafe,0.7733333333333333,0.5627184139784946,0.9600234374999999,,ablation,,,,K=2
+E6_ablation,pca_drift,"K=2, ref=10, grid=200, window=11-100, clean=False (1C charge segment)",hust,hust,100,auc,0.868421052631579,0.7812990069292839,0.9387118036571289,,exploratory (not pre-registered); 5-fold cross-fitting,,,,K=2
+E6_ablation,pca_drift,"K=3, ref=10, grid=200, window=11-100, clean=False",severson,test,40,auc_batchsafe,0.9289617486338798,0.8086044973544974,1.0,,ablation,,,,K=3
+E6_ablation,pca_drift,"K=3, ref=10, grid=200, window=11-100, clean=False",severson,test,60,auc_batchsafe,0.9562841530054644,0.8785666023166023,1.0,,ablation,,,,K=3
+E6_ablation,pca_drift,"K=3, ref=10, grid=200, window=11-100, clean=False",severson,test,100,auc_batchsafe,0.9617486338797814,0.8883677596417738,1.0,,ablation,,,,K=3
+E6_ablation,pca_drift,"K=3, ref=10, grid=200, window=11-100, clean=False",severson,validation,40,auc_batchsafe,0.7933333333333333,0.61533203125,0.9498252688172042,,ablation,,,,K=3
+E6_ablation,pca_drift,"K=3, ref=10, grid=200, window=11-100, clean=False",severson,validation,60,auc_batchsafe,0.7933333333333333,0.6066433691756272,0.9569902973790323,,ablation,,,,K=3
+E6_ablation,pca_drift,"K=3, ref=10, grid=200, window=11-100, clean=False",severson,validation,100,auc_batchsafe,0.7766666666666666,0.5627693990597217,0.9609375,,ablation,,,,K=3
+E6_ablation,pca_drift,"K=3, ref=10, grid=200, window=11-100, clean=False (1C charge segment)",hust,hust,100,auc,0.8666666666666667,0.7777777777777778,0.9380104903688505,,exploratory (not pre-registered); 5-fold cross-fitting,,,,K=3
+E6_ablation,pca_drift,"K=10, ref=10, grid=200, window=11-100, clean=False",severson,test,40,auc_batchsafe,0.9398907103825137,0.8333333333333334,1.0,,ablation,,,,K=10
+E6_ablation,pca_drift,"K=10, ref=10, grid=200, window=11-100, clean=False",severson,test,60,auc_batchsafe,0.9562841530054644,0.8785666023166023,1.0,,ablation,,,,K=10
+E6_ablation,pca_drift,"K=10, ref=10, grid=200, window=11-100, clean=False",severson,test,100,auc_batchsafe,0.9617486338797814,0.8883677596417738,1.0,,ablation,,,,K=10
+E6_ablation,pca_drift,"K=10, ref=10, grid=200, window=11-100, clean=False",severson,validation,40,auc_batchsafe,0.7966666666666666,0.61328125,0.9533333333333334,,ablation,,,,K=10
+E6_ablation,pca_drift,"K=10, ref=10, grid=200, window=11-100, clean=False",severson,validation,60,auc_batchsafe,0.7966666666666666,0.613282131661442,0.956989247311828,,ablation,,,,K=10
+E6_ablation,pca_drift,"K=10, ref=10, grid=200, window=11-100, clean=False",severson,validation,100,auc_batchsafe,0.7833333333333333,0.5757005539263604,0.9609375,,ablation,,,,K=10
+E6_ablation,pca_drift,"K=10, ref=10, grid=200, window=11-100, clean=False (1C charge segment)",hust,hust,100,auc,0.8666666666666667,0.7777777777777778,0.9380104903688505,,exploratory (not pre-registered); 5-fold cross-fitting,,,,K=10
+E6_ablation,pca_drift,"K=5, ref=5, grid=200, window=11-100, clean=False",severson,test,40,auc_batchsafe,0.9617486338797814,0.8765432098765432,1.0,,ablation,,,,ref=5
+E6_ablation,pca_drift,"K=5, ref=5, grid=200, window=11-100, clean=False",severson,test,60,auc_batchsafe,0.9562841530054644,0.875,1.0,,ablation,,,,ref=5
+E6_ablation,pca_drift,"K=5, ref=5, grid=200, window=11-100, clean=False",severson,test,100,auc_batchsafe,0.9617486338797814,0.8888257575757575,1.0,,ablation,,,,ref=5
+E6_ablation,pca_drift,"K=5, ref=5, grid=200, window=11-100, clean=False",severson,validation,40,auc_batchsafe,0.8566666666666667,0.7166421568627451,0.96415770609319,,ablation,,,,ref=5
+E6_ablation,pca_drift,"K=5, ref=5, grid=200, window=11-100, clean=False",severson,validation,60,auc_batchsafe,0.7933333333333333,0.579953125,0.9569902973790323,,ablation,,,,ref=5
+E6_ablation,pca_drift,"K=5, ref=5, grid=200, window=11-100, clean=False",severson,validation,100,auc_batchsafe,0.7533333333333333,0.5390267977150538,0.9404398044484251,,ablation,,,,ref=5
+E6_ablation,pca_drift,"K=5, ref=5, grid=200, window=11-100, clean=False (1C charge segment)",hust,hust,100,auc,0.6140350877192983,0.47958281004709574,0.7392511241784848,,exploratory (not pre-registered); 5-fold cross-fitting,,,,ref=5
+E6_ablation,pca_drift,"K=5, ref=20, grid=200, window=11-100, clean=False",severson,test,40,auc_batchsafe,0.8852459016393442,0.7499264705882352,0.9855362318840578,,ablation,,,,ref=20
+E6_ablation,pca_drift,"K=5, ref=20, grid=200, window=11-100, clean=False",severson,test,60,auc_batchsafe,0.9562841530054644,0.8768048845947397,1.0,,ablation,,,,ref=20
+E6_ablation,pca_drift,"K=5, ref=20, grid=200, window=11-100, clean=False",severson,test,100,auc_batchsafe,0.9617486338797814,0.8913006506950606,1.0,,ablation,,,,ref=20
+E6_ablation,pca_drift,"K=5, ref=20, grid=200, window=11-100, clean=False",severson,validation,40,auc_batchsafe,0.7,0.47325595238095236,0.9062653186274509,,ablation,,,,ref=20
+E6_ablation,pca_drift,"K=5, ref=20, grid=200, window=11-100, clean=False",severson,validation,60,auc_batchsafe,0.7733333333333333,0.5823593073593074,0.9426723310291858,,ablation,,,,ref=20
+E6_ablation,pca_drift,"K=5, ref=20, grid=200, window=11-100, clean=False",severson,validation,100,auc_batchsafe,0.7466666666666667,0.5327060931899641,0.9336081382249215,,ablation,,,,ref=20
+E6_ablation,pca_drift,"K=5, ref=20, grid=200, window=11-100, clean=False (1C charge segment)",hust,hust,100,auc,0.9087719298245615,0.8256980020491803,0.9713224738353246,,exploratory (not pre-registered); 5-fold cross-fitting,,,,ref=20
+E6_ablation,pca_drift,"K=5, ref=10, grid=100, window=11-100, clean=False",severson,test,40,auc_batchsafe,0.9398907103825137,0.8333333333333334,1.0,,ablation,,,,grid=100
+E6_ablation,pca_drift,"K=5, ref=10, grid=100, window=11-100, clean=False",severson,test,60,auc_batchsafe,0.9562841530054644,0.8785666023166023,1.0,,ablation,,,,grid=100
+E6_ablation,pca_drift,"K=5, ref=10, grid=100, window=11-100, clean=False",severson,test,100,auc_batchsafe,0.9617486338797814,0.8883677596417738,1.0,,ablation,,,,grid=100
+E6_ablation,pca_drift,"K=5, ref=10, grid=100, window=11-100, clean=False",severson,validation,40,auc_batchsafe,0.7933333333333333,0.6127086022496774,0.952981730015674,,ablation,,,,grid=100
+E6_ablation,pca_drift,"K=5, ref=10, grid=100, window=11-100, clean=False",severson,validation,60,auc_batchsafe,0.7966666666666666,0.613282131661442,0.956989247311828,,ablation,,,,grid=100
+E6_ablation,pca_drift,"K=5, ref=10, grid=100, window=11-100, clean=False",severson,validation,100,auc_batchsafe,0.7833333333333333,0.5757005539263604,0.9609375,,ablation,,,,grid=100
+E6_ablation,pca_drift,"K=5, ref=10, grid=100, window=11-100, clean=False (1C charge segment)",hust,hust,100,auc,0.868421052631579,0.7795679409870616,0.9388519371240869,,exploratory (not pre-registered); 5-fold cross-fitting,,,,grid=100
+E6_ablation,pca_drift,"K=5, ref=10, grid=400, window=11-100, clean=False",severson,test,40,auc_batchsafe,0.9344262295081968,0.8174750288129082,1.0,,ablation,,,,grid=400
+E6_ablation,pca_drift,"K=5, ref=10, grid=400, window=11-100, clean=False",severson,test,60,auc_batchsafe,0.9562841530054644,0.8785666023166023,1.0,,ablation,,,,grid=400
+E6_ablation,pca_drift,"K=5, ref=10, grid=400, window=11-100, clean=False",severson,test,100,auc_batchsafe,0.9617486338797814,0.8883677596417738,1.0,,ablation,,,,grid=400
+E6_ablation,pca_drift,"K=5, ref=10, grid=400, window=11-100, clean=False",severson,validation,40,auc_batchsafe,0.79,0.6114025974025974,0.9500595238095234,,ablation,,,,grid=400
+E6_ablation,pca_drift,"K=5, ref=10, grid=400, window=11-100, clean=False",severson,validation,60,auc_batchsafe,0.7866666666666666,0.5982747395833333,0.95434632034632,,ablation,,,,grid=400
+E6_ablation,pca_drift,"K=5, ref=10, grid=400, window=11-100, clean=False",severson,validation,100,auc_batchsafe,0.7766666666666666,0.5627693990597217,0.9609375,,ablation,,,,grid=400
+E6_ablation,pca_drift,"K=5, ref=10, grid=400, window=11-100, clean=False (1C charge segment)",hust,hust,100,auc,0.8666666666666667,0.7777777777777778,0.9380104903688505,,exploratory (not pre-registered); 5-fold cross-fitting,,,,grid=400
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-N, clean=False",severson,test,40,auc_batchsafe,0.9398907103825137,0.8333333333333334,1.0,,ablation,,,,window=11-N
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-N, clean=False",severson,test,60,auc_batchsafe,0.9562841530054644,0.8785666023166023,1.0,,ablation,,,,window=11-N
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-N, clean=False",severson,test,100,auc_batchsafe,0.9617486338797814,0.8883677596417738,1.0,,ablation,,,,window=11-N
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-N, clean=False",severson,validation,40,auc_batchsafe,0.8,0.6200110689437065,0.9533333333333334,,ablation,,,,window=11-N
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-N, clean=False",severson,validation,60,auc_batchsafe,0.7966666666666666,0.613282131661442,0.956989247311828,,ablation,,,,window=11-N
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-N, clean=False",severson,validation,100,auc_batchsafe,0.7833333333333333,0.5757005539263604,0.9609375,,ablation,,,,window=11-N
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-N, clean=False (1C charge segment)",hust,hust,100,auc,0.8666666666666667,0.7777777777777778,0.9380104903688505,,exploratory (not pre-registered); 5-fold cross-fitting,,,,window=11-N
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-100, clean=True",severson,test,40,auc_batchsafe,0.9398907103825137,0.8333333333333334,1.0,,ablation,,,,clean corrupt curves
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-100, clean=True",severson,test,60,auc_batchsafe,0.9562841530054644,0.8785666023166023,1.0,,ablation,,,,clean corrupt curves
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-100, clean=True",severson,test,100,auc_batchsafe,0.9617486338797814,0.8883677596417738,1.0,,ablation,,,,clean corrupt curves
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-100, clean=True",severson,validation,40,auc_batchsafe,0.7933333333333333,0.6127086022496774,0.952981730015674,,ablation,,,,clean corrupt curves
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-100, clean=True",severson,validation,60,auc_batchsafe,0.8,0.6182074652777778,0.9569902973790323,,ablation,,,,clean corrupt curves
+E6_ablation,pca_drift,"K=5, ref=10, grid=200, window=11-100, clean=True",severson,validation,100,auc_batchsafe,0.7833333333333333,0.5757005539263604,0.9609375,,ablation,,,,clean corrupt curves

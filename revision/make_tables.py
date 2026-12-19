@@ -301,6 +301,49 @@ def table_e5(csv="E5_norm_components"):
     t.save(body)
 
 
+# ------------------------------------------------------------------ E6: ablation (R12, R11)
+E6_ROWS = [("main", "Main: $K = 5$, reference 10, 200 points, fit on cycles 11--100"),
+           ("K=1", "$K = 1$"), ("K=2", "$K = 2$"), ("K=3", "$K = 3$"), ("K=10", "$K = 10$"),
+           ("ref=5", "Reference cycle 5"), ("ref=20", "Reference cycle 20"),
+           ("grid=100", "Grid 100 points"), ("grid=400", "Grid 400 points"),
+           ("window=11-N", "PCA fit on cycles 11--$N$ only"),
+           ("clean corrupt curves", "Six corrupt curves replaced (R13)")]
+
+
+def table_e6(csv="E6_ablation"):
+    t = Tab("table_e6_ablation")
+    ev = {}
+    for fam, ds, sp in [("main data", "severson", "train"), ("clean corrupt curves", "severson", "train"),
+                        ("main data", "hust", "hust")]:
+        ev[(fam, ds)] = ", ".join(t.cell(R(csv, fmt="pct1", method="pca_drift", metric="explained_variance_ratio",
+                                             dataset=ds, split=sp, family=fam, key=f"PC{k}")) for k in range(1, 6))
+    cols = [("test", N) for N in [40, 60, 100]] + [("validation", N) for N in [40, 60, 100]]
+    rows = []
+    for key, label in E6_ROWS:
+        cells = [t.cell(R(csv, method="pca_drift", metric="auc_batchsafe", split=s, N=N, key=key)) for s, N in cols]
+        if key == "clean corrupt curves":
+            cells.append("--")
+        else:
+            cells.append(t.cell(R(csv, method="pca_drift", metric="auc", dataset="hust", split="hust", N=100, key=key)))
+        rows.append(f"{label} & " + " & ".join(cells) + " \\\\")
+        if key in ("main", "K=10", "ref=20", "grid=400", "window=11-N"):
+            rows.append("\\addlinespace[2pt]")
+    body = (
+        "\\begin{table}[t]\n\\centering\n"
+        "\\caption{Ablation of our model: one setting changed at a time (the main configuration is unchanged). "
+        "Batch-safe AUC on the Severson test and validation sets; HUST: AUC at $N = 100$ (exploratory, not "
+        "pre-registered). 95\\% intervals: \\texttt{E6\\_ablation.csv}. Variance explained by PC1--PC5 (\\%): "
+        "Severson training curves " + ev[("main data", "severson")] + "; after replacing the six corrupt curves "
+        + ev[("clean corrupt curves", "severson")] + "; HUST (mean over folds) " + ev[("main data", "hust")] + ".}\n"
+        "\\label{tab:ablation}\n\\footnotesize\n\\setlength{\\tabcolsep}{2.6pt}\n"
+        "\\begin{tabular}{p{3.0cm}ccccccc}\n\\toprule\n"
+        "& \\multicolumn{3}{c}{Test} & \\multicolumn{3}{c}{Validation} & HUST \\\\\n"
+        "\\cmidrule(lr){2-4}\\cmidrule(lr){5-7}\\cmidrule(lr){8-8}\n"
+        "Setting, $N$ = & 40 & 60 & 100 & 40 & 60 & 100 & 100 \\\\\n\\midrule\n"
+        + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
+    t.save(body)
+
+
 def main():
     table1()
     table2()
@@ -309,6 +352,7 @@ def main():
     table_e1()
     table_e3()
     table_e5()
+    table_e6()
 
 
 if __name__ == "__main__":
