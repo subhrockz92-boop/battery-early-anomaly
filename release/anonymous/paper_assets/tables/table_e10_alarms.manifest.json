@@ -1,0 +1,1903 @@
+{
+ "values": [
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "n_calibration_min",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40
+   },
+   "text": "30"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "num3",
+   "q": {
+    "method": "pca_drift",
+    "metric": "p_resolution",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40
+   },
+   "text": "0.032"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.05"
+   },
+   "text": "3"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.05"
+   },
+   "text": "12"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.05"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.05"
+   },
+   "text": "31"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.10"
+   },
+   "text": "7"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.10"
+   },
+   "text": "12"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.10"
+   },
+   "text": "1"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.10"
+   },
+   "text": "31"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.20"
+   },
+   "text": "7"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.20"
+   },
+   "text": "12"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.20"
+   },
+   "text": "5"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.20"
+   },
+   "text": "31"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 60,
+    "key": "alpha=0.05"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 60,
+    "key": "alpha=0.05"
+   },
+   "text": "12"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 60,
+    "key": "alpha=0.05"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 60,
+    "key": "alpha=0.05"
+   },
+   "text": "31"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 60,
+    "key": "alpha=0.10"
+   },
+   "text": "5"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 60,
+    "key": "alpha=0.10"
+   },
+   "text": "12"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 60,
+    "key": "alpha=0.10"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 60,
+    "key": "alpha=0.10"
+   },
+   "text": "31"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 60,
+    "key": "alpha=0.20"
+   },
+   "text": "7"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 60,
+    "key": "alpha=0.20"
+   },
+   "text": "12"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 60,
+    "key": "alpha=0.20"
+   },
+   "text": "3"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 60,
+    "key": "alpha=0.20"
+   },
+   "text": "31"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 100,
+    "key": "alpha=0.05"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 100,
+    "key": "alpha=0.05"
+   },
+   "text": "12"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 100,
+    "key": "alpha=0.05"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 100,
+    "key": "alpha=0.05"
+   },
+   "text": "31"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 100,
+    "key": "alpha=0.10"
+   },
+   "text": "6"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 100,
+    "key": "alpha=0.10"
+   },
+   "text": "12"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 100,
+    "key": "alpha=0.10"
+   },
+   "text": "1"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 100,
+    "key": "alpha=0.10"
+   },
+   "text": "31"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 100,
+    "key": "alpha=0.20"
+   },
+   "text": "7"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 100,
+    "key": "alpha=0.20"
+   },
+   "text": "12"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 100,
+    "key": "alpha=0.20"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "test",
+    "N": 100,
+    "key": "alpha=0.20"
+   },
+   "text": "31"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "n_calibration_min",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40
+   },
+   "text": "30"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "num3",
+   "q": {
+    "method": "pca_drift",
+    "metric": "p_resolution",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40
+   },
+   "text": "0.032"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40,
+    "key": "alpha=0.05"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40,
+    "key": "alpha=0.05"
+   },
+   "text": "10"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40,
+    "key": "alpha=0.05"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40,
+    "key": "alpha=0.05"
+   },
+   "text": "30"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40,
+    "key": "alpha=0.10"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40,
+    "key": "alpha=0.10"
+   },
+   "text": "10"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40,
+    "key": "alpha=0.10"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40,
+    "key": "alpha=0.10"
+   },
+   "text": "30"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40,
+    "key": "alpha=0.20"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40,
+    "key": "alpha=0.20"
+   },
+   "text": "10"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40,
+    "key": "alpha=0.20"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 40,
+    "key": "alpha=0.20"
+   },
+   "text": "30"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.05"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.05"
+   },
+   "text": "10"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.05"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.05"
+   },
+   "text": "30"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.10"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.10"
+   },
+   "text": "10"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.10"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.10"
+   },
+   "text": "30"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.20"
+   },
+   "text": "1"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.20"
+   },
+   "text": "10"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.20"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.20"
+   },
+   "text": "30"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 100,
+    "key": "alpha=0.05"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 100,
+    "key": "alpha=0.05"
+   },
+   "text": "10"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 100,
+    "key": "alpha=0.05"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 100,
+    "key": "alpha=0.05"
+   },
+   "text": "30"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 100,
+    "key": "alpha=0.10"
+   },
+   "text": "1"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 100,
+    "key": "alpha=0.10"
+   },
+   "text": "10"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 100,
+    "key": "alpha=0.10"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 100,
+    "key": "alpha=0.10"
+   },
+   "text": "30"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 100,
+    "key": "alpha=0.20"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 100,
+    "key": "alpha=0.20"
+   },
+   "text": "10"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 100,
+    "key": "alpha=0.20"
+   },
+   "text": "0"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "severson",
+    "split": "validation",
+    "N": 100,
+    "key": "alpha=0.20"
+   },
+   "text": "30"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "n_calibration_min",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": "43"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "n_calibration_max",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": "49"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "num3",
+   "q": {
+    "method": "pca_drift",
+    "metric": "p_resolution",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": "0.020"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50,
+    "key": "alpha=0.05"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50,
+    "key": "alpha=0.05"
+   },
+   "text": "20"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50,
+    "key": "alpha=0.05"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50,
+    "key": "alpha=0.05"
+   },
+   "text": "57"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50,
+    "key": "alpha=0.10"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50,
+    "key": "alpha=0.10"
+   },
+   "text": "20"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50,
+    "key": "alpha=0.10"
+   },
+   "text": "4"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50,
+    "key": "alpha=0.10"
+   },
+   "text": "57"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50,
+    "key": "alpha=0.20"
+   },
+   "text": "4"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50,
+    "key": "alpha=0.20"
+   },
+   "text": "20"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50,
+    "key": "alpha=0.20"
+   },
+   "text": "10"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50,
+    "key": "alpha=0.20"
+   },
+   "text": "57"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "alpha=0.05"
+   },
+   "text": "3"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "alpha=0.05"
+   },
+   "text": "20"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "alpha=0.05"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "alpha=0.05"
+   },
+   "text": "57"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "alpha=0.10"
+   },
+   "text": "4"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "alpha=0.10"
+   },
+   "text": "20"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "alpha=0.10"
+   },
+   "text": "5"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "alpha=0.10"
+   },
+   "text": "57"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "alpha=0.20"
+   },
+   "text": "16"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "alpha=0.20"
+   },
+   "text": "20"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "alpha=0.20"
+   },
+   "text": "10"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "alpha=0.20"
+   },
+   "text": "57"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.05"
+   },
+   "text": "14"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.05"
+   },
+   "text": "20"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.05"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.05"
+   },
+   "text": "57"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.10"
+   },
+   "text": "17"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.10"
+   },
+   "text": "20"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.10"
+   },
+   "text": "6"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.10"
+   },
+   "text": "57"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.20"
+   },
+   "text": "18"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.20"
+   },
+   "text": "20"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.20"
+   },
+   "text": "11"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.20"
+   },
+   "text": "57"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200,
+    "key": "alpha=0.05"
+   },
+   "text": "14"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200,
+    "key": "alpha=0.05"
+   },
+   "text": "20"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200,
+    "key": "alpha=0.05"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200,
+    "key": "alpha=0.05"
+   },
+   "text": "57"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200,
+    "key": "alpha=0.10"
+   },
+   "text": "15"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200,
+    "key": "alpha=0.10"
+   },
+   "text": "20"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200,
+    "key": "alpha=0.10"
+   },
+   "text": "5"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200,
+    "key": "alpha=0.10"
+   },
+   "text": "57"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_hits",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200,
+    "key": "alpha=0.20"
+   },
+   "text": "16"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_short",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200,
+    "key": "alpha=0.20"
+   },
+   "text": "20"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_false",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200,
+    "key": "alpha=0.20"
+   },
+   "text": "11"
+  },
+  {
+   "csv": "E10_alarms",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "metric": "alarm_n_normal",
+    "method": "pca_drift",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200,
+    "key": "alpha=0.20"
+   },
+   "text": "57"
+  }
+ ],
+ "static": []
+}

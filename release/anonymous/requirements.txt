@@ -1,0 +1,16 @@
+# Exact versions used for every result of the revision (interim v3), Python 3.11.15, Linux x86_64 (WSL2).
+# Install:  pip install -r requirements-lock.txt
+# (requirements.txt lists the same packages without versions.)
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.17.1
+scikit-learn==1.9.0
+statsmodels==0.15.0
+matplotlib==3.11.0
+h5py==3.16.0
+joblib==1.5.3
+# PyTorch is used only by the LSTM autoencoder (src/ts_models.py, revision/e08_timeseries_tuned.py), on the CPU.
+# The results were produced with the CUDA build 2.15.0+cu132; the CPU build of the same version is expected to
+# give the same CPU results:  pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+# Paper build only (not Python): Tectonic 0.17.0 (conda-forge), or any TeX Live with IEEEtran, booktabs, tikz.

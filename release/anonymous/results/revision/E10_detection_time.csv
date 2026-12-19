@@ -1,0 +1,109 @@
+experiment,method,input,dataset,split,N,metric,value,ci_low,ci_high,p_holm,notes,p_raw,family,versus,key
+E10_detection_time,pca_drift,,severson,test,,first_alarm_N,,,,,lifetime 691; alpha = 0.10; grid 20..100 step 10,,,,b1c18
+E10_detection_time,pca_drift,,severson,test,,first_alarm_frac_life,,,,,,,,,b1c18
+E10_detection_time,pca_drift,,severson,test,,first_alarm_N,20.0,,,,lifetime 534; alpha = 0.10; grid 20..100 step 10,,,,b1c20
+E10_detection_time,pca_drift,,severson,test,,first_alarm_frac_life,0.03745318352059925,,,,,,,,b1c20
+E10_detection_time,pca_drift,,severson,test,,first_alarm_N,,,,,lifetime 648; alpha = 0.10; grid 20..100 step 10,,,,b1c37
+E10_detection_time,pca_drift,,severson,test,,first_alarm_frac_life,,,,,,,,,b1c37
+E10_detection_time,pca_drift,,severson,test,,first_alarm_N,20.0,,,,lifetime 625; alpha = 0.10; grid 20..100 step 10,,,,b1c39
+E10_detection_time,pca_drift,,severson,test,,first_alarm_frac_life,0.032,,,,,,,,b1c39
+E10_detection_time,pca_drift,,severson,test,,first_alarm_N,,,,,lifetime 651; alpha = 0.10; grid 20..100 step 10,,,,b1c43
+E10_detection_time,pca_drift,,severson,test,,first_alarm_frac_life,,,,,,,,,b1c43
+E10_detection_time,pca_drift,,severson,test,,first_alarm_N,20.0,,,,lifetime 599; alpha = 0.10; grid 20..100 step 10,,,,b1c45
+E10_detection_time,pca_drift,,severson,test,,first_alarm_frac_life,0.0333889816360601,,,,,,,,b1c45
+E10_detection_time,pca_drift,,severson,test,,first_alarm_N,20.0,,,,lifetime 636; alpha = 0.10; grid 20..100 step 10,,,,b1c6
+E10_detection_time,pca_drift,,severson,test,,first_alarm_frac_life,0.031446540880503145,,,,,,,,b1c6
+E10_detection_time,pca_drift,,severson,test,,first_alarm_N,20.0,,,,lifetime 148; alpha = 0.10; grid 20..100 step 10,,,,b2c1
+E10_detection_time,pca_drift,,severson,test,,first_alarm_frac_life,0.13513513513513514,,,,,,,,b2c1
+E10_detection_time,pca_drift,,severson,test,,first_alarm_N,40.0,,,,lifetime 458; alpha = 0.10; grid 20..100 step 10,,,,b2c12
+E10_detection_time,pca_drift,,severson,test,,first_alarm_frac_life,0.08733624454148471,,,,,,,,b2c12
+E10_detection_time,pca_drift,,severson,test,,first_alarm_N,30.0,,,,lifetime 335; alpha = 0.10; grid 20..100 step 10,,,,b2c3
+E10_detection_time,pca_drift,,severson,test,,first_alarm_frac_life,0.08955223880597014,,,,,,,,b2c3
+E10_detection_time,pca_drift,,severson,test,,first_alarm_N,,,,,lifetime 457; alpha = 0.10; grid 20..100 step 10,,,,b2c44
+E10_detection_time,pca_drift,,severson,test,,first_alarm_frac_life,,,,,,,,,b2c44
+E10_detection_time,pca_drift,,severson,test,,first_alarm_N,40.0,,,,lifetime 429; alpha = 0.10; grid 20..100 step 10,,,,b2c46
+E10_detection_time,pca_drift,,severson,test,,first_alarm_frac_life,0.09324009324009325,,,,,,,,b2c46
+E10_detection_time,pca_drift,,severson,test,,n_short,12.0,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,test,,n_detected,8.0,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,test,,median_frac_life,0.06239471403104198,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,test,,q1_frac_life,0.03304173622704507,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,test,,q3_frac_life,0.09047420241450092,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,test,,median_first_N,20.0,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,test,,median_life_short,566.5,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,test,,normal_ever_alarmed_pct,16.129032258064516,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_N,,,,,lifetime 817; alpha = 0.10; grid 20..100 step 10,,,,b3c11
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_frac_life,,,,,,,,,b3c11
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_N,,,,,lifetime 816; alpha = 0.10; grid 20..100 step 10,,,,b3c13
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_frac_life,,,,,,,,,b3c13
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_N,,,,,lifetime 813; alpha = 0.10; grid 20..100 step 10,,,,b3c20
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_frac_life,,,,,,,,,b3c20
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_N,,,,,lifetime 772; alpha = 0.10; grid 20..100 step 10,,,,b3c21
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_frac_life,,,,,,,,,b3c21
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_N,,,,,lifetime 825; alpha = 0.10; grid 20..100 step 10,,,,b3c24
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_frac_life,,,,,,,,,b3c24
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_N,40.0,,,,lifetime 541; alpha = 0.10; grid 20..100 step 10,,,,b3c28
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_frac_life,0.07393715341959335,,,,,,,,b3c28
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_N,,,,,lifetime 731; alpha = 0.10; grid 20..100 step 10,,,,b3c31
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_frac_life,,,,,,,,,b3c31
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_N,,,,,lifetime 796; alpha = 0.10; grid 20..100 step 10,,,,b3c40
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_frac_life,,,,,,,,,b3c40
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_N,,,,,lifetime 786; alpha = 0.10; grid 20..100 step 10,,,,b3c41
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_frac_life,,,,,,,,,b3c41
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_N,20.0,,,,lifetime 667; alpha = 0.10; grid 20..100 step 10,,,,b3c6
+E10_detection_time,pca_drift,,severson,validation,,first_alarm_frac_life,0.029985007496251874,,,,,,,,b3c6
+E10_detection_time,pca_drift,,severson,validation,,n_short,10.0,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,validation,,n_detected,2.0,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,validation,,median_frac_life,0.05196108045792261,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,validation,,q1_frac_life,0.040973043977087245,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,validation,,q3_frac_life,0.06294911693875799,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,validation,,median_first_N,30.0,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,validation,,median_life_short,791.0,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,severson,validation,,normal_ever_alarmed_pct,3.3333333333333335,,,,alpha = 0.10; first N on the grid 20..100 (step 10) at which p <= alpha; ,,,,summary
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,130.0,,,,lifetime 1504; alpha = 0.10; grid 20..200 step 10,,,,1-1
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.08643617021276596,,,,,,,,1-1
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,20.0,,,,lifetime 1500; alpha = 0.10; grid 20..200 step 10,,,,1-4
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.013333333333333334,,,,,,,,1-4
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,90.0,,,,lifetime 1143; alpha = 0.10; grid 20..200 step 10,,,,1-6
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.07874015748031496,,,,,,,,1-6
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,110.0,,,,lifetime 1400; alpha = 0.10; grid 20..200 step 10,,,,10-8
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.07857142857142857,,,,,,,,10-8
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,120.0,,,,lifetime 1499; alpha = 0.10; grid 20..200 step 10,,,,2-4
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.0800533689126084,,,,,,,,2-4
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,20.0,,,,lifetime 1386; alpha = 0.10; grid 20..200 step 10,,,,2-5
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.01443001443001443,,,,,,,,2-5
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,20.0,,,,lifetime 1572; alpha = 0.10; grid 20..200 step 10,,,,2-6
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.01272264631043257,,,,,,,,2-6
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,110.0,,,,lifetime 1481; alpha = 0.10; grid 20..200 step 10,,,,2-8
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.07427413909520594,,,,,,,,2-8
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,100.0,,,,lifetime 1142; alpha = 0.10; grid 20..200 step 10,,,,4-3
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.08756567425569177,,,,,,,,4-3
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,110.0,,,,lifetime 1491; alpha = 0.10; grid 20..200 step 10,,,,4-4
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.07377598926894702,,,,,,,,4-4
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,130.0,,,,lifetime 1561; alpha = 0.10; grid 20..200 step 10,,,,4-5
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.08327994875080078,,,,,,,,4-5
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,120.0,,,,lifetime 1380; alpha = 0.10; grid 20..200 step 10,,,,4-6
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.08695652173913043,,,,,,,,4-6
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,30.0,,,,lifetime 1583; alpha = 0.10; grid 20..200 step 10,,,,5-5
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.018951358180669616,,,,,,,,5-5
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,120.0,,,,lifetime 1448; alpha = 0.10; grid 20..200 step 10,,,,5-7
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.08287292817679558,,,,,,,,5-7
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,150.0,,,,lifetime 1609; alpha = 0.10; grid 20..200 step 10,,,,6-1
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.09322560596643878,,,,,,,,6-1
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,110.0,,,,lifetime 1295; alpha = 0.10; grid 20..200 step 10,,,,7-3
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.08494208494208494,,,,,,,,7-3
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,120.0,,,,lifetime 1393; alpha = 0.10; grid 20..200 step 10,,,,7-4
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.08614501076812635,,,,,,,,7-4
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,110.0,,,,lifetime 1419; alpha = 0.10; grid 20..200 step 10,,,,7-6
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.07751937984496124,,,,,,,,7-6
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,110.0,,,,lifetime 1308; alpha = 0.10; grid 20..200 step 10,,,,8-1
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.08409785932721713,,,,,,,,8-1
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_N,120.0,,,,lifetime 1348; alpha = 0.10; grid 20..200 step 10,,,,8-5
+E10_detection_time,pca_drift,,hust,hust,,first_alarm_frac_life,0.08902077151335312,,,,,,,,8-5
+E10_detection_time,pca_drift,,hust,hust,,n_short,20.0,,,,alpha = 0.10; first N on the grid 20..200 (step 10) at which p <= alpha; exploratory (not pre-registered),,,,summary
+E10_detection_time,pca_drift,,hust,hust,,n_detected,20.0,,,,alpha = 0.10; first N on the grid 20..200 (step 10) at which p <= alpha; exploratory (not pre-registered),,,,summary
+E10_detection_time,pca_drift,,hust,hust,,median_frac_life,0.08146314854470199,,,,alpha = 0.10; first N on the grid 20..200 (step 10) at which p <= alpha; exploratory (not pre-registered),,,,summary
+E10_detection_time,pca_drift,,hust,hust,,q1_frac_life,0.0741496016386412,,,,alpha = 0.10; first N on the grid 20..200 (step 10) at which p <= alpha; exploratory (not pre-registered),,,,summary
+E10_detection_time,pca_drift,,hust,hust,,q3_frac_life,0.08621780062928625,,,,alpha = 0.10; first N on the grid 20..200 (step 10) at which p <= alpha; exploratory (not pre-registered),,,,summary
+E10_detection_time,pca_drift,,hust,hust,,median_first_N,110.0,,,,alpha = 0.10; first N on the grid 20..200 (step 10) at which p <= alpha; exploratory (not pre-registered),,,,summary
+E10_detection_time,pca_drift,,hust,hust,,median_life_short,1433.5,,,,alpha = 0.10; first N on the grid 20..200 (step 10) at which p <= alpha; exploratory (not pre-registered),,,,summary
+E10_detection_time,pca_drift,,hust,hust,,normal_ever_alarmed_pct,29.82456140350877,,,,alpha = 0.10; first N on the grid 20..200 (step 10) at which p <= alpha; exploratory (not pre-registered),,,,summary

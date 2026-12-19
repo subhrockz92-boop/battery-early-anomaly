@@ -1,0 +1,4477 @@
+{
+ "values": [
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".74"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".56"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".89"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".83"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 40
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".88"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 60
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".89"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 100
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".70"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".53"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".86"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".93"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".83"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 40
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".89"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 60
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".98"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".93"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "test",
+    "N": 100
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".35"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".83"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".60"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".34"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".83"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".60"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".34"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".84"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".70"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".46"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".92"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "capacity_slope",
+    "split": "test",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".44"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".25"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".64"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".59"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".38"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".59"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".38"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".41"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "isolation_forest",
+    "split": "test",
+    "N": 100
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".48"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".27"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".69"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "lof",
+    "split": "test",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".56"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".34"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "lof",
+    "split": "test",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".56"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".35"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".76"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "lof",
+    "split": "test",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".60"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".39"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "lof",
+    "split": "test",
+    "N": 100
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".47"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".27"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".68"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".62"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".42"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".67"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".48"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".84"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".64"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".45"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".82"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "mahalanobis",
+    "split": "test",
+    "N": 100
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".67"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".45"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".81"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".63"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".73"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".54"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".88"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".89"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".76"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".98"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".46"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".28"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".66"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".72"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".54"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".63"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".92"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".63"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".92"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "logreg_SUPERVISED",
+    "split": "test",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".70"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".53"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".86"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".93"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".83"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 40
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".89"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 60
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".98"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".93"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 100
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_variance",
+    "split": "test",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".59"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".93"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".92"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 40
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".86"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 60
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".84"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 100
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_discharge",
+    "split": "test",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".66"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".46"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".86"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_full",
+    "split": "test",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".84"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".66"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".99"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_full",
+    "split": "test",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".98"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".93"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "test",
+    "N": 60
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".89"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "test",
+    "N": 100
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_full",
+    "split": "test",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".50"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".26"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".74"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".58"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".44"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".21"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".68"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".81"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".62"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".97"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".59"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "dq_logvar",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".49"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".24"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".73"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".53"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".28"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".76"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".56"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".31"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".62"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".37"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".86"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "capacity_slope",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".27"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".10"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".44"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".38"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".18"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".58"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".37"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".18"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".56"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".55"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".29"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".50"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".24"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".75"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "lof",
+    "split": "validation",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".45"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".22"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".68"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "lof",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".35"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".16"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".54"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "lof",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".56"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".29"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "lof",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "lof",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".45"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".18"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".70"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".42"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".19"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".66"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".35"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".16"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".53"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".57"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".30"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "mahalanobis",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".59"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".34"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".83"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".38"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".84"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".66"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".41"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".89"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".92"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "holt[cap]",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".29"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".04"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".57"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".54"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".28"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".62"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".39"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".84"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".64"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".42"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".86"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "logreg_SUPERVISED",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".44"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".21"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".68"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".81"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".62"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".97"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".59"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_variance",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".49"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".22"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".74"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".90"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".99"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".91"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".98"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".86"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".72"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".97"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_discharge",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".52"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".29"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".75"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 20
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".84"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".71"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 40
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".85"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".72"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "dagger",
+   "q": {
+    "metric": "delta_auc_vs_best",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 60
+   },
+   "text": "$^\\dagger$"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".72"
+  },
+  {
+   "csv": "E2_table1_ci",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "severson_full",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".98"
+  }
+ ],
+ "static": []
+}

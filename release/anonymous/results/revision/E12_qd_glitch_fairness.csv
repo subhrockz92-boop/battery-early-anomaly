@@ -1,0 +1,193 @@
+experiment,method,input,dataset,split,N,metric,value,ci_low,ci_high,p_holm,notes,p_raw,family,versus,key
+E12_qd_glitch_fairness,capacity_slope,,severson,test,20,auc_batchsafe,0.6120218579234973,0.35448107448107447,0.8333333333333334,,as in Table 1,,,,original
+E12_qd_glitch_fairness,capacity_slope,,severson,test,20,auc_batchsafe,0.6120218579234973,0.35448107448107447,0.8333333333333334,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,isolation_forest,,severson,test,20,auc_batchsafe,0.4371584699453552,0.24867243867243866,0.6387096774193548,,as in Table 1,,,,original
+E12_qd_glitch_fairness,isolation_forest,,severson,test,20,auc_batchsafe,0.4426229508196721,0.25201586032253764,0.6420657467532467,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,lof,,severson,test,20,auc_batchsafe,0.47540983606557374,0.26663265306122447,0.6941666666666664,,as in Table 1,,,,original
+E12_qd_glitch_fairness,lof,,severson,test,20,auc_batchsafe,0.47540983606557374,0.26663265306122447,0.6941666666666664,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,mahalanobis,,severson,test,20,auc_batchsafe,0.46994535519125685,0.2672351021091396,0.6759259259259259,,as in Table 1,,,,original
+E12_qd_glitch_fairness,mahalanobis,,severson,test,20,auc_batchsafe,0.46994535519125685,0.2672351021091396,0.6759259259259259,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,test,20,auc_batchsafe,0.4644808743169399,0.2753330995792426,0.6614037698412697,,as in Table 1,,,,original
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,test,20,auc_batchsafe,0.4918032786885246,0.289613891285591,0.6977325581395346,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_variance,,severson,test,20,auc_batchsafe,0.7049180327868853,0.5333333333333333,0.8623024138059284,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_variance,,severson,test,20,auc_batchsafe,0.7049180327868853,0.5333333333333333,0.8623024138059284,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_discharge,,severson,test,20,auc_batchsafe,0.7704918032786885,0.5920985499462943,0.9259259259259259,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_discharge,,severson,test,20,auc_batchsafe,0.73224043715847,0.5388501394978079,0.9006384847989538,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_full,,severson,test,20,auc_batchsafe,0.6557377049180327,0.4624261918080676,0.8571631493506492,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_full,,severson,test,20,auc_batchsafe,0.6557377049180327,0.4624261918080676,0.8571631493506492,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,capacity_slope,,severson,validation,20,auc_batchsafe,0.4866666666666667,0.23666397849462364,0.7321428571428571,,as in Table 1,,,,original
+E12_qd_glitch_fairness,capacity_slope,,severson,validation,20,auc_batchsafe,0.4866666666666667,0.23666397849462364,0.7321428571428571,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,isolation_forest,,severson,validation,20,auc_batchsafe,0.2733333333333333,0.1034334975369458,0.44446185997910126,,as in Table 1,,,,original
+E12_qd_glitch_fairness,isolation_forest,,severson,validation,20,auc_batchsafe,0.2733333333333333,0.1034334975369458,0.44446185997910126,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,lof,,severson,validation,20,auc_batchsafe,0.5,0.2352559205500382,0.7533476562499999,,as in Table 1,,,,original
+E12_qd_glitch_fairness,lof,,severson,validation,20,auc_batchsafe,0.5,0.2352559205500382,0.7533476562499999,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,mahalanobis,,severson,validation,20,auc_batchsafe,0.44666666666666666,0.17868058665472458,0.6994441526610642,,as in Table 1,,,,original
+E12_qd_glitch_fairness,mahalanobis,,severson,validation,20,auc_batchsafe,0.44666666666666666,0.17868058665472458,0.6994441526610642,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,validation,20,auc_batchsafe,0.29,0.03514314461580087,0.5663106938844086,,as in Table 1,,,,original
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,validation,20,auc_batchsafe,0.29,0.03514314461580087,0.5663106938844086,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_variance,,severson,validation,20,auc_batchsafe,0.43666666666666665,0.2131400208986416,0.6765231092436972,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_variance,,severson,validation,20,auc_batchsafe,0.43666666666666665,0.2131400208986416,0.6765231092436972,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_discharge,,severson,validation,20,auc_batchsafe,0.49,0.2171255411255411,0.7410714285714286,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_discharge,,severson,validation,20,auc_batchsafe,0.49,0.2171255411255411,0.7410714285714286,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_full,,severson,validation,20,auc_batchsafe,0.5233333333333333,0.29332421875,0.7533476562499999,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_full,,severson,validation,20,auc_batchsafe,0.5233333333333333,0.29332421875,0.7533476562499999,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,capacity_slope,,severson,test,40,auc_batchsafe,0.5956284153005464,0.3354714912280702,0.8273689619732784,,as in Table 1,,,,original
+E12_qd_glitch_fairness,capacity_slope,,severson,test,40,auc_batchsafe,0.6885245901639344,0.45354851848080646,0.8944108005521049,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,isolation_forest,,severson,test,40,auc_batchsafe,0.5901639344262295,0.3845528455284553,0.7762626262626261,,as in Table 1,,,,original
+E12_qd_glitch_fairness,isolation_forest,,severson,test,40,auc_batchsafe,0.5683060109289617,0.35383333333333333,0.7548566308243727,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,lof,,severson,test,40,auc_batchsafe,0.5573770491803278,0.3351190476190476,0.7733877551020405,,as in Table 1,,,,original
+E12_qd_glitch_fairness,lof,,severson,test,40,auc_batchsafe,0.5355191256830601,0.3221666666666667,0.7368421052631579,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,mahalanobis,,severson,test,40,auc_batchsafe,0.6174863387978142,0.41611949127477077,0.7978142076502732,,as in Table 1,,,,original
+E12_qd_glitch_fairness,mahalanobis,,severson,test,40,auc_batchsafe,0.6010928961748634,0.40535549754299754,0.7722884788478848,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,test,40,auc_batchsafe,0.7185792349726776,0.5380357142857143,0.8713089277677767,,as in Table 1,,,,original
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,test,40,auc_batchsafe,0.7540983606557377,0.5906361149110807,0.9013275375939849,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_variance,,severson,test,40,auc_batchsafe,0.9344262295081968,0.8260697032436163,1.0,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_variance,,severson,test,40,auc_batchsafe,0.9344262295081968,0.8260697032436163,1.0,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_discharge,,severson,test,40,auc_batchsafe,0.9180327868852459,0.7989743930533404,1.0,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_discharge,,severson,test,40,auc_batchsafe,0.9508196721311475,0.8594518462124096,1.0,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_full,,severson,test,40,auc_batchsafe,0.8415300546448088,0.656700623864803,0.9878787878787879,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_full,,severson,test,40,auc_batchsafe,0.8415300546448088,0.656700623864803,0.9878787878787879,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,capacity_slope,,severson,validation,40,auc_batchsafe,0.5266666666666666,0.2789415864308106,0.7618316254058436,,as in Table 1,,,,original
+E12_qd_glitch_fairness,capacity_slope,,severson,validation,40,auc_batchsafe,0.5266666666666666,0.2789415864308106,0.7618316254058436,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,isolation_forest,,severson,validation,40,auc_batchsafe,0.38333333333333336,0.17868296760710553,0.5806798135080644,,as in Table 1,,,,original
+E12_qd_glitch_fairness,isolation_forest,,severson,validation,40,auc_batchsafe,0.38333333333333336,0.17868296760710553,0.5806798135080644,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,lof,,severson,validation,40,auc_batchsafe,0.44666666666666666,0.21871279761904763,0.6773354838709678,,as in Table 1,,,,original
+E12_qd_glitch_fairness,lof,,severson,validation,40,auc_batchsafe,0.44666666666666666,0.21871279761904763,0.6773354838709678,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,mahalanobis,,severson,validation,40,auc_batchsafe,0.42333333333333334,0.19120391103149723,0.6562851914414413,,as in Table 1,,,,original
+E12_qd_glitch_fairness,mahalanobis,,severson,validation,40,auc_batchsafe,0.42333333333333334,0.19120391103149723,0.6562851914414413,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,validation,40,auc_batchsafe,0.54,0.27664655172413793,0.796875,,as in Table 1,,,,original
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,validation,40,auc_batchsafe,0.54,0.27664655172413793,0.796875,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_variance,,severson,validation,40,auc_batchsafe,0.7933333333333333,0.6124565972222222,0.9553898809523809,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_variance,,severson,validation,40,auc_batchsafe,0.7933333333333333,0.6124565972222222,0.9553898809523809,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_discharge,,severson,validation,40,auc_batchsafe,0.9,0.7706081552855746,0.9913419913419913,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_discharge,,severson,validation,40,auc_batchsafe,0.9,0.7706081552855746,0.9913419913419913,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_full,,severson,validation,40,auc_batchsafe,0.8433333333333334,0.708460684430512,0.9523809523809523,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_full,,severson,validation,40,auc_batchsafe,0.8433333333333334,0.708460684430512,0.9523809523809523,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,capacity_slope,,severson,test,60,auc_batchsafe,0.6010928961748634,0.34008172713529855,0.8414874353288986,,as in Table 1,,,,original
+E12_qd_glitch_fairness,capacity_slope,,severson,test,60,auc_batchsafe,0.7049180327868853,0.47089169000933706,0.9236172800338409,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,isolation_forest,,severson,test,60,auc_batchsafe,0.5901639344262295,0.37837487746814175,0.7744182429069187,,as in Table 1,,,,original
+E12_qd_glitch_fairness,isolation_forest,,severson,test,60,auc_batchsafe,0.5846994535519126,0.37571847507331374,0.7704942140790743,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,lof,,severson,test,60,auc_batchsafe,0.5628415300546448,0.35226220538720543,0.758978102189781,,as in Table 1,,,,original
+E12_qd_glitch_fairness,lof,,severson,test,60,auc_batchsafe,0.5628415300546448,0.35226220538720543,0.758978102189781,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,mahalanobis,,severson,test,60,auc_batchsafe,0.6721311475409836,0.47997478991596637,0.8378456491173254,,as in Table 1,,,,original
+E12_qd_glitch_fairness,mahalanobis,,severson,test,60,auc_batchsafe,0.6721311475409836,0.47997478991596637,0.8378456491173254,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,test,60,auc_batchsafe,0.7950819672131147,0.6334685778011021,0.9226903251387788,,as in Table 1,,,,original
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,test,60,auc_batchsafe,0.8306010928961749,0.6881720430107527,0.9466133637921188,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_variance,,severson,test,60,auc_batchsafe,0.9617486338797814,0.8888888888888888,1.0,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_variance,,severson,test,60,auc_batchsafe,0.9617486338797814,0.8888888888888888,1.0,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_discharge,,severson,test,60,auc_batchsafe,0.9508196721311475,0.8555482456140351,1.0,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_discharge,,severson,test,60,auc_batchsafe,0.9836065573770492,0.9408584465195247,1.0,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_full,,severson,test,60,auc_batchsafe,0.9836065573770492,0.9342105263157895,1.0,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_full,,severson,test,60,auc_batchsafe,0.9836065573770492,0.9342105263157895,1.0,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,capacity_slope,,severson,validation,60,auc_batchsafe,0.5566666666666666,0.30729181213052176,0.799315956221198,,as in Table 1,,,,original
+E12_qd_glitch_fairness,capacity_slope,,severson,validation,60,auc_batchsafe,0.5566666666666666,0.30729181213052176,0.799315956221198,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,isolation_forest,,severson,validation,60,auc_batchsafe,0.37,0.17549320794148382,0.5625,,as in Table 1,,,,original
+E12_qd_glitch_fairness,isolation_forest,,severson,validation,60,auc_batchsafe,0.37,0.17549320794148382,0.5625,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,lof,,severson,validation,60,auc_batchsafe,0.35,0.16175284629981027,0.5429974724264705,,as in Table 1,,,,original
+E12_qd_glitch_fairness,lof,,severson,validation,60,auc_batchsafe,0.35,0.16175284629981027,0.5429974724264705,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,mahalanobis,,severson,validation,60,auc_batchsafe,0.3466666666666667,0.1648449500768049,0.5313020833333331,,as in Table 1,,,,original
+E12_qd_glitch_fairness,mahalanobis,,severson,validation,60,auc_batchsafe,0.3466666666666667,0.1648449500768049,0.5313020833333331,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,validation,60,auc_batchsafe,0.62,0.38928660968660966,0.8423149905123338,,as in Table 1,,,,original
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,validation,60,auc_batchsafe,0.62,0.38928660968660966,0.8423149905123338,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_variance,,severson,validation,60,auc_batchsafe,0.8066666666666666,0.6239714285714286,0.968654486677116,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_variance,,severson,validation,60,auc_batchsafe,0.8066666666666666,0.6239714285714286,0.968654486677116,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_discharge,,severson,validation,60,auc_batchsafe,0.9066666666666666,0.799266353046595,0.9811912225705329,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_discharge,,severson,validation,60,auc_batchsafe,0.9066666666666666,0.799266353046595,0.9811912225705329,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_full,,severson,validation,60,auc_batchsafe,0.8533333333333334,0.7205794817927171,0.9583447802197802,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_full,,severson,validation,60,auc_batchsafe,0.8533333333333334,0.7205794817927171,0.9583447802197802,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,capacity_slope,,severson,test,100,auc_batchsafe,0.6994535519125683,0.46111027944111777,0.9235294117647059,,as in Table 1,,,,original
+E12_qd_glitch_fairness,capacity_slope,,severson,test,100,auc_batchsafe,0.73224043715847,0.5039634146341463,0.9496040723981899,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,isolation_forest,,severson,test,100,auc_batchsafe,0.6120218579234973,0.4065734989648033,0.8042159090909089,,as in Table 1,,,,original
+E12_qd_glitch_fairness,isolation_forest,,severson,test,100,auc_batchsafe,0.6010928961748634,0.3918772032902468,0.7864615091463415,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,lof,,severson,test,100,auc_batchsafe,0.5956284153005464,0.38654984721161195,0.7857305194805194,,as in Table 1,,,,original
+E12_qd_glitch_fairness,lof,,severson,test,100,auc_batchsafe,0.5901639344262295,0.38280275974025973,0.7772996719775068,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,mahalanobis,,severson,test,100,auc_batchsafe,0.639344262295082,0.44925559947299076,0.8153846153846154,,as in Table 1,,,,original
+E12_qd_glitch_fairness,mahalanobis,,severson,test,100,auc_batchsafe,0.6338797814207651,0.44535480859010274,0.8059724106739032,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,test,100,auc_batchsafe,0.7950819672131147,0.6344086021505376,0.9215762867647058,,as in Table 1,,,,original
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,test,100,auc_batchsafe,0.8306010928961749,0.6890080828133862,0.9428652597402597,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_variance,,severson,test,100,auc_batchsafe,0.9781420765027322,0.9255785064278492,1.0,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_variance,,severson,test,100,auc_batchsafe,0.9781420765027322,0.9255785064278492,1.0,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_discharge,,severson,test,100,auc_batchsafe,0.9398907103825137,0.8405652173913043,1.0,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_discharge,,severson,test,100,auc_batchsafe,0.9726775956284153,0.9107794917654073,1.0,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_full,,severson,test,100,auc_batchsafe,0.9617486338797814,0.8933076923076922,1.0,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_full,,severson,test,100,auc_batchsafe,0.9617486338797814,0.8933076923076922,1.0,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,capacity_slope,,severson,validation,100,auc_batchsafe,0.6233333333333333,0.3655425219941349,0.8566436251920122,,as in Table 1,,,,original
+E12_qd_glitch_fairness,capacity_slope,,severson,validation,100,auc_batchsafe,0.6233333333333333,0.3655425219941349,0.8566436251920122,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,isolation_forest,,severson,validation,100,auc_batchsafe,0.55,0.2941008882185353,0.7734643075980391,,as in Table 1,,,,original
+E12_qd_glitch_fairness,isolation_forest,,severson,validation,100,auc_batchsafe,0.55,0.2941008882185353,0.7734643075980391,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,lof,,severson,validation,100,auc_batchsafe,0.56,0.28835968135189494,0.7943345275414238,,as in Table 1,,,,original
+E12_qd_glitch_fairness,lof,,severson,validation,100,auc_batchsafe,0.56,0.28835968135189494,0.7943345275414238,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,mahalanobis,,severson,validation,100,auc_batchsafe,0.5666666666666667,0.2968605324074074,0.8005750868055554,,as in Table 1,,,,original
+E12_qd_glitch_fairness,mahalanobis,,severson,validation,100,auc_batchsafe,0.5666666666666667,0.2968605324074074,0.8005750868055554,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,validation,100,auc_batchsafe,0.6433333333333333,0.42316442985893415,0.860005376344086,,as in Table 1,,,,original
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,validation,100,auc_batchsafe,0.6433333333333333,0.42316442985893415,0.860005376344086,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_variance,,severson,validation,100,auc_batchsafe,0.79,0.59,0.9544583768721697,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_variance,,severson,validation,100,auc_batchsafe,0.79,0.59,0.9544583768721697,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_discharge,,severson,validation,100,auc_batchsafe,0.86,0.7204301075268817,0.9655214672075727,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_discharge,,severson,validation,100,auc_batchsafe,0.86,0.7204301075268817,0.9655214672075727,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,severson_full,,severson,validation,100,auc_batchsafe,0.8666666666666667,0.7168413978494623,0.978494623655914,,as in Table 1,,,,original
+E12_qd_glitch_fairness,severson_full,,severson,validation,100,auc_batchsafe,0.8666666666666667,0.7168413978494623,0.978494623655914,,"QD glitches b1c0 c12, b1c18 c40 replaced by the previous cycle",,,,cleaned
+E12_qd_glitch_fairness,capacity_slope,,severson,test,20,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,isolation_forest,,severson,test,20,delta_auc_cleaned_minus_original,0.005464480874316946,0.0,0.03158312447786094,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,lof,,severson,test,20,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,mahalanobis,,severson,test,20,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,test,20,delta_auc_cleaned_minus_original,0.027322404371584674,0.0,0.10227272727272724,1.0,"paired bootstrap 20,000 within batch",0.7263,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,severson_variance,,severson,test,20,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,severson_discharge,,severson,test,20,delta_auc_cleaned_minus_original,-0.03825136612021851,-0.13636363636363635,0.0,1.0,"paired bootstrap 20,000 within batch",0.7211,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,severson_full,,severson,test,20,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,capacity_slope,,severson,test,40,delta_auc_cleaned_minus_original,0.09289617486338797,0.0,0.24489795918367352,1.0,"paired bootstrap 20,000 within batch",0.2465,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,isolation_forest,,severson,test,40,delta_auc_cleaned_minus_original,-0.021857923497267784,-0.10256410256410259,0.023076923076922995,1.0,"paired bootstrap 20,000 within batch",0.7935,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,lof,,severson,test,40,delta_auc_cleaned_minus_original,-0.021857923497267673,-0.08791208791208793,0.0,1.0,"paired bootstrap 20,000 within batch",0.7317,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,mahalanobis,,severson,test,40,delta_auc_cleaned_minus_original,-0.016393442622950838,-0.07058823529411762,0.0,1.0,"paired bootstrap 20,000 within batch",0.7686,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,test,40,delta_auc_cleaned_minus_original,0.03551912568306004,0.0,0.12698412698412698,1.0,"paired bootstrap 20,000 within batch",0.7211,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,severson_variance,,severson,test,40,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,severson_discharge,,severson,test,40,delta_auc_cleaned_minus_original,0.032786885245901565,0.0,0.11932923924877427,1.0,"paired bootstrap 20,000 within batch",0.7215,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,severson_full,,severson,test,40,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,capacity_slope,,severson,test,60,delta_auc_cleaned_minus_original,0.10382513661202186,0.0,0.275,1.0,"paired bootstrap 20,000 within batch",0.2465,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,isolation_forest,,severson,test,60,delta_auc_cleaned_minus_original,-0.005464480874316946,-0.031088082901554404,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,lof,,severson,test,60,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,mahalanobis,,severson,test,60,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,test,60,delta_auc_cleaned_minus_original,0.03551912568306015,0.0,0.12698412698412698,1.0,"paired bootstrap 20,000 within batch",0.7211,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,severson_variance,,severson,test,60,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,severson_discharge,,severson,test,60,delta_auc_cleaned_minus_original,0.032786885245901676,0.0,0.11932923924877427,1.0,"paired bootstrap 20,000 within batch",0.7215,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,severson_full,,severson,test,60,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,capacity_slope,,severson,test,100,delta_auc_cleaned_minus_original,0.032786885245901676,0.0,0.11932923924877427,1.0,"paired bootstrap 20,000 within batch",0.7215,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,isolation_forest,,severson,test,100,delta_auc_cleaned_minus_original,-0.010928961748633892,-0.051548054539408084,0.0,1.0,"paired bootstrap 20,000 within batch",0.8798,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,lof,,severson,test,100,delta_auc_cleaned_minus_original,-0.005464480874316946,-0.03191702127659573,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,mahalanobis,,severson,test,100,delta_auc_cleaned_minus_original,-0.005464480874316946,-0.031917021276595736,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,test,100,delta_auc_cleaned_minus_original,0.03551912568306015,0.0,0.12698412698412698,1.0,"paired bootstrap 20,000 within batch",0.7211,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,severson_variance,,severson,test,100,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,severson_discharge,,severson,test,100,delta_auc_cleaned_minus_original,0.032786885245901565,0.0,0.11932923924877427,1.0,"paired bootstrap 20,000 within batch",0.7215,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,severson_full,,severson,test,100,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), test",original,
+E12_qd_glitch_fairness,capacity_slope,,severson,validation,20,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,isolation_forest,,severson,validation,20,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,lof,,severson,validation,20,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,mahalanobis,,severson,validation,20,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,validation,20,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,severson_variance,,severson,validation,20,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,severson_discharge,,severson,validation,20,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,severson_full,,severson,validation,20,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,capacity_slope,,severson,validation,40,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,isolation_forest,,severson,validation,40,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,lof,,severson,validation,40,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,mahalanobis,,severson,validation,40,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,validation,40,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,severson_variance,,severson,validation,40,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,severson_discharge,,severson,validation,40,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,severson_full,,severson,validation,40,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,capacity_slope,,severson,validation,60,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,isolation_forest,,severson,validation,60,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,lof,,severson,validation,60,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,mahalanobis,,severson,validation,60,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,validation,60,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,severson_variance,,severson,validation,60,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,severson_discharge,,severson,validation,60,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,severson_full,,severson,validation,60,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,capacity_slope,,severson,validation,100,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,isolation_forest,,severson,validation,100,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,lof,,severson,validation,100,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,mahalanobis,,severson,validation,100,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,logreg_SUPERVISED,,severson,validation,100,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,severson_variance,,severson,validation,100,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,severson_discharge,,severson,validation,100,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,
+E12_qd_glitch_fairness,severson_full,,severson,validation,100,delta_auc_cleaned_minus_original,0.0,0.0,0.0,1.0,"paired bootstrap 20,000 within batch",1.0,"E12 (8 methods x 4 N), validation",original,

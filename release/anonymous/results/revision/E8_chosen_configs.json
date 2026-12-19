@@ -1,0 +1,594 @@
+{
+ "arima[cap] N=20": {
+  "config": {
+   "order": [
+    1,
+    1,
+    0
+   ],
+   "frac": 0.7
+  },
+  "cv_auc": 0.5555555555555556,
+  "index_in_grid": 2,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "holt[cap] N=20": {
+  "config": {
+   "a": 0.1,
+   "b": 0.3
+  },
+  "cv_auc": 0.7283950617283951,
+  "index_in_grid": 3,
+  "grid_size": 10,
+  "is_v2_setting": false
+ },
+ "kalman[cap] N=20": {
+  "config": {
+   "r_level": 0.001,
+   "r_slope": 0.01
+  },
+  "cv_auc": 0.7037037037037037,
+  "index_in_grid": 2,
+  "grid_size": 17,
+  "is_v2_setting": false
+ },
+ "cusum[cap] N=20": {
+  "config": {
+   "window": "c20",
+   "k": 0.25
+  },
+  "cv_auc": 0.595679012345679,
+  "index_in_grid": 8,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "dtw_knn[cap] N=20": {
+  "config": {
+   "band": 0.05,
+   "k": 10
+  },
+  "cv_auc": 0.6666666666666666,
+  "index_in_grid": 4,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "lstm_ae[cap] N=20": {
+  "config": {
+   "hidden": 16,
+   "epochs": 300,
+   "early_stop": false
+  },
+  "cv_auc": 0.6111111111111112,
+  "index_in_grid": 0,
+  "grid_size": 7,
+  "is_v2_setting": true
+ },
+ "rocket_SUPERVISED[cap] N=20": {
+  "config": {
+   "n_kernels": 5000
+  },
+  "cv_auc": 0.7222222222222222,
+  "index_in_grid": 2,
+  "grid_size": 3,
+  "is_v2_setting": false
+ },
+ "arima[drift] N=20": {
+  "config": {
+   "order": [
+    2,
+    1,
+    0
+   ],
+   "frac": 0.5
+  },
+  "cv_auc": 0.6296296296296297,
+  "index_in_grid": 9,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "holt[drift] N=20": {
+  "config": {
+   "a": 0.5,
+   "b": 0.3
+  },
+  "cv_auc": 0.38271604938271603,
+  "index_in_grid": 9,
+  "grid_size": 10,
+  "is_v2_setting": false
+ },
+ "kalman[drift] N=20": {
+  "config": {
+   "r_level": 0.001,
+   "r_slope": 0.1
+  },
+  "cv_auc": 0.43209876543209874,
+  "index_in_grid": 3,
+  "grid_size": 17,
+  "is_v2_setting": false
+ },
+ "cusum[drift] N=20": {
+  "config": {
+   "window": "c10",
+   "k": 2.0
+  },
+  "cv_auc": 0.48148148148148145,
+  "index_in_grid": 7,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "dtw_knn[drift] N=20": {
+  "config": {
+   "band": 0.1,
+   "k": 5
+  },
+  "cv_auc": 0.6790123456790124,
+  "index_in_grid": 0,
+  "grid_size": 12,
+  "is_v2_setting": true
+ },
+ "lstm_ae[drift] N=20": {
+  "config": {
+   "hidden": 16,
+   "epochs": 300,
+   "early_stop": false
+  },
+  "cv_auc": 0.5987654320987654,
+  "index_in_grid": 0,
+  "grid_size": 7,
+  "is_v2_setting": true
+ },
+ "rocket_SUPERVISED[drift] N=20": {
+  "config": {
+   "n_kernels": 5000
+  },
+  "cv_auc": 0.6481481481481481,
+  "index_in_grid": 2,
+  "grid_size": 3,
+  "is_v2_setting": false
+ },
+ "arima[cap] N=40": {
+  "config": {
+   "order": [
+    2,
+    1,
+    0
+   ],
+   "frac": 0.7
+  },
+  "cv_auc": 0.654320987654321,
+  "index_in_grid": 11,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "holt[cap] N=40": {
+  "config": {
+   "a": 0.1,
+   "b": 0.1
+  },
+  "cv_auc": 0.7530864197530864,
+  "index_in_grid": 2,
+  "grid_size": 10,
+  "is_v2_setting": false
+ },
+ "kalman[cap] N=40": {
+  "config": {
+   "r_level": 1,
+   "r_slope": 0.001
+  },
+  "cv_auc": 0.6975308641975309,
+  "index_in_grid": 13,
+  "grid_size": 17,
+  "is_v2_setting": false
+ },
+ "cusum[cap] N=40": {
+  "config": {
+   "window": "q25",
+   "k": 0.5
+  },
+  "cv_auc": 0.7530864197530864,
+  "index_in_grid": 0,
+  "grid_size": 12,
+  "is_v2_setting": true
+ },
+ "dtw_knn[cap] N=40": {
+  "config": {
+   "band": 0.05,
+   "k": 10
+  },
+  "cv_auc": 0.6419753086419753,
+  "index_in_grid": 4,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "lstm_ae[cap] N=40": {
+  "config": {
+   "hidden": 16,
+   "epochs": 300,
+   "early_stop": false
+  },
+  "cv_auc": 0.5802469135802469,
+  "index_in_grid": 0,
+  "grid_size": 7,
+  "is_v2_setting": true
+ },
+ "rocket_SUPERVISED[cap] N=40": {
+  "config": {
+   "n_kernels": 5000
+  },
+  "cv_auc": 0.7592592592592593,
+  "index_in_grid": 2,
+  "grid_size": 3,
+  "is_v2_setting": false
+ },
+ "arima[drift] N=40": {
+  "config": {
+   "order": [
+    0,
+    1,
+    1
+   ],
+   "frac": 0.7
+  },
+  "cv_auc": 0.6728395061728395,
+  "index_in_grid": 5,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "holt[drift] N=40": {
+  "config": {
+   "a": 0.1,
+   "b": 0.3
+  },
+  "cv_auc": 0.6358024691358025,
+  "index_in_grid": 3,
+  "grid_size": 10,
+  "is_v2_setting": false
+ },
+ "kalman[drift] N=40": {
+  "config": {
+   "r_level": 0.001,
+   "r_slope": 0.001
+  },
+  "cv_auc": 0.43209876543209874,
+  "index_in_grid": 1,
+  "grid_size": 17,
+  "is_v2_setting": false
+ },
+ "cusum[drift] N=40": {
+  "config": {
+   "window": "q25",
+   "k": 1.0
+  },
+  "cv_auc": 0.4444444444444444,
+  "index_in_grid": 2,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "dtw_knn[drift] N=40": {
+  "config": {
+   "band": 0.1,
+   "k": 5
+  },
+  "cv_auc": 0.6790123456790124,
+  "index_in_grid": 0,
+  "grid_size": 12,
+  "is_v2_setting": true
+ },
+ "lstm_ae[drift] N=40": {
+  "config": {
+   "hidden": 32,
+   "epochs": 100,
+   "early_stop": true
+  },
+  "cv_auc": 0.6296296296296297,
+  "index_in_grid": 4,
+  "grid_size": 7,
+  "is_v2_setting": false
+ },
+ "rocket_SUPERVISED[drift] N=40": {
+  "config": {
+   "n_kernels": 5000
+  },
+  "cv_auc": 0.6419753086419753,
+  "index_in_grid": 2,
+  "grid_size": 3,
+  "is_v2_setting": false
+ },
+ "arima[cap] N=60": {
+  "config": {
+   "order": [
+    1,
+    1,
+    0
+   ],
+   "frac": 0.7
+  },
+  "cv_auc": 0.5493827160493827,
+  "index_in_grid": 2,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "holt[cap] N=60": {
+  "config": {
+   "a": 0.3,
+   "b": 0.1
+  },
+  "cv_auc": 0.7530864197530864,
+  "index_in_grid": 5,
+  "grid_size": 10,
+  "is_v2_setting": false
+ },
+ "kalman[cap] N=60": {
+  "config": {
+   "r_level": 1,
+   "r_slope": 0.001
+  },
+  "cv_auc": 0.691358024691358,
+  "index_in_grid": 13,
+  "grid_size": 17,
+  "is_v2_setting": false
+ },
+ "cusum[cap] N=60": {
+  "config": {
+   "window": "c10",
+   "k": 0.25
+  },
+  "cv_auc": 0.7283950617283951,
+  "index_in_grid": 4,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "dtw_knn[cap] N=60": {
+  "config": {
+   "band": 0.2,
+   "k": 5
+  },
+  "cv_auc": 0.654320987654321,
+  "index_in_grid": 10,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "lstm_ae[cap] N=60": {
+  "config": {
+   "hidden": 16,
+   "epochs": 300,
+   "early_stop": false
+  },
+  "cv_auc": 0.5802469135802469,
+  "index_in_grid": 0,
+  "grid_size": 7,
+  "is_v2_setting": true
+ },
+ "rocket_SUPERVISED[cap] N=60": {
+  "config": {
+   "n_kernels": 2000
+  },
+  "cv_auc": 0.5555555555555556,
+  "index_in_grid": 0,
+  "grid_size": 3,
+  "is_v2_setting": true
+ },
+ "arima[drift] N=60": {
+  "config": {
+   "order": [
+    1,
+    1,
+    0
+   ],
+   "frac": 0.6
+  },
+  "cv_auc": 0.6728395061728395,
+  "index_in_grid": 0,
+  "grid_size": 12,
+  "is_v2_setting": true
+ },
+ "holt[drift] N=60": {
+  "config": {
+   "a": 0.3,
+   "b": 0.3
+  },
+  "cv_auc": 0.5925925925925926,
+  "index_in_grid": 6,
+  "grid_size": 10,
+  "is_v2_setting": false
+ },
+ "kalman[drift] N=60": {
+  "config": {
+   "r_level": 0.001,
+   "r_slope": 0.01
+  },
+  "cv_auc": 0.5493827160493827,
+  "index_in_grid": 2,
+  "grid_size": 17,
+  "is_v2_setting": false
+ },
+ "cusum[drift] N=60": {
+  "config": {
+   "window": "c20",
+   "k": 0.25
+  },
+  "cv_auc": 0.4567901234567901,
+  "index_in_grid": 8,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "dtw_knn[drift] N=60": {
+  "config": {
+   "band": 0.2,
+   "k": 5
+  },
+  "cv_auc": 0.654320987654321,
+  "index_in_grid": 10,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "lstm_ae[drift] N=60": {
+  "config": {
+   "hidden": 16,
+   "epochs": 50,
+   "early_stop": true
+  },
+  "cv_auc": 0.5864197530864198,
+  "index_in_grid": 1,
+  "grid_size": 7,
+  "is_v2_setting": false
+ },
+ "rocket_SUPERVISED[drift] N=60": {
+  "config": {
+   "n_kernels": 5000
+  },
+  "cv_auc": 0.6358024691358025,
+  "index_in_grid": 2,
+  "grid_size": 3,
+  "is_v2_setting": false
+ },
+ "arima[cap] N=100": {
+  "config": {
+   "order": [
+    0,
+    1,
+    1
+   ],
+   "frac": 0.5
+  },
+  "cv_auc": 0.5802469135802469,
+  "index_in_grid": 3,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "holt[cap] N=100": {
+  "config": {
+   "a": 0.3,
+   "b": 0.1
+  },
+  "cv_auc": 0.8271604938271605,
+  "index_in_grid": 5,
+  "grid_size": 10,
+  "is_v2_setting": false
+ },
+ "kalman[cap] N=100": {
+  "config": {
+   "r_level": null,
+   "r_slope": null
+  },
+  "cv_auc": 0.8395061728395061,
+  "index_in_grid": 0,
+  "grid_size": 17,
+  "is_v2_setting": true
+ },
+ "cusum[cap] N=100": {
+  "config": {
+   "window": "c10",
+   "k": 0.25
+  },
+  "cv_auc": 0.7283950617283951,
+  "index_in_grid": 4,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "dtw_knn[cap] N=100": {
+  "config": {
+   "band": 0.2,
+   "k": 1
+  },
+  "cv_auc": 0.7376543209876543,
+  "index_in_grid": 8,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "lstm_ae[cap] N=100": {
+  "config": {
+   "hidden": 16,
+   "epochs": 300,
+   "early_stop": false
+  },
+  "cv_auc": 0.7716049382716049,
+  "index_in_grid": 0,
+  "grid_size": 7,
+  "is_v2_setting": true
+ },
+ "rocket_SUPERVISED[cap] N=100": {
+  "config": {
+   "n_kernels": 5000
+  },
+  "cv_auc": 0.6481481481481481,
+  "index_in_grid": 2,
+  "grid_size": 3,
+  "is_v2_setting": false
+ },
+ "arima[drift] N=100": {
+  "config": {
+   "order": [
+    1,
+    1,
+    1
+   ],
+   "frac": 0.5
+  },
+  "cv_auc": 0.6419753086419753,
+  "index_in_grid": 6,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "holt[drift] N=100": {
+  "config": {
+   "a": null,
+   "b": null
+  },
+  "cv_auc": 0.654320987654321,
+  "index_in_grid": 0,
+  "grid_size": 10,
+  "is_v2_setting": true
+ },
+ "kalman[drift] N=100": {
+  "config": {
+   "r_level": null,
+   "r_slope": null
+  },
+  "cv_auc": 0.7222222222222222,
+  "index_in_grid": 0,
+  "grid_size": 17,
+  "is_v2_setting": true
+ },
+ "cusum[drift] N=100": {
+  "config": {
+   "window": "q25",
+   "k": 0.5
+  },
+  "cv_auc": 0.43209876543209874,
+  "index_in_grid": 0,
+  "grid_size": 12,
+  "is_v2_setting": true
+ },
+ "dtw_knn[drift] N=100": {
+  "config": {
+   "band": 0.1,
+   "k": 3
+  },
+  "cv_auc": 0.6296296296296297,
+  "index_in_grid": 6,
+  "grid_size": 12,
+  "is_v2_setting": false
+ },
+ "lstm_ae[drift] N=100": {
+  "config": {
+   "hidden": 16,
+   "epochs": 300,
+   "early_stop": false
+  },
+  "cv_auc": 0.5987654320987654,
+  "index_in_grid": 0,
+  "grid_size": 7,
+  "is_v2_setting": true
+ },
+ "rocket_SUPERVISED[drift] N=100": {
+  "config": {
+   "n_kernels": 5000
+  },
+  "cv_auc": 0.691358024691358,
+  "index_in_grid": 2,
+  "grid_size": 3,
+  "is_v2_setting": false
+ }
+}

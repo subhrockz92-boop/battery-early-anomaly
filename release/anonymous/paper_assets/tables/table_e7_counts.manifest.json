@@ -1,0 +1,513 @@
+{
+ "values": [
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "test",
+    "family": "batch 1",
+    "key": "q=0.10"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "test",
+    "family": "batch 1",
+    "key": "q=0.10"
+   },
+   "text": "19"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "test",
+    "family": "batch 1",
+    "key": "q=0.25"
+   },
+   "text": "7"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "test",
+    "family": "batch 1",
+    "key": "q=0.25"
+   },
+   "text": "14"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "test",
+    "family": "batch 1",
+    "key": "q=0.33"
+   },
+   "text": "8"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "test",
+    "family": "batch 1",
+    "key": "q=0.33"
+   },
+   "text": "13"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "test",
+    "family": "batch 2",
+    "key": "q=0.10"
+   },
+   "text": "3"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "test",
+    "family": "batch 2",
+    "key": "q=0.10"
+   },
+   "text": "19"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "test",
+    "family": "batch 2",
+    "key": "q=0.25"
+   },
+   "text": "5"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "test",
+    "family": "batch 2",
+    "key": "q=0.25"
+   },
+   "text": "17"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "test",
+    "family": "batch 2",
+    "key": "q=0.33"
+   },
+   "text": "5"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "test",
+    "family": "batch 2",
+    "key": "q=0.33"
+   },
+   "text": "17"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "validation",
+    "family": "batch 3",
+    "key": "q=0.10"
+   },
+   "text": "4"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "validation",
+    "family": "batch 3",
+    "key": "q=0.10"
+   },
+   "text": "36"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "validation",
+    "family": "batch 3",
+    "key": "q=0.25"
+   },
+   "text": "10"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "validation",
+    "family": "batch 3",
+    "key": "q=0.25"
+   },
+   "text": "30"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "validation",
+    "family": "batch 3",
+    "key": "q=0.33"
+   },
+   "text": "13"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "validation",
+    "family": "batch 3",
+    "key": "q=0.33"
+   },
+   "text": "27"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "train",
+    "family": "batch 1",
+    "key": "q=0.10"
+   },
+   "text": "3"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "train",
+    "family": "batch 1",
+    "key": "q=0.10"
+   },
+   "text": "17"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "train",
+    "family": "batch 1",
+    "key": "q=0.25"
+   },
+   "text": "4"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "train",
+    "family": "batch 1",
+    "key": "q=0.25"
+   },
+   "text": "16"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "train",
+    "family": "batch 1",
+    "key": "q=0.33"
+   },
+   "text": "6"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "train",
+    "family": "batch 1",
+    "key": "q=0.33"
+   },
+   "text": "14"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "train",
+    "family": "batch 2",
+    "key": "q=0.10"
+   },
+   "text": "2"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "train",
+    "family": "batch 2",
+    "key": "q=0.10"
+   },
+   "text": "19"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "train",
+    "family": "batch 2",
+    "key": "q=0.25"
+   },
+   "text": "7"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "train",
+    "family": "batch 2",
+    "key": "q=0.25"
+   },
+   "text": "14"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "split": "train",
+    "family": "batch 2",
+    "key": "q=0.33"
+   },
+   "text": "9"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "split": "train",
+    "family": "batch 2",
+    "key": "q=0.33"
+   },
+   "text": "12"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "dataset": "hust",
+    "split": "hust",
+    "key": "q=0.10"
+   },
+   "text": "8"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "dataset": "hust",
+    "split": "hust",
+    "key": "q=0.10"
+   },
+   "text": "69"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "dataset": "hust",
+    "split": "hust",
+    "key": "q=0.25"
+   },
+   "text": "20"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "dataset": "hust",
+    "split": "hust",
+    "key": "q=0.25"
+   },
+   "text": "57"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "dataset": "hust",
+    "split": "hust",
+    "key": "q=0.33"
+   },
+   "text": "26"
+  },
+  {
+   "csv": "E7_label_sensitivity",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_neg",
+    "dataset": "hust",
+    "split": "hust",
+    "key": "q=0.33"
+   },
+   "text": "51"
+  }
+ ],
+ "static": [
+  "0.10",
+  "0.25",
+  "0.33"
+ ]
+}

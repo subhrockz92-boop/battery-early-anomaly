@@ -1,0 +1,2709 @@
+{
+ "values": [
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".44"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".59"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 40
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".59"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 60
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".27"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".38"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".37"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".55"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".48"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".56"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 40
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".56"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 60
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".60"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".50"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".45"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".35"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".56"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".47"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".62"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 40
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".67"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 60
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".64"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".45"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".42"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".35"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".57"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".68"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".52"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 40
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".51"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 60
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".49"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".47"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".44"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".37"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".31"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": ".44"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": ".52"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   },
+   "text": ".57"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200
+   },
+   "text": ".64"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 40
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".46"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 60
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".54"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".53"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".46"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".32"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".38"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": ".48"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": ".51"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   },
+   "text": ".52"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200
+   },
+   "text": ".63"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".73"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".74"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".68"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".44"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".46"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".38"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".46"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": ".43"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": ".38"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   },
+   "text": ".42"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200
+   },
+   "text": ".45"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[dq_curve]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".55"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".66"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".59"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 60
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".50"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".23"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".31"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".26"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".26"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": ".36"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": ".41"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   },
+   "text": ".42"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200
+   },
+   "text": ".48"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "isolation_forest[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".54"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".64"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 40
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 60
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".52"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".51"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".39"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".37"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".33"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": ".47"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": ".46"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   },
+   "text": ".49"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200
+   },
+   "text": ".53"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "lof[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".57"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".62"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 40
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".54"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 60
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".46"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".31"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".38"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 40
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".35"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".24"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": ".41"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": ""
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": ".48"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   },
+   "text": ".47"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200
+   },
+   "text": ".49"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "method": "mahalanobis[pca_code]",
+    "metric": "delta_auc_vs_ours",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 20
+   },
+   "text": ".74"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 20
+   },
+   "text": ".50"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 50
+   },
+   "text": ".48"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   },
+   "text": ".93"
+  },
+  {
+   "csv": "E3_detectors_dq",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 200
+   },
+   "text": ".89"
+  }
+ ],
+ "static": []
+}

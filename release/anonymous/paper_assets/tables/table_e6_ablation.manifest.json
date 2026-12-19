@@ -1,0 +1,1304 @@
+{
+ "values": [
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "severson",
+    "split": "train",
+    "family": "main data",
+    "key": "PC1"
+   },
+   "text": "95.9"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "severson",
+    "split": "train",
+    "family": "main data",
+    "key": "PC2"
+   },
+   "text": "4.0"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "severson",
+    "split": "train",
+    "family": "main data",
+    "key": "PC3"
+   },
+   "text": "0.0"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "severson",
+    "split": "train",
+    "family": "main data",
+    "key": "PC4"
+   },
+   "text": "0.0"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "severson",
+    "split": "train",
+    "family": "main data",
+    "key": "PC5"
+   },
+   "text": "0.0"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "severson",
+    "split": "train",
+    "family": "clean corrupt curves",
+    "key": "PC1"
+   },
+   "text": "95.9"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "severson",
+    "split": "train",
+    "family": "clean corrupt curves",
+    "key": "PC2"
+   },
+   "text": "2.3"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "severson",
+    "split": "train",
+    "family": "clean corrupt curves",
+    "key": "PC3"
+   },
+   "text": "1.0"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "severson",
+    "split": "train",
+    "family": "clean corrupt curves",
+    "key": "PC4"
+   },
+   "text": "0.6"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "severson",
+    "split": "train",
+    "family": "clean corrupt curves",
+    "key": "PC5"
+   },
+   "text": "0.1"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "hust",
+    "split": "hust",
+    "family": "main data",
+    "key": "PC1"
+   },
+   "text": "88.3"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "hust",
+    "split": "hust",
+    "family": "main data",
+    "key": "PC2"
+   },
+   "text": "10.8"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "hust",
+    "split": "hust",
+    "family": "main data",
+    "key": "PC3"
+   },
+   "text": "0.7"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "hust",
+    "split": "hust",
+    "family": "main data",
+    "key": "PC4"
+   },
+   "text": "0.1"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "dataset": "hust",
+    "split": "hust",
+    "family": "main data",
+    "key": "PC5"
+   },
+   "text": "0.0"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40,
+    "key": "main"
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60,
+    "key": "main"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100,
+    "key": "main"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40,
+    "key": "main"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60,
+    "key": "main"
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100,
+    "key": "main"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "main"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40,
+    "key": "K=1"
+   },
+   "text": ".92"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60,
+    "key": "K=1"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100,
+    "key": "K=1"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40,
+    "key": "K=1"
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60,
+    "key": "K=1"
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100,
+    "key": "K=1"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "K=1"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40,
+    "key": "K=2"
+   },
+   "text": ".93"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60,
+    "key": "K=2"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100,
+    "key": "K=2"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40,
+    "key": "K=2"
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60,
+    "key": "K=2"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100,
+    "key": "K=2"
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "K=2"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40,
+    "key": "K=3"
+   },
+   "text": ".93"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60,
+    "key": "K=3"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100,
+    "key": "K=3"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40,
+    "key": "K=3"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60,
+    "key": "K=3"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100,
+    "key": "K=3"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "K=3"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40,
+    "key": "K=10"
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60,
+    "key": "K=10"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100,
+    "key": "K=10"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40,
+    "key": "K=10"
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60,
+    "key": "K=10"
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100,
+    "key": "K=10"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "K=10"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40,
+    "key": "ref=5"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60,
+    "key": "ref=5"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100,
+    "key": "ref=5"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40,
+    "key": "ref=5"
+   },
+   "text": ".86"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60,
+    "key": "ref=5"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100,
+    "key": "ref=5"
+   },
+   "text": ".75"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "ref=5"
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40,
+    "key": "ref=20"
+   },
+   "text": ".89"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60,
+    "key": "ref=20"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100,
+    "key": "ref=20"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40,
+    "key": "ref=20"
+   },
+   "text": ".70"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60,
+    "key": "ref=20"
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100,
+    "key": "ref=20"
+   },
+   "text": ".75"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "ref=20"
+   },
+   "text": ".91"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40,
+    "key": "grid=100"
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60,
+    "key": "grid=100"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100,
+    "key": "grid=100"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40,
+    "key": "grid=100"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60,
+    "key": "grid=100"
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100,
+    "key": "grid=100"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "grid=100"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40,
+    "key": "grid=400"
+   },
+   "text": ".93"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60,
+    "key": "grid=400"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100,
+    "key": "grid=400"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40,
+    "key": "grid=400"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60,
+    "key": "grid=400"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100,
+    "key": "grid=400"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "grid=400"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40,
+    "key": "window=11-N"
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60,
+    "key": "window=11-N"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100,
+    "key": "window=11-N"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40,
+    "key": "window=11-N"
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60,
+    "key": "window=11-N"
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100,
+    "key": "window=11-N"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100,
+    "key": "window=11-N"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 40,
+    "key": "clean corrupt curves"
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 60,
+    "key": "clean corrupt curves"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "test",
+    "N": 100,
+    "key": "clean corrupt curves"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 40,
+    "key": "clean corrupt curves"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 60,
+    "key": "clean corrupt curves"
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E6_ablation",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_batchsafe",
+    "split": "validation",
+    "N": 100,
+    "key": "clean corrupt curves"
+   },
+   "text": ".78"
+  }
+ ],
+ "static": []
+}
