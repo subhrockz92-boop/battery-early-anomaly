@@ -1,0 +1,235 @@
+experiment,method,input,dataset,split,N,metric,value,ci_low,ci_high,p_holm,notes,p_raw,family,versus,key
+E10_alarms,pca_drift,,severson,test,40,n_calibration_min,30.0,,,,calibration: normal training cells (batches 1-2),,,,
+E10_alarms,pca_drift,,severson,test,40,n_calibration_max,30.0,,,,calibration: normal training cells (batches 1-2),,,,
+E10_alarms,pca_drift,,severson,test,40,p_resolution,0.03225806451612903,,,,"smallest step of the conformal p-value, 1/(n+1), for the largest calibration set",,,,
+E10_alarms,pca_drift,,severson,test,40,alarm_hits,3.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,40,alarm_n_short,12.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,40,alarm_false,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,40,alarm_n_normal,31.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,40,alarm_caught_pct,25.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,40,alarm_false_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,40,alarm_hits,7.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,40,alarm_n_short,12.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,40,alarm_false,1.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,40,alarm_n_normal,31.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,40,alarm_caught_pct,58.333333333333336,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,40,alarm_false_pct,3.225806451612903,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,40,alarm_hits,7.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,40,alarm_n_short,12.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,40,alarm_false,5.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,40,alarm_n_normal,31.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,40,alarm_caught_pct,58.333333333333336,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,40,alarm_false_pct,16.129032258064516,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,60,n_calibration_min,30.0,,,,calibration: normal training cells (batches 1-2),,,,
+E10_alarms,pca_drift,,severson,test,60,n_calibration_max,30.0,,,,calibration: normal training cells (batches 1-2),,,,
+E10_alarms,pca_drift,,severson,test,60,p_resolution,0.03225806451612903,,,,"smallest step of the conformal p-value, 1/(n+1), for the largest calibration set",,,,
+E10_alarms,pca_drift,,severson,test,60,alarm_hits,2.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,60,alarm_n_short,12.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,60,alarm_false,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,60,alarm_n_normal,31.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,60,alarm_caught_pct,16.666666666666668,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,60,alarm_false_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,60,alarm_hits,5.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,60,alarm_n_short,12.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,60,alarm_false,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,60,alarm_n_normal,31.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,60,alarm_caught_pct,41.666666666666664,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,60,alarm_false_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,60,alarm_hits,7.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,60,alarm_n_short,12.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,60,alarm_false,3.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,60,alarm_n_normal,31.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,60,alarm_caught_pct,58.333333333333336,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,60,alarm_false_pct,9.67741935483871,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,100,n_calibration_min,30.0,,,,calibration: normal training cells (batches 1-2),,,,
+E10_alarms,pca_drift,,severson,test,100,n_calibration_max,30.0,,,,calibration: normal training cells (batches 1-2),,,,
+E10_alarms,pca_drift,,severson,test,100,p_resolution,0.03225806451612903,,,,"smallest step of the conformal p-value, 1/(n+1), for the largest calibration set",,,,
+E10_alarms,pca_drift,,severson,test,100,alarm_hits,2.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,100,alarm_n_short,12.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,100,alarm_false,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,100,alarm_n_normal,31.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,100,alarm_caught_pct,16.666666666666668,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,100,alarm_false_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,test,100,alarm_hits,6.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,100,alarm_n_short,12.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,100,alarm_false,1.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,100,alarm_n_normal,31.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,100,alarm_caught_pct,50.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,100,alarm_false_pct,3.225806451612903,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,test,100,alarm_hits,7.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,100,alarm_n_short,12.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,100,alarm_false,2.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,100,alarm_n_normal,31.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,100,alarm_caught_pct,58.333333333333336,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,test,100,alarm_false_pct,6.451612903225806,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,40,n_calibration_min,30.0,,,,calibration: normal training cells (batches 1-2),,,,
+E10_alarms,pca_drift,,severson,validation,40,n_calibration_max,30.0,,,,calibration: normal training cells (batches 1-2),,,,
+E10_alarms,pca_drift,,severson,validation,40,p_resolution,0.03225806451612903,,,,"smallest step of the conformal p-value, 1/(n+1), for the largest calibration set",,,,
+E10_alarms,pca_drift,,severson,validation,40,alarm_hits,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,40,alarm_n_short,10.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,40,alarm_false,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,40,alarm_n_normal,30.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,40,alarm_caught_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,40,alarm_false_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,40,alarm_hits,2.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,40,alarm_n_short,10.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,40,alarm_false,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,40,alarm_n_normal,30.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,40,alarm_caught_pct,20.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,40,alarm_false_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,40,alarm_hits,2.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,40,alarm_n_short,10.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,40,alarm_false,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,40,alarm_n_normal,30.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,40,alarm_caught_pct,20.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,40,alarm_false_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,60,n_calibration_min,30.0,,,,calibration: normal training cells (batches 1-2),,,,
+E10_alarms,pca_drift,,severson,validation,60,n_calibration_max,30.0,,,,calibration: normal training cells (batches 1-2),,,,
+E10_alarms,pca_drift,,severson,validation,60,p_resolution,0.03225806451612903,,,,"smallest step of the conformal p-value, 1/(n+1), for the largest calibration set",,,,
+E10_alarms,pca_drift,,severson,validation,60,alarm_hits,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,60,alarm_n_short,10.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,60,alarm_false,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,60,alarm_n_normal,30.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,60,alarm_caught_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,60,alarm_false_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,60,alarm_hits,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,60,alarm_n_short,10.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,60,alarm_false,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,60,alarm_n_normal,30.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,60,alarm_caught_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,60,alarm_false_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,60,alarm_hits,1.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,60,alarm_n_short,10.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,60,alarm_false,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,60,alarm_n_normal,30.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,60,alarm_caught_pct,10.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,60,alarm_false_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,100,n_calibration_min,30.0,,,,calibration: normal training cells (batches 1-2),,,,
+E10_alarms,pca_drift,,severson,validation,100,n_calibration_max,30.0,,,,calibration: normal training cells (batches 1-2),,,,
+E10_alarms,pca_drift,,severson,validation,100,p_resolution,0.03225806451612903,,,,"smallest step of the conformal p-value, 1/(n+1), for the largest calibration set",,,,
+E10_alarms,pca_drift,,severson,validation,100,alarm_hits,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,100,alarm_n_short,10.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,100,alarm_false,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,100,alarm_n_normal,30.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,100,alarm_caught_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,100,alarm_false_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.05
+E10_alarms,pca_drift,,severson,validation,100,alarm_hits,1.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,100,alarm_n_short,10.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,100,alarm_false,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,100,alarm_n_normal,30.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,100,alarm_caught_pct,10.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,100,alarm_false_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.10
+E10_alarms,pca_drift,,severson,validation,100,alarm_hits,2.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,100,alarm_n_short,10.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,100,alarm_false,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,100,alarm_n_normal,30.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,100,alarm_caught_pct,20.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,severson,validation,100,alarm_false_pct,0.0,,,,calibration: normal training cells (batches 1-2),,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,50,n_calibration_min,43.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,
+E10_alarms,pca_drift,,hust,hust,50,n_calibration_max,49.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,
+E10_alarms,pca_drift,,hust,hust,50,p_resolution,0.02,,,,"smallest step of the conformal p-value, 1/(n+1), for the largest calibration set",,,,
+E10_alarms,pca_drift,,hust,hust,50,alarm_hits,2.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,50,alarm_n_short,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,50,alarm_false,2.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,50,alarm_n_normal,57.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,50,alarm_caught_pct,10.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,50,alarm_false_pct,3.508771929824561,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,50,alarm_hits,2.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,50,alarm_n_short,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,50,alarm_false,4.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,50,alarm_n_normal,57.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,50,alarm_caught_pct,10.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,50,alarm_false_pct,7.017543859649122,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,50,alarm_hits,4.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,50,alarm_n_short,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,50,alarm_false,10.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,50,alarm_n_normal,57.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,50,alarm_caught_pct,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,50,alarm_false_pct,17.54385964912281,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,100,n_calibration_min,43.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,
+E10_alarms,pca_drift,,hust,hust,100,n_calibration_max,49.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,
+E10_alarms,pca_drift,,hust,hust,100,p_resolution,0.02,,,,"smallest step of the conformal p-value, 1/(n+1), for the largest calibration set",,,,
+E10_alarms,pca_drift,,hust,hust,100,alarm_hits,3.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,100,alarm_n_short,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,100,alarm_false,2.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,100,alarm_n_normal,57.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,100,alarm_caught_pct,15.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,100,alarm_false_pct,3.508771929824561,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,100,alarm_hits,4.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,100,alarm_n_short,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,100,alarm_false,5.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,100,alarm_n_normal,57.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,100,alarm_caught_pct,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,100,alarm_false_pct,8.771929824561404,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,100,alarm_hits,16.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,100,alarm_n_short,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,100,alarm_false,10.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,100,alarm_n_normal,57.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,100,alarm_caught_pct,80.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,100,alarm_false_pct,17.54385964912281,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,150,n_calibration_min,43.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,
+E10_alarms,pca_drift,,hust,hust,150,n_calibration_max,49.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,
+E10_alarms,pca_drift,,hust,hust,150,p_resolution,0.02,,,,"smallest step of the conformal p-value, 1/(n+1), for the largest calibration set",,,,
+E10_alarms,pca_drift,,hust,hust,150,alarm_hits,14.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,150,alarm_n_short,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,150,alarm_false,2.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,150,alarm_n_normal,57.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,150,alarm_caught_pct,70.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,150,alarm_false_pct,3.508771929824561,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,150,alarm_hits,17.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,150,alarm_n_short,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,150,alarm_false,6.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,150,alarm_n_normal,57.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,150,alarm_caught_pct,85.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,150,alarm_false_pct,10.526315789473685,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,150,alarm_hits,18.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,150,alarm_n_short,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,150,alarm_false,11.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,150,alarm_n_normal,57.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,150,alarm_caught_pct,90.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,150,alarm_false_pct,19.29824561403509,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,200,n_calibration_min,43.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,
+E10_alarms,pca_drift,,hust,hust,200,n_calibration_max,49.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,
+E10_alarms,pca_drift,,hust,hust,200,p_resolution,0.02,,,,"smallest step of the conformal p-value, 1/(n+1), for the largest calibration set",,,,
+E10_alarms,pca_drift,,hust,hust,200,alarm_hits,14.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,200,alarm_n_short,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,200,alarm_false,2.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,200,alarm_n_normal,57.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,200,alarm_caught_pct,70.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,200,alarm_false_pct,3.508771929824561,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.05
+E10_alarms,pca_drift,,hust,hust,200,alarm_hits,15.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,200,alarm_n_short,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,200,alarm_false,5.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,200,alarm_n_normal,57.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,200,alarm_caught_pct,75.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,200,alarm_false_pct,8.771929824561404,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.10
+E10_alarms,pca_drift,,hust,hust,200,alarm_hits,16.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,200,alarm_n_short,20.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,200,alarm_false,11.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,200,alarm_n_normal,57.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,200,alarm_caught_pct,80.0,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,pca_drift,,hust,hust,200,alarm_false_pct,19.29824561403509,,,,calibration: normal cells of the other 4 folds; alarms were not pre-registered,,,,alpha=0.20
+E10_alarms,dq_logvar,charge1c,hust,hust,20,auc,0.3105263157894737,0.16397332617257432,0.4764313984845221,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,dq_logvar_negated,charge1c,hust,hust,20,auc,0.6894736842105263,0.5235686015154778,0.8360266738274255,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,shift_only,charge1c,hust,hust,20,auc,0.7131578947368421,0.5430023115682302,0.8615441176470588,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,pca_drift,charge1c,hust,hust,20,auc,0.41842105263157897,0.2749016757119922,0.578066330349544,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,dq_logvar,charge1c,hust,hust,30,auc,0.27807017543859647,0.138832649666037,0.4380359838757372,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,dq_logvar_negated,charge1c,hust,hust,30,auc,0.7219298245614035,0.5619640161242627,0.861167350333963,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,shift_only,charge1c,hust,hust,30,auc,0.7131578947368421,0.5372751356213283,0.8694825268817202,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,pca_drift,charge1c,hust,hust,30,auc,0.4482456140350877,0.305843989769821,0.606062937062937,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,dq_logvar,charge1c,hust,hust,50,auc,0.2789473684210526,0.13689612135176651,0.44299546535831097,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,dq_logvar_negated,charge1c,hust,hust,50,auc,0.7210526315789474,0.557004534641689,0.8631038786482335,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,shift_only,charge1c,hust,hust,50,auc,0.75,0.5774141911184011,0.8979499176082861,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,pca_drift,charge1c,hust,hust,50,auc,0.48157894736842105,0.33663412430913076,0.637267406962785,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,dq_logvar,charge1c,hust,hust,100,auc,0.2771929824561403,0.13156904357668364,0.4501052487698195,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,dq_logvar_negated,charge1c,hust,hust,100,auc,0.7228070175438597,0.5498947512301804,0.8684309564233164,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,shift_only,charge1c,hust,hust,100,auc,0.7929824561403509,0.6120362763749567,0.9355971904398678,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,pca_drift,charge1c,hust,hust,100,auc,0.8666666666666667,0.7777777777777778,0.9380104903688505,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,dq_logvar,charge1c,hust,hust,150,auc,0.29385964912280704,0.14733724705853302,0.4592236894757901,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,dq_logvar_negated,charge1c,hust,hust,150,auc,0.706140350877193,0.5407763105242097,0.8526627529414667,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,shift_only,charge1c,hust,hust,150,auc,0.8122807017543859,0.6306574809665674,0.9508856682769726,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,pca_drift,charge1c,hust,hust,150,auc,0.9307017543859649,0.853763440860215,0.9882401555663588,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,dq_logvar,charge1c,hust,hust,200,auc,0.3043859649122807,0.15701678765880217,0.47066176470588195,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,dq_logvar_negated,charge1c,hust,hust,200,auc,0.6956140350877194,0.5293382352941176,0.8429832123411978,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,shift_only,charge1c,hust,hust,200,auc,0.8035087719298246,0.617701063476238,0.9455535390199638,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c
+E10_alarms,pca_drift,charge1c,hust,hust,200,auc,0.887719298245614,0.7769410952435858,0.975067749422818,,exploratory (not pre-registered); dq_logvar = shape-only part = the drift formula; negated = sign flipped,,,,charge1c

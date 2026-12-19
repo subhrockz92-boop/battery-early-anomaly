@@ -405,6 +405,41 @@ def table_e7(csv="E7_label_sensitivity"):
     t.save(body)
 
 
+# ------------------------------------------------------------------ E10: alarms (R25)
+def table_e10(csv="E10_alarms"):
+    t = Tab("table_e10_alarms")
+    sets = [("severson", "test", [40, 60, 100], "Test set"), ("severson", "validation", [40, 60, 100], "Validation set"),
+            ("hust", "hust", [50, 100, 150, 200], "HUST")]
+    rows = []
+    for ds, sp, Ns, label in sets:
+        ncal = t.cell(R(csv, fmt="int", method="pca_drift", metric="n_calibration_min", dataset=ds, split=sp, N=Ns[0]))
+        if ds == "hust":       # HUST: calibration size differs between folds
+            ncal += "--" + t.cell(R(csv, fmt="int", method="pca_drift", metric="n_calibration_max", dataset=ds, split=sp, N=Ns[0]))
+        res = t.cell(R(csv, fmt="num3", method="pca_drift", metric="p_resolution", dataset=ds, split=sp, N=Ns[0]))
+        rows.append(f"\\multicolumn{{4}}{{l}}{{\\emph{{{label}}} (calibration $n = {ncal}$, "
+                    f"$p$-value step ${res}$)}} \\\\")
+        for N in Ns:
+            cells = []
+            for a in ["0.05", "0.10", "0.20"]:
+                q = dict(method="pca_drift", dataset=ds, split=sp, N=N, key=f"alpha={a}")
+                cells.append(f"{t.cell(R(csv, fmt='int', metric='alarm_hits', **q))}/"
+                             f"{t.cell(R(csv, fmt='int', metric='alarm_n_short', **q))}; "
+                             f"{t.cell(R(csv, fmt='int', metric='alarm_false', **q))}/"
+                             f"{t.cell(R(csv, fmt='int', metric='alarm_n_normal', **q))}")
+            rows.append(f"\\quad $N = {N}$ & " + " & ".join(cells) + " \\\\")
+    body = (
+        "\\begin{table}[t]\n\\centering\n"
+        "\\caption{Conformal alarms from our score. Each cell: short-lived cells caught / all short-lived; false "
+        "alarms / all normal cells, for target false-alarm rates of 5, 10 and 20\\%. Severson alarms are calibrated "
+        "on the normal training cells (batches 1--2); HUST alarms on the normal cells of the other four folds (alarms "
+        "were not part of the pre-registration). The $p$-value step is $1/(n+1)$.}\n"
+        "\\label{tab:alarms}\n\\footnotesize\n\\setlength{\\tabcolsep}{4pt}\n"
+        "\\begin{tabular}{lccc}\n\\toprule\n"
+        "& 5\\% & 10\\% & 20\\% \\\\\n\\midrule\n"
+        + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
+    t.save(body)
+
+
 def main():
     table1()
     table2()
@@ -416,6 +451,7 @@ def main():
     table_e5()
     table_e6()
     table_e7()
+    table_e10()
 
 
 if __name__ == "__main__":
