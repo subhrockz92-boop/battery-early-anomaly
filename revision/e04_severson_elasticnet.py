@@ -66,6 +66,28 @@ def features(raw, N):
         "ir_diff": IR[:, N - 1] - IR[:, 1]}, index=raw["cell_ids"])
 
 
+def fit(F, cols, train, ylog):
+    """Elastic net on the training cells (4-fold CV over alpha and l1_ratio); returns (model, scaler, scores)."""
+    X = F[cols].to_numpy()
+    sc = StandardScaler().fit(X[train])
+    cv = KFold(4, shuffle=True, random_state=stats.SEED)
+    m = ElasticNetCV(l1_ratio=L1, alphas=100, cv=cv, max_iter=200000).fit(sc.transform(X[train]), ylog[train])
+    return m, sc, -m.predict(sc.transform(X))
+
+
+def model_scores(Ns=NS):
+    """{N: {model: pd.Series of scores by cell_id}} for the three Severson models (used by E2 and E7)."""
+    raw = common.sev_raw()
+    L = stats.labels().set_index("cell_id").loc[raw["cell_ids"]]
+    train = (L.split == "train").to_numpy()
+    ylog = np.log10(L.cycle_life.to_numpy())
+    out = {}
+    for N in Ns:
+        F = features(raw, N)
+        out[N] = {name: pd.Series(fit(F, cols, train, ylog)[2], index=F.index) for name, cols in MODELS.items()}
+    return out
+
+
 def main():
     raw = common.sev_raw()
     S = common.sev_v2_scores()
@@ -81,12 +103,9 @@ def main():
         zero_ir = int((raw["IR"][:, 1:N] == 0).sum())
         scores = {"pca_drift": S[N]["pca_drift"].loc[F.index].to_numpy()}
         for name, cols in MODELS.items():
-            X = F[cols].to_numpy()
-            sc = StandardScaler().fit(X[train])
-            cv = KFold(4, shuffle=True, random_state=stats.SEED)
-            m = ElasticNetCV(l1_ratio=L1, alphas=100, cv=cv, max_iter=200000).fit(sc.transform(X[train]), ylog[train])
-            pred = m.predict(sc.transform(X))
-            scores[name] = -pred
+            m, sc, s = fit(F, cols, train, ylog)
+            pred = -s
+            scores[name] = s
             coef = ", ".join(f"{c}={v:+.3f}" for c, v in zip(cols, m.coef_))
             note = (f"elastic net, alpha={m.alpha_:.4g}, l1_ratio={m.l1_ratio_}, 4-fold CV on training cells (seed 2027); "
                     f"coefficients (z-scored features): {coef}; IR==0 entries in cycles 2..N: {zero_ir}")

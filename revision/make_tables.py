@@ -55,33 +55,41 @@ def auc_ci(t, csv, bold=False, **q):
     return f"{v} [{lo}, {hi}]"
 
 
-# ------------------------------------------------------------------ Table 1
-T1_METHODS = ["pca_drift", "dq_logvar", "capacity_slope", "isolation_forest", "lof", "mahalanobis",
-              "holt[cap]", "logreg_SUPERVISED"]
+# ------------------------------------------------------------------ Table 1 (E2, R14)
+T1_UNSUP = ["pca_drift", "dq_logvar", "capacity_slope", "isolation_forest", "lof", "mahalanobis", "holt[cap]"]
+T1_SUP = ["logreg_SUPERVISED", "severson_variance", "severson_discharge", "severson_full"]
 
 
-def table1(csv=SRC):
+def table1(csv="E2_table1_ci"):
     t = Tab("table1_main")
     Ns = [20, 40, 60, 100]
     lines = []
     for split in ["test", "validation"]:
-        # honest bolding: highest point estimate per column (ties at the shown precision are all bold)
-        best = {N: max(round(value(R(csv, method=m, metric="auc_batchsafe", split=split, N=N)), 2)
-                       for m in T1_METHODS) for N in Ns}
         lines.append(f"\\multicolumn{{5}}{{l}}{{\\emph{{{names.SPLIT_LONG[split]}}}}} \\\\")
-        for m in T1_METHODS:
-            cells = []
-            for N in Ns:
-                v = round(value(R(csv, method=m, metric="auc_batchsafe", split=split, N=N)), 2)
-                cells.append(auc_ci(t, csv, bold=(v == best[N]), method=m, metric="auc_batchsafe", split=split, N=N))
-            lines.append(f"{names.method(m)} & " + " & ".join(cells) + " \\\\")
+        for block, ms in [("", T1_UNSUP), ("supervised", T1_SUP)]:
+            if block:
+                lines.append("\\addlinespace[2pt]")
+            for m in ms:
+                cells = []
+                for N in Ns:
+                    q = dict(method=m, split=split, N=N)
+                    best = value(R(csv, metric="is_column_best", **q)) == 1
+                    c = auc_ci(t, csv, bold=best, metric="auc_batchsafe", **q)
+                    try:
+                        c += t.cell(R(csv, fmt="dagger", field="p_holm", metric="delta_auc_vs_best", **q))
+                    except KeyError:      # the column's top method has no comparison row
+                        pass
+                    cells.append(c)
+                lines.append(f"{names.method(m)} & " + " & ".join(cells) + " \\\\")
         if split == "test":
             lines.append("\\midrule")
     body = (
         "\\begin{table*}[t]\n\\centering\n"
-        "\\caption{Batch-safe AUC [95\\% bootstrap interval] on the Severson data. Intervals: 2{,}000 resamples "
-        "of cells within each batch. Bold: the highest point estimate in each column, whichever method it is "
-        "(ties at two decimals are all bold).}\n\\label{tab:main}\n\\small\n"
+        "\\caption{Batch-safe AUC [95\\% bootstrap interval] on the Severson data (2{,}000 resamples of cells within "
+        "each batch). Bold: the highest point estimate in each column, whichever method it is (ties at two decimals "
+        "are all bold). $^\\dagger$: not significantly different from the bold method (paired bootstrap with 20{,}000 "
+        "resamples; Holm correction over all 80 comparisons in this table). The last four rows are supervised: they "
+        "are trained with the lifetimes of the 41 training cells.}\n\\label{tab:main}\n\\footnotesize\n"
         "\\begin{tabular}{lcccc}\n\\toprule\n"
         "Method & $N = 20$ & $N = 40$ & $N = 60$ & $N = 100$ \\\\\n\\midrule\n"
         + "\n".join(lines) + "\n\\bottomrule\n\\end{tabular}\n\\end{table*}\n")

@@ -68,8 +68,12 @@ def f_sig(v):           # field "sig": * = significantly below ours, dagger = si
     return "*" if v > 0 else ("$^\\dagger$" if v < 0 else "")
 
 
+def f_dagger(v):        # v = p_holm of the difference to the column's best method
+    return "$^\\dagger$" if np.isfinite(v) and v >= 0.05 else ""
+
+
 FORMATS = {"auc": f_auc, "num2": f_num2, "signed2": f_signed2, "p": f_p, "int": f_int,
-           "pct1": f_pct1, "pct0": f_pct0, "star": f_star, "sig": f_sig}
+           "pct1": f_pct1, "pct0": f_pct0, "star": f_star, "sig": f_sig, "dagger": f_dagger}
 
 
 @lru_cache(maxsize=None)
