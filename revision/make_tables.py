@@ -440,6 +440,33 @@ def table_e10(csv="E10_alarms"):
     t.save(body)
 
 
+# ------------------------------------------------------------------ E12: capacity-glitch fairness check (appendix)
+E12_METHODS = ["capacity_slope", "isolation_forest", "lof", "mahalanobis", "logreg_SUPERVISED", "severson_discharge",
+               "severson_full"]
+
+
+def table_e12(csv="E12_qd_glitch_fairness"):
+    t = Tab("table_e12_glitch_fairness")
+    cols = [("test", N) for N in [40, 60, 100]]
+    rows = []
+    for m in E12_METHODS:
+        cells = []
+        for s, N in cols:
+            o = t.cell(R(csv, method=m, metric="auc_batchsafe", split=s, N=N, key="original"))
+            c = t.cell(R(csv, method=m, metric="auc_batchsafe", split=s, N=N, key="cleaned"))
+            cells.append(f"{o} $\\to$ {c}")
+        rows.append(f"{names.method(m)} & " + " & ".join(cells) + " \\\\")
+    body = (
+        "\\begin{table}[t]\n\\centering\n"
+        "\\caption{Fairness check: batch-safe AUC on the test set before $\\to$ after replacing two corrupt values of "
+        "the per-cycle discharge capacity (test cells b1c0, cycle 12, and b1c18, cycle 40) by the previous cycle. The "
+        "validation set and the variance model are unaffected; no change is significant (paired bootstrap, Holm). "
+        "Table~\\ref{tab:main} keeps the original data.}\n\\label{tab:glitch}\n\\footnotesize\n"
+        "\\begin{tabular}{lccc}\n\\toprule\nMethod & $N = 40$ & $N = 60$ & $N = 100$ \\\\\n\\midrule\n"
+        + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
+    t.save(body)
+
+
 def main():
     table1()
     table2()
@@ -452,6 +479,7 @@ def main():
     table_e6()
     table_e7()
     table_e10()
+    table_e12()
 
 
 if __name__ == "__main__":
