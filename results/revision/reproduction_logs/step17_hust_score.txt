@@ -1,0 +1,55 @@
+# Output of: python src/hust_score.py
+# Run on: 2026-12-19 05:52
+
+Reading discharge capacity of cycles 1..200 from the cell files (first run only)...
+HUST: 77 cells, 20 short-lived (cycle life <= 1609); pre-registration commit 71d49c2
+  charge1c: scored
+  dis_stage3: scored
+  charge5c: scored
+
+AUC [95% CI], curve charge1c (PRIMARY):
+N                               20                 30                 50                 100                150                200
+method                                                                                                                            
+pca_drift         0.42 [0.27, 0.58]  0.45 [0.30, 0.60]  0.48 [0.33, 0.64]  0.87 [0.79, 0.94]  0.93 [0.85, 0.99]  0.89 [0.77, 0.98]
+dq_logvar         0.31 [0.17, 0.47]  0.28 [0.14, 0.43]  0.28 [0.14, 0.44]  0.28 [0.13, 0.44]  0.29 [0.15, 0.46]  0.30 [0.16, 0.47]
+isolation_forest  0.52 [0.39, 0.66]  0.56 [0.42, 0.69]  0.73 [0.61, 0.85]  0.68 [0.54, 0.81]  0.64 [0.50, 0.78]  0.64 [0.50, 0.78]
+capacity_slope    0.59 [0.44, 0.73]  0.59 [0.43, 0.73]  0.61 [0.46, 0.76]  0.64 [0.49, 0.79]  0.65 [0.51, 0.79]  0.64 [0.49, 0.78]
+
+AUC [95% CI], curve dis_stage3 (secondary):
+N                               20                 30                 50                 100                150                200
+method                                                                                                                            
+pca_drift         0.36 [0.22, 0.51]  0.39 [0.24, 0.56]  0.48 [0.33, 0.63]  0.76 [0.65, 0.86]  0.76 [0.64, 0.87]  0.73 [0.58, 0.85]
+dq_logvar         0.35 [0.22, 0.51]  0.35 [0.20, 0.50]  0.31 [0.16, 0.48]  0.36 [0.22, 0.52]  0.37 [0.22, 0.52]  0.39 [0.24, 0.54]
+isolation_forest  0.62 [0.48, 0.74]  0.75 [0.61, 0.86]  0.76 [0.62, 0.87]  0.55 [0.40, 0.69]  0.57 [0.43, 0.70]  0.61 [0.47, 0.75]
+capacity_slope    0.59 [0.44, 0.74]  0.59 [0.43, 0.74]  0.61 [0.46, 0.75]  0.64 [0.49, 0.78]  0.65 [0.49, 0.80]  0.64 [0.50, 0.78]
+
+AUC [95% CI], curve charge5c (exploratory):
+N                               20                 30                 50                 100                150                200
+method                                                                                                                            
+pca_drift         0.29 [0.15, 0.44]  0.28 [0.14, 0.44]  0.29 [0.16, 0.44]  0.33 [0.19, 0.48]  0.36 [0.22, 0.52]  0.45 [0.30, 0.60]
+dq_logvar         0.31 [0.17, 0.45]  0.29 [0.15, 0.44]  0.32 [0.17, 0.48]  0.36 [0.20, 0.52]  0.42 [0.26, 0.58]  0.53 [0.37, 0.69]
+isolation_forest  0.60 [0.43, 0.75]  0.60 [0.44, 0.76]  0.68 [0.53, 0.82]  0.74 [0.60, 0.85]  0.67 [0.55, 0.79]  0.60 [0.47, 0.73]
+capacity_slope    0.59 [0.43, 0.72]  0.59 [0.44, 0.74]  0.61 [0.46, 0.75]  0.64 [0.48, 0.79]  0.65 [0.50, 0.78]  0.64 [0.50, 0.77]
+
+===== PRE-REGISTERED TESTS (primary curve, N = 100) =====
+H1  our model detects short life:   AUC 0.87 [0.78, 0.94]  -> PASS (needs interval above 0.5)
+H2  matches dq_logvar:              diff +0.59 [+0.42, +0.74]  -> FAIL (needs interval within +-0.10)
+H3  beats Isolation Forest:         diff +0.19 [+0.07, +0.32], p_Holm 0.004  -> PASS
+H4  beats capacity slope:           diff +0.22 [+0.04, +0.41], p_Holm 0.021  -> PASS
+H5  AUC >= 0.8 by N = 200:            first N = 100  -> PASS   (AUC by N: 20: 0.42, 30: 0.45, 50: 0.48, 100: 0.87, 150: 0.93, 200: 0.89)
+
+===== secondary: primary curve, N = 200 =====
+H1  our model detects short life:   AUC 0.89 [0.78, 0.97]  -> PASS (needs interval above 0.5)
+H2  matches dq_logvar:              diff +0.58 [+0.30, +0.80]  -> FAIL (needs interval within +-0.10)
+H3  beats Isolation Forest:         diff +0.24 [+0.10, +0.40], p_Holm 0.002  -> PASS
+H4  beats capacity slope:           diff +0.25 [+0.14, +0.36], p_Holm 0.000  -> PASS
+
+===== secondary: dis_stage3, N = 100 =====
+H1  our model detects short life:   AUC 0.76 [0.65, 0.87]  -> PASS (needs interval above 0.5)
+H2  matches dq_logvar:              diff +0.40 [+0.16, +0.62]  -> FAIL (needs interval within +-0.10)
+H3  beats Isolation Forest:         diff +0.21 [+0.08, +0.34], p_Holm 0.000  -> PASS
+H4  beats capacity slope:           diff +0.12 [+0.03, +0.21], p_Holm 0.008  -> PASS
+
+Saved /tmp/claude-1000/-home-subh-battery-early-anomaly/edd9d684-baa5-4ed8-9b63-0b19f4b6171e/scratchpad/repro/results/hust_results.csv
+Saved /tmp/claude-1000/-home-subh-battery-early-anomaly/edd9d684-baa5-4ed8-9b63-0b19f4b6171e/scratchpad/repro/results/hust_auc_vs_n.png
+[elapsed 69.66s, peak RAM 450792KB]

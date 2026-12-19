@@ -1,0 +1,25 @@
+# Output of: python src/features.py
+# Run on: 2026-12-19 05:41
+
+Loaded 124 cells: batch1=41, batch2=43, batch3=40
+N =  10: done
+N =  20: done
+N =  40: done
+N =  60: done
+N =  80: done
+N = 100: done
+
+Saved /tmp/claude-1000/-home-subh-battery-early-anomaly/edd9d684-baa5-4ed8-9b63-0b19f4b6171e/scratchpad/repro/data/processed/features.csv  (744 rows, 15 features)
+Saved /tmp/claude-1000/-home-subh-battery-early-anomaly/edd9d684-baa5-4ed8-9b63-0b19f4b6171e/scratchpad/repro/data/processed/dq_curves.npz  (one (124, 1000) array per N)
+
+Features with NaN/inf values: none
+
+Preview: dq_logvar used directly as the score
+  N  rank_corr_train  rank_corr_test  rank_corr_secondary_test  auc_test_550           ci
+ 10            0.183          -0.045                     0.263         0.524 [0.33, 0.73]
+ 20            0.229           0.418                    -0.046         0.658 [0.50, 0.81]
+ 40            0.593           0.674                     0.644         0.755 [0.59, 0.89]
+ 60            0.795           0.860                     0.684         0.913 [0.81, 0.99]
+ 80            0.786           0.864                     0.700         0.926 [0.83, 1.00]
+100            0.791           0.852                     0.759         0.909 [0.81, 0.99]
+[elapsed 25.64s, peak RAM 4265664KB]

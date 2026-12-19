@@ -1,0 +1,10 @@
+# Output of: python src/make_curves.py
+# Run on: 2026-12-19 05:46
+
+Loaded 124 cells: batch1=41, batch2=43, batch3=40
+Broken curves filled from a neighbouring cycle: 41
+  cycle 1: 41 cells
+Saved shape (124, 100, 200); non-finite values left: 0
+Saved /tmp/claude-1000/-home-subh-battery-early-anomaly/edd9d684-baa5-4ed8-9b63-0b19f4b6171e/scratchpad/repro/data/processed/qv_curves.npz
+Saved /tmp/claude-1000/-home-subh-battery-early-anomaly/edd9d684-baa5-4ed8-9b63-0b19f4b6171e/scratchpad/repro/results/curves_overview.png
+[elapsed 16.06s, peak RAM 4302656KB]

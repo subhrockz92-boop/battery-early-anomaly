@@ -1,0 +1,134 @@
+# Output of: python src/ts_models.py
+# Run on: 2026-12-19 05:54
+
+Scoring every model (ARIMA and Kalman fits take a few minutes) ...
+  N =  20, input cap   (19 cycles) ...
+  N =  20, input drift (10 cycles) ...
+  N =  40, input cap   (39 cycles) ...
+  N =  40, input drift (30 cycles) ...
+  N =  60, input cap   (59 cycles) ...
+  N =  60, input drift (50 cycles) ...
+  N = 100, input cap   (99 cycles) ...
+  N = 100, input drift (90 cycles) ...
+
+Test set: batch-safe AUC (0.5 = guessing, 1 = perfect)
+N                          20    40    60    100
+model                                           
+pca_drift                 0.74  0.94  0.96  0.96
+dq_logvar                 0.71  0.93  0.96  0.98
+arima[cap]                0.47  0.50  0.49  0.64
+arima[drift]              0.52  0.52  0.39  0.36
+holt[cap]                 0.67  0.81  0.73  0.89
+holt[drift]               0.54  0.61  0.74  0.50
+kalman[cap]               0.71  0.76  0.71  0.86
+kalman[drift]             0.63  0.62  0.66  0.42
+cusum[cap]                0.59  0.70  0.75  0.78
+cusum[drift]              0.53  0.66  0.68  0.66
+dtw_knn[cap]              0.59  0.54  0.57  0.59
+dtw_knn[drift]            0.33  0.42  0.42  0.44
+lstm_ae[cap]              0.28  0.68  0.80  0.80
+lstm_ae[drift]            0.30  0.38  0.39  0.43
+rocket_SUPERVISED[cap]    0.51  0.66  0.70  0.79
+rocket_SUPERVISED[drift]  0.62  0.74  0.72  0.83
+Test set: within-batch rank correlation (+1 = perfect order)
+N                          20    40    60    100
+model                                           
+pca_drift                 0.48  0.73  0.77  0.80
+dq_logvar                 0.41  0.71  0.75  0.79
+arima[cap]               -0.04 -0.12 -0.07  0.22
+arima[drift]             -0.14 -0.09 -0.25 -0.30
+holt[cap]                 0.39  0.43  0.44  0.65
+holt[drift]               0.24  0.27  0.30  0.05
+kalman[cap]               0.40  0.29  0.35  0.60
+kalman[drift]             0.31  0.21  0.18 -0.11
+cusum[cap]                0.21  0.37  0.49  0.53
+cusum[drift]              0.18  0.36  0.35  0.32
+dtw_knn[cap]             -0.07 -0.10 -0.13 -0.07
+dtw_knn[drift]           -0.35 -0.30 -0.28 -0.23
+lstm_ae[cap]             -0.42  0.29  0.52  0.49
+lstm_ae[drift]           -0.37 -0.26 -0.15 -0.05
+rocket_SUPERVISED[cap]    0.02  0.38  0.47  0.67
+rocket_SUPERVISED[drift]  0.22  0.54  0.47  0.52
+
+Batch 3: batch-safe AUC (0.5 = guessing, 1 = perfect)
+N                          20    40    60    100
+model                                           
+pca_drift                 0.50  0.79  0.80  0.78
+dq_logvar                 0.44  0.80  0.81  0.79
+arima[cap]                0.41  0.49  0.37  0.35
+arima[drift]              0.54  0.36  0.37  0.37
+holt[cap]                 0.59  0.61  0.66  0.78
+holt[drift]               0.34  0.61  0.54  0.57
+kalman[cap]               0.67  0.57  0.63  0.73
+kalman[drift]             0.38  0.54  0.58  0.56
+cusum[cap]                0.68  0.70  0.61  0.59
+cusum[drift]              0.38  0.43  0.48  0.58
+dtw_knn[cap]              0.65  0.81  0.83  0.74
+dtw_knn[drift]            0.43  0.32  0.23  0.27
+lstm_ae[cap]              0.38  0.66  0.61  0.62
+lstm_ae[drift]            0.28  0.24  0.19  0.25
+rocket_SUPERVISED[cap]    0.61  0.71  0.68  0.65
+rocket_SUPERVISED[drift]  0.70  0.85  0.73  0.56
+Batch 3: within-batch rank correlation (+1 = perfect order)
+N                          20    40    60    100
+model                                           
+pca_drift                 0.04  0.63  0.67  0.73
+dq_logvar                -0.05  0.65  0.69  0.76
+arima[cap]               -0.07  0.07 -0.10 -0.10
+arima[drift]             -0.02 -0.19 -0.25 -0.21
+holt[cap]                 0.00  0.23  0.36  0.40
+holt[drift]              -0.34  0.26  0.05  0.04
+kalman[cap]               0.24  0.16  0.29  0.28
+kalman[drift]            -0.35  0.20  0.14  0.04
+cusum[cap]                0.34  0.32  0.12  0.28
+cusum[drift]             -0.08 -0.12  0.13  0.07
+dtw_knn[cap]              0.10  0.21  0.18  0.08
+dtw_knn[drift]           -0.21 -0.50 -0.66 -0.74
+lstm_ae[cap]             -0.00  0.08  0.06  0.09
+lstm_ae[drift]           -0.38 -0.55 -0.72 -0.54
+rocket_SUPERVISED[cap]   -0.12  0.24  0.20  0.17
+rocket_SUPERVISED[drift]  0.48  0.57  0.31 -0.04
+
+Test set: AUC(pca_drift) - AUC(model), 95% interval  (positive = our model better, * = significant after Holm)
+N                                            20                      40                      60                      100
+model                                                                                                                   
+dq_logvar                 +0.03 [-0.03, +0.09]    +0.01 [-0.03, +0.05]    -0.01 [-0.05, +0.04]    -0.02 [-0.06, +0.00]  
+arima[cap]                +0.27 [-0.01, +0.56]    +0.44 [+0.19, +0.68] *  +0.46 [+0.26, +0.67] *  +0.32 [+0.12, +0.56] *
+arima[drift]              +0.22 [-0.09, +0.51]    +0.42 [+0.16, +0.66]    +0.56 [+0.35, +0.76] *  +0.60 [+0.37, +0.81] *
+holt[cap]                 +0.07 [-0.18, +0.35]    +0.13 [+0.01, +0.26]    +0.23 [+0.10, +0.41] *  +0.08 [+0.01, +0.19]  
+holt[drift]               +0.20 [-0.07, +0.44]    +0.33 [+0.14, +0.55] *  +0.22 [+0.04, +0.42]    +0.46 [+0.25, +0.66] *
+kalman[cap]               +0.03 [-0.22, +0.28]    +0.18 [+0.05, +0.34]    +0.25 [+0.07, +0.44]    +0.10 [-0.02, +0.25]  
+kalman[drift]             +0.10 [-0.16, +0.36]    +0.32 [+0.10, +0.55]    +0.30 [+0.10, +0.50]    +0.55 [+0.32, +0.77] *
+cusum[cap]                +0.15 [-0.04, +0.36]    +0.24 [+0.09, +0.41] *  +0.20 [+0.07, +0.36] *  +0.18 [+0.06, +0.33] *
+cusum[drift]              +0.21 [-0.04, +0.46]    +0.28 [+0.10, +0.47]    +0.27 [+0.10, +0.46]    +0.30 [+0.15, +0.47] *
+dtw_knn[cap]              +0.15 [-0.08, +0.38]    +0.40 [+0.18, +0.65] *  +0.39 [+0.18, +0.60] *  +0.37 [+0.18, +0.59] *
+dtw_knn[drift]            +0.41 [+0.17, +0.65]    +0.52 [+0.30, +0.75] *  +0.54 [+0.29, +0.78] *  +0.52 [+0.28, +0.75] *
+lstm_ae[cap]              +0.45 [+0.19, +0.69] *  +0.26 [+0.04, +0.50]    +0.15 [+0.03, +0.31]    +0.16 [+0.04, +0.31]  
+lstm_ae[drift]            +0.44 [+0.18, +0.68]    +0.56 [+0.31, +0.79] *  +0.57 [+0.34, +0.79] *  +0.53 [+0.30, +0.74] *
+rocket_SUPERVISED[cap]    +0.23 [+0.02, +0.46]    +0.28 [+0.10, +0.48] *  +0.25 [+0.07, +0.45]    +0.17 [+0.06, +0.30] *
+rocket_SUPERVISED[drift]  +0.12 [-0.04, +0.29]    +0.20 [+0.06, +0.35]    +0.23 [+0.07, +0.41]    +0.14 [-0.02, +0.30]  
+
+Batch 3: AUC(pca_drift) - AUC(model), 95% interval  (positive = our model better, * = significant after Holm)
+N                                            20                      40                      60                      100
+model                                                                                                                   
+dq_logvar                 +0.07 [-0.03, +0.19]    -0.00 [-0.05, +0.04]    -0.01 [-0.09, +0.05]    -0.01 [-0.05, +0.02]  
+arima[cap]                +0.09 [-0.29, +0.46]    +0.31 [-0.07, +0.67]    +0.42 [+0.10, +0.73]    +0.43 [+0.02, +0.80]  
+arima[drift]              -0.03 [-0.47, +0.38]    +0.43 [+0.08, +0.76]    +0.43 [+0.08, +0.74]    +0.42 [+0.07, +0.73]  
+holt[cap]                 -0.08 [-0.30, +0.15]    +0.18 [+0.04, +0.36]    +0.13 [-0.08, +0.35]    +0.00 [-0.17, +0.15]  
+holt[drift]               +0.16 [-0.05, +0.37]    +0.18 [-0.07, +0.41]    +0.26 [-0.02, +0.52]    +0.22 [-0.07, +0.49]  
+kalman[cap]               -0.17 [-0.41, +0.09]    +0.22 [+0.08, +0.40]    +0.17 [-0.05, +0.43]    +0.06 [-0.10, +0.21]  
+kalman[drift]             +0.12 [-0.16, +0.41]    +0.25 [-0.02, +0.49]    +0.22 [-0.05, +0.51]    +0.23 [-0.12, +0.55]  
+cusum[cap]                -0.18 [-0.32, -0.02]    +0.09 [-0.01, +0.22]    +0.18 [+0.06, +0.34]    +0.20 [+0.06, +0.37] *
+cusum[drift]              +0.12 [-0.06, +0.32]    +0.36 [+0.12, +0.61]    +0.31 [+0.03, +0.57]    +0.21 [-0.02, +0.43]  
+dtw_knn[cap]              -0.15 [-0.40, +0.09]    -0.02 [-0.19, +0.16]    -0.04 [-0.25, +0.15]    +0.05 [-0.26, +0.33]  
+dtw_knn[drift]            +0.07 [-0.36, +0.49]    +0.48 [+0.13, +0.79]    +0.56 [+0.18, +0.85]    +0.51 [+0.12, +0.84]  
+lstm_ae[cap]              +0.12 [-0.35, +0.58]    +0.14 [-0.06, +0.36]    +0.19 [+0.02, +0.38]    +0.17 [+0.02, +0.37]  
+lstm_ae[drift]            +0.23 [-0.17, +0.58]    +0.55 [+0.21, +0.83]    +0.61 [+0.25, +0.88]    +0.54 [+0.19, +0.80]  
+rocket_SUPERVISED[cap]    -0.11 [-0.29, +0.08]    +0.09 [-0.08, +0.27]    +0.12 [-0.01, +0.27]    +0.13 [-0.01, +0.29]  
+rocket_SUPERVISED[drift]  -0.19 [-0.39, -0.02]    -0.06 [-0.20, +0.06]    +0.06 [-0.14, +0.27]    +0.22 [-0.02, +0.46]  
+
+Saved /tmp/claude-1000/-home-subh-battery-early-anomaly/edd9d684-baa5-4ed8-9b63-0b19f4b6171e/scratchpad/repro/results/ts_models.csv
+Saved /tmp/claude-1000/-home-subh-battery-early-anomaly/edd9d684-baa5-4ed8-9b63-0b19f4b6171e/scratchpad/repro/results/comparisons_ts.csv
+Saved /tmp/claude-1000/-home-subh-battery-early-anomaly/edd9d684-baa5-4ed8-9b63-0b19f4b6171e/scratchpad/repro/results/ts_auc_vs_n.png
+Saved /tmp/claude-1000/-home-subh-battery-early-anomaly/edd9d684-baa5-4ed8-9b63-0b19f4b6171e/scratchpad/repro/results/pca_drift_vs_ts.png
+[elapsed 75.46s, peak RAM 1126188KB]

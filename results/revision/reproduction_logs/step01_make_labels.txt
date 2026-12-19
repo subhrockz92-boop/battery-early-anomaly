@@ -1,0 +1,18 @@
+# Output of: python src/make_labels.py
+# Run on: 2026-12-19 05:41
+
+Loaded 124 cells: batch1=41, batch2=43, batch3=40
+Saved split to /tmp/claude-1000/-home-subh-battery-early-anomaly/edd9d684-baa5-4ed8-9b63-0b19f4b6171e/scratchpad/repro/splits.json
+
+Saved 124 cells to /tmp/claude-1000/-home-subh-battery-early-anomaly/edd9d684-baa5-4ed8-9b63-0b19f4b6171e/scratchpad/repro/data/processed/labels.csv
+
+Short-life cells (cycle life < 550) in each split:
+                cells  short_life  percent
+split                                     
+secondary_test     40           1      2.5
+test               43          21     48.8
+train              41          21     51.2
+
+Cycle life range: 148 to 2237
+Distinct charging policies: 69
+[elapsed 17.77s, peak RAM 4165900KB]
