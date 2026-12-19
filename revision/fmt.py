@@ -2,7 +2,7 @@
 
 A *ref* is a dict that names where a number comes from:
   {"csv": "R00_v2", "field": "value", "agg": None, "fmt": "auc", "q": {column: value, ...}}
-  field: value | ci_low | ci_high | p_holm | p_raw
+  field: value | ci_low | ci_high | p_holm | p_raw | sig (+1 / -1 / 0 from a paired-difference row)
   agg:   None (exactly one row must match) | min | max | sum | median | absmax | count_sig (rows with field < 0.05)
   q:     column -> value, or column -> list of values (isin)
   fmt:   a key of FORMATS
@@ -64,8 +64,12 @@ def f_star(v):           # significance marker: v is p_holm
     return "*" if np.isfinite(v) and v < 0.05 else ""
 
 
+def f_sig(v):           # field "sig": * = significantly below ours, dagger = significantly above ours
+    return "*" if v > 0 else ("$^\\dagger$" if v < 0 else "")
+
+
 FORMATS = {"auc": f_auc, "num2": f_num2, "signed2": f_signed2, "p": f_p, "int": f_int,
-           "pct1": f_pct1, "pct0": f_pct0, "star": f_star}
+           "pct1": f_pct1, "pct0": f_pct0, "star": f_star, "sig": f_sig}
 
 
 @lru_cache(maxsize=None)
@@ -86,6 +90,9 @@ def value(ref):
     if agg is None:
         if len(rows) != 1:
             raise KeyError(f"{len(rows)} rows match {ref}")
+        if field == "sig":       # paired-difference row: +1 ours significantly better, -1 significantly worse, 0 n.s.
+            r = rows.iloc[0]
+            return float(0 if not (r["p_holm"] < 0.05) else np.sign(r["value"]))
         return float(rows[field].iloc[0])
     if len(rows) == 0:
         raise KeyError(f"no rows match {ref}")

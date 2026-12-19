@@ -211,12 +211,56 @@ def table_e1(csv="E1_confound"):
     t.save(body)
 
 
+# ------------------------------------------------------------------ E3: detectors on the same input (R15)
+def table_e3(csv="E3_detectors_dq"):
+    t = Tab("table_e3_detectors")
+    blocks = [("15 early-cycle features (v2)", ""), ("Raw drift curve $\\Delta Q_N$ (200 points)", "[dq_curve]"),
+              ("PCA code $z_N$ (same $W$ as ours)", "[pca_code]")]
+    sev = [("test", N) for N in [20, 40, 60, 100]] + [("validation", N) for N in [20, 40, 60, 100]]
+    hu = [50, 100, 150, 200]
+    rows = []
+    for title, suf in blocks:
+        rows.append(f"\\multicolumn{{13}}{{l}}{{\\emph{{{title}}}}} \\\\")
+        for m in ["isolation_forest", "lof", "mahalanobis"]:
+            c = m + suf
+            cells = [t.cell(R(csv, method=c, metric="auc_batchsafe", split=s, N=N))
+                     + t.cell(R(csv, fmt="sig", field="sig", method=c, metric="delta_auc_vs_ours", split=s, N=N))
+                     for s, N in sev]
+            if suf:
+                cells += [t.cell(R(csv, method=c, metric="auc", dataset="hust", split="hust", N=N))
+                          + t.cell(R(csv, fmt="sig", field="sig", method=c, metric="delta_auc_vs_ours", dataset="hust",
+                                     split="hust", N=N)) for N in hu]
+            else:
+                cells += ["--"] * 4          # the 15 Severson features do not exist for HUST
+            rows.append(f"\\quad {names.METHOD[m]} & " + " & ".join(cells) + " \\\\")
+    ours = ([t.cell(R(csv, method="pca_drift", metric="auc_batchsafe", split=s, N=N)) for s, N in sev]
+            + [t.cell(R(csv, method="pca_drift", metric="auc", dataset="hust", split="hust", N=N)) for N in hu])
+    rows.append("\\midrule\n" + names.METHOD["pca_drift"] + " & " + " & ".join(ours) + " \\\\")
+    hdr = " & ".join(str(N) for _, N in sev) + " & " + " & ".join(str(N) for N in hu)
+    body = (
+        "\\begin{table*}[t]\n\\centering\n"
+        "\\caption{Anomaly detectors given the same input as our model. Severson: batch-safe AUC; HUST: AUC "
+        "(exploratory, not pre-registered; same 5-fold cross-fitting as our model). Detectors are fitted on the "
+        "training cells (HUST: on the other four folds). * = significantly below our model, $^\\dagger$ = significantly "
+        "above (paired bootstrap, Holm over all detector comparisons of the split). -- = not available (the 15 "
+        "Severson features do not exist for HUST). 95\\% intervals: "
+        "\\texttt{E3\\_detectors\\_dq.csv}.}\n"
+        "\\label{tab:detectors}\n\\footnotesize\n\\setlength{\\tabcolsep}{3.2pt}\n"
+        "\\begin{tabular}{l" + "c" * 12 + "}\n\\toprule\n"
+        "& \\multicolumn{4}{c}{Test set} & \\multicolumn{4}{c}{Validation set} & \\multicolumn{4}{c}{HUST (exploratory)} \\\\\n"
+        "\\cmidrule(lr){2-5}\\cmidrule(lr){6-9}\\cmidrule(lr){10-13}\n"
+        f"Detector, $N$ = & {hdr} \\\\\n\\midrule\n" + "\n".join(rows)
+        + "\n\\bottomrule\n\\end{tabular}\n\\end{table*}\n")
+    t.save(body)
+
+
 def main():
     table1()
     table2()
     table3()
     table4()
     table_e1()
+    table_e3()
 
 
 if __name__ == "__main__":
