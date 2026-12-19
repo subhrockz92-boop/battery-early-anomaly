@@ -25,7 +25,7 @@ METHOD = {
     "holt": "Holt smoothing",
     "kalman": "Kalman filter",
     "cusum": "CUSUM",
-    "dtw_knn": "DTW 5-NN",
+    "dtw_knn": "DTW $k$-NN",
     "lstm_ae": "LSTM autoencoder",
     "rocket_SUPERVISED": "ROCKET (sup.)",
     # drift decomposition (Sec. V-F / E5)

@@ -96,12 +96,13 @@ def table1(csv="E2_table1_ci"):
     t.save(body)
 
 
-# ------------------------------------------------------------------ Table 2
+# ------------------------------------------------------------------ Table 2 (E8, R16): tuned; appendix: v2 settings
 T2_MODELS = ["arima", "holt", "kalman", "cusum", "dtw_knn", "lstm_ae", "rocket_SUPERVISED"]
 
 
-def table2(csv=SRC):
-    t = Tab("table2_timeseries")
+def table2(csv="E8_timeseries_tuned", setting="tuned"):
+    name = "table2_timeseries" if setting == "tuned" else "table_e8_timeseries_v2"
+    t = Tab(name)
     cols = [("test", 40), ("test", 60), ("validation", 40), ("validation", 60)]
     rows = []
     for m in T2_MODELS:
@@ -109,19 +110,24 @@ def table2(csv=SRC):
         for split, N in cols:
             parts = []
             for i in ["cap", "drift"]:
-                name = f"{m}[{i}]"
-                v = t.cell(R(csv, method=name, metric="auc_batchsafe", split=split, N=N))
-                s = t.cell(R(csv, fmt="star", field="p_holm", method=name, metric="delta_auc_vs_ours", split=split, N=N))
+                c = f"{m}[{i}]"
+                v = t.cell(R(csv, method=c, metric="auc_batchsafe", split=split, N=N, key=setting))
+                s = t.cell(R(csv, fmt="sig", field="sig", method=c, metric="delta_auc_vs_ours", split=split, N=N, key=setting))
                 parts.append(v + s)
             cells.append("/".join(parts))
         rows.append(f"{names.METHOD[m]} & " + " & ".join(cells) + " \\\\")
-    ours = [t.cell(R(csv, method="pca_drift", metric="auc_batchsafe", split=s, N=N)) for s, N in cols]
+    ours = [t.cell(R(csv, method="pca_drift", metric="auc_batchsafe", split=s, N=N, key="")) for s, N in cols]
     rows.append("\\midrule\n" + names.METHOD["pca_drift"] + " & " + " & ".join(ours) + " \\\\")
+    how = ("Each model's setting was chosen from at most 20 configurations by 5-fold cross-validation on the 41 "
+           "training cells (Table~\\ref{tab:ts_v2} gives the v2 settings; chosen settings: "
+           "\\texttt{E8\\_chosen\\_configs.json})" if setting == "tuned" else "Settings of the interim version (v2)")
     body = (
         "\\begin{table}[t]\n\\centering\n"
-        "\\caption{Time-series models: batch-safe AUC, input capacity / drift. "
-        "* = significantly below our model (paired bootstrap, Holm over all models, inputs and $N$ of the split).}\n"
-        "\\label{tab:ts}\n\\footnotesize\n\\setlength{\\tabcolsep}{3pt}\n"
+        f"\\caption{{Time-series models{', tuned on training cells' if setting == 'tuned' else ', v2 settings'}: "
+        f"batch-safe AUC, input capacity / drift. {how}. * = significantly below our model, $^\\dagger$ = "
+        "significantly above (paired bootstrap, 20{,}000 resamples, Holm over the 14 model--input pairs "
+        "$\\times$ 4 $N$ of the split).}\n"
+        f"\\label{{{'tab:ts' if setting == 'tuned' else 'tab:ts_v2'}}}\n\\footnotesize\n\\setlength{{\\tabcolsep}}{{3pt}}\n"
         "\\begin{tabular}{lcccc}\n\\toprule\n"
         "& \\multicolumn{2}{c}{Test set} & \\multicolumn{2}{c}{Validation set} \\\\\n"
         "\\cmidrule(lr){2-3}\\cmidrule(lr){4-5}\n"
@@ -402,6 +408,7 @@ def table_e7(csv="E7_label_sensitivity"):
 def main():
     table1()
     table2()
+    table2(setting="v2")
     table3()
     table4()
     table_e1()
