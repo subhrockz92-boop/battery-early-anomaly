@@ -30,8 +30,14 @@ METHOD = {
     "rocket_SUPERVISED": "ROCKET (sup.)",
     # drift decomposition (Sec. V-F / E5)
     "shape_only": "Shape only (drift formula)",
-    "shift_only": "Uniform shift only",
+    "shift_only": "Uniform shift, signed",
     "full_size": "Full drift size",
+    "l2_norm": "Drift norm $\\|\\Delta Q_N\\|_2$",
+    "log_l2_norm": "log drift norm",
+    "shift_abs": "Uniform shift, magnitude",
+    "pc1_abs": "PC1 only, $|z_1|$",
+    "pc2_abs": "PC2 only, $|z_2|$",
+    "pc12_norm": "PC1 and PC2, $\\|(z_1, z_2)\\|$",
     # Severson elastic net (E4)
     "severson_variance": "Severson variance (sup.)",
     "severson_discharge": "Severson discharge (sup.)",

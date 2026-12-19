@@ -1,0 +1,2645 @@
+{
+ "values": [
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num3",
+   "q": {
+    "method": "pca_drift",
+    "metric": "spearman_vs_l2norm",
+    "split": "test"
+   },
+   "text": "0.999"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num3",
+   "q": {
+    "method": "pca_drift",
+    "metric": "spearman_vs_l2norm",
+    "split": "validation"
+   },
+   "text": "0.998"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num3",
+   "q": {
+    "method": "pca_drift",
+    "metric": "spearman_vs_l2norm",
+    "split": "hust"
+   },
+   "text": "1.000"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".83"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".89"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".58"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pca_drift",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pca_drift",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pca_drift",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pca_drift",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".89"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pca_drift",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pca_drift",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".98"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "l2_norm",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "l2_norm",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".83"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "l2_norm",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "l2_norm",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "l2_norm",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "l2_norm",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".89"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "l2_norm",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "l2_norm",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "l2_norm",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "l2_norm",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "l2_norm",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "l2_norm",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "l2_norm",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "l2_norm",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".58"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "l2_norm",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "l2_norm",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "l2_norm",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "l2_norm",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "l2_norm",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "l2_norm",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "l2_norm",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".89"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "l2_norm",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "l2_norm",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".98"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "l2_norm",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc1_abs",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".92"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc1_abs",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".81"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc1_abs",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc1_abs",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc1_abs",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc1_abs",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc1_abs",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc1_abs",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc1_abs",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc1_abs",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".58"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc1_abs",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc1_abs",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc1_abs",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc1_abs",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".58"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc1_abs",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc1_abs",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc1_abs",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc1_abs",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc1_abs",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc1_abs",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc1_abs",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc1_abs",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".76"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc1_abs",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc1_abs",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc2_abs",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".74"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc2_abs",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".53"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc2_abs",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".91"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc2_abs",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc2_abs",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".91"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc2_abs",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc2_abs",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".99"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc2_abs",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc2_abs",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".57"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc2_abs",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".34"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc2_abs",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc2_abs",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc2_abs",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".76"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc2_abs",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".53"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc2_abs",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc2_abs",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc2_abs",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".31"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc2_abs",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".18"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc2_abs",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".45"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc2_abs",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc2_abs",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".36"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc2_abs",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".22"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc2_abs",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".51"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc2_abs",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc12_norm",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".93"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc12_norm",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".81"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc12_norm",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc12_norm",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc12_norm",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc12_norm",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc12_norm",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc12_norm",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc12_norm",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc12_norm",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".58"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc12_norm",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc12_norm",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc12_norm",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".77"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc12_norm",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".56"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pc12_norm",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc12_norm",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc12_norm",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc12_norm",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc12_norm",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc12_norm",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc12_norm",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".88"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc12_norm",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".76"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "pc12_norm",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".98"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "pc12_norm",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_abs",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".92"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_abs",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_abs",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shift_abs",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_abs",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_abs",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_abs",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shift_abs",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_abs",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_abs",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".59"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_abs",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shift_abs",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_abs",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_abs",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".56"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_abs",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shift_abs",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shift_abs",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".89"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shift_abs",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shift_abs",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shift_abs",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shift_abs",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".83"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shift_abs",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".66"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shift_abs",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shift_abs",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_only",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".92"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_only",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_only",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shift_only",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_only",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_only",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".87"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_only",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shift_only",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_only",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_only",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".59"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_only",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shift_only",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_only",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_only",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".56"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_only",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shift_only",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shift_only",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shift_only",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".61"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shift_only",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".94"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shift_only",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shift_only",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shift_only",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".62"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shift_only",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".95"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shift_only",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shape_only",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".93"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shape_only",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".83"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shape_only",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shape_only",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shape_only",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".98"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shape_only",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".93"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shape_only",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": "1.00"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shape_only",
+    "split": "test",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shape_only",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".80"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shape_only",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".62"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shape_only",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shape_only",
+    "split": "validation",
+    "N": 40,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shape_only",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shape_only",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".60"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shape_only",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ".96"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shape_only",
+    "split": "validation",
+    "N": 100,
+    "dataset": "severson"
+   },
+   "text": ""
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shape_only",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".28"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shape_only",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".13"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shape_only",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": ".45"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shape_only",
+    "split": "hust",
+    "N": 100,
+    "dataset": "hust"
+   },
+   "text": "*"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shape_only",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".30"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shape_only",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".16"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "metric": "auc",
+    "method": "shape_only",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": ".47"
+  },
+  {
+   "csv": "E5_norm_components",
+   "field": "sig",
+   "agg": null,
+   "fmt": "sig",
+   "q": {
+    "metric": "delta_auc_vs_ours",
+    "method": "shape_only",
+    "split": "hust",
+    "N": 200,
+    "dataset": "hust"
+   },
+   "text": "*"
+  }
+ ],
+ "static": []
+}

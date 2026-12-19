@@ -37,6 +37,10 @@ def f_num2(v):           # text style: 0.94, $-$0.19
     return s.replace("-", MINUS)
 
 
+def f_num3(v):           # 0.998
+    return f"{v:.3f}".replace("-", MINUS)
+
+
 def f_signed2(v):        # +0.59, $-$0.02
     s = f"{v:+.2f}"
     return s.replace("-", MINUS)
@@ -72,7 +76,7 @@ def f_dagger(v):        # v = p_holm of the difference to the column's best meth
     return "$^\\dagger$" if np.isfinite(v) and v >= 0.05 else ""
 
 
-FORMATS = {"auc": f_auc, "num2": f_num2, "signed2": f_signed2, "p": f_p, "int": f_int,
+FORMATS = {"auc": f_auc, "num2": f_num2, "num3": f_num3, "signed2": f_signed2, "p": f_p, "int": f_int,
            "pct1": f_pct1, "pct0": f_pct0, "star": f_star, "sig": f_sig, "dagger": f_dagger}
 
 

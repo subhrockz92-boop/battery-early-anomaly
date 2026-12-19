@@ -262,6 +262,45 @@ def table_e3(csv="E3_detectors_dq"):
     t.save(body)
 
 
+# ------------------------------------------------------------------ E5: what carries the signal (R6)
+E5_ROWS = ["pca_drift", "l2_norm", "pc1_abs", "pc2_abs", "pc12_norm", "shift_abs", "shift_only", "shape_only"]
+
+
+def table_e5(csv="E5_norm_components"):
+    t = Tab("table_e5_signal")
+    cols = [("test", 40), ("test", 100), ("validation", 40), ("validation", 100), ("hust", 100), ("hust", 200)]
+    rho = {sp: t.cell(R(csv, fmt="num3", agg="min", method="pca_drift", metric="spearman_vs_l2norm", split=sp))
+           for sp in ["test", "validation", "hust"]}           # caption comes first in the text
+    rows = []
+    for m in E5_ROWS:
+        cells = []
+        for sp, N in cols:
+            q = dict(method=m, split=sp, N=N, dataset="hust" if sp == "hust" else "severson")
+            metric = "auc" if sp == "hust" else "auc_batchsafe"
+            c = auc_ci(t, csv, metric=metric, **q)
+            if m != "pca_drift":
+                c += t.cell(R(csv, fmt="sig", field="sig", metric="delta_auc_vs_ours", **q))
+            cells.append(c)
+        rows.append(f"{names.method(m)} & " + " & ".join(cells) + " \\\\")
+        if m == "pca_drift":
+            rows.append("\\midrule")
+    body = (
+        "\\begin{table*}[t]\n\\centering\n"
+        "\\caption{What carries the signal. AUC [95\\% interval] of scores built from the same drift "
+        "$\\Delta Q_N = Q_N - Q_{10}$ (Severson: batch-safe AUC; HUST: AUC, exploratory, not pre-registered, PCA "
+        "cross-fitted as for our model). * = significantly below our model, $^\\dagger$ = significantly above "
+        "(paired bootstrap, 20{,}000 resamples, Holm over the 8 scores $\\times$ 4 $N$ of each split). The plain "
+        "drift norm ranks cells like our score: Spearman $\\geq$ " + rho["test"] + " (test), " + rho["validation"]
+        + " (validation), " + rho["hust"] + " (HUST) at every $N$.}\n"
+        "\\label{tab:signal}\n\\footnotesize\n\\setlength{\\tabcolsep}{3.5pt}\n"
+        "\\begin{tabular}{lcccccc}\n\\toprule\n"
+        "& \\multicolumn{2}{c}{Test set} & \\multicolumn{2}{c}{Validation set} & \\multicolumn{2}{c}{HUST} \\\\\n"
+        "\\cmidrule(lr){2-3}\\cmidrule(lr){4-5}\\cmidrule(lr){6-7}\n"
+        "Score & $N = 40$ & $N = 100$ & $N = 40$ & $N = 100$ & $N = 100$ & $N = 200$ \\\\\n\\midrule\n"
+        + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table*}\n")
+    t.save(body)
+
+
 def main():
     table1()
     table2()
@@ -269,6 +308,7 @@ def main():
     table4()
     table_e1()
     table_e3()
+    table_e5()
 
 
 if __name__ == "__main__":

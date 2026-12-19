@@ -1,0 +1,217 @@
+experiment,method,input,dataset,split,N,metric,value,ci_low,ci_high,p_holm,notes,p_raw,family,versus,key
+E5_norm_components,pca_drift,"log10 ||z||, K = 5 (ours)",severson,test,20,auc_batchsafe,0.7377049180327869,0.5621513179846513,0.8899533492822966,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,test,20,auc_batchsafe,0.7377049180327869,0.5548558628191916,0.8911976313841597,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,test,20,auc_batchsafe,0.7377049180327869,0.5548558628191916,0.8911976313841597,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,test,20,auc_batchsafe,0.7923497267759563,0.5766423357664233,0.9581008086918945,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,test,20,auc_batchsafe,0.8524590163934426,0.6944362745098039,0.9716208642547927,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,test,20,auc_batchsafe,0.7103825136612022,0.5360402007309224,0.8686419962654897,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc1_abs,|z_1|,severson,test,20,auc_batchsafe,0.8142076502732241,0.5998706896551724,0.9729819819819819,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc2_abs,|z_2|,severson,test,20,auc_batchsafe,0.5573770491803278,0.34736684525685474,0.7580943847072877,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,test,20,auc_batchsafe,0.7486338797814208,0.5634373385209277,0.9058823529411765,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,dQ curve,severson,test,20,spearman_vs_l2norm,0.9986408939897312,,,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,"log10 ||z||, K = 5 (ours)",severson,validation,20,auc_batchsafe,0.5033333333333333,0.26388507326007327,0.7400897435897431,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,validation,20,auc_batchsafe,0.49,0.25384293434905225,0.7272727272727273,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,validation,20,auc_batchsafe,0.49,0.25384293434905225,0.7272727272727273,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,validation,20,auc_batchsafe,0.5266666666666666,0.27424675324675324,0.7741960764485792,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,validation,20,auc_batchsafe,0.7966666666666666,0.6346653846153847,0.9297137107683981,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,validation,20,auc_batchsafe,0.43666666666666665,0.2131400208986416,0.6765231092436972,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc1_abs,|z_1|,severson,validation,20,auc_batchsafe,0.58,0.33331043956043954,0.8208315877670713,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc2_abs,|z_2|,severson,validation,20,auc_batchsafe,0.2866666666666667,0.12911551339285715,0.46237788018433174,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,validation,20,auc_batchsafe,0.5,0.26171875,0.7304927455357142,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,dQ curve,severson,validation,20,spearman_vs_l2norm,0.9984990619136962,,,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,"log10 ||z||, K = 5 (ours)",severson,test,40,auc_batchsafe,0.9398907103825137,0.8333333333333334,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,test,40,auc_batchsafe,0.9398907103825137,0.8333333333333334,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,test,40,auc_batchsafe,0.9398907103825137,0.8333333333333334,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,test,40,auc_batchsafe,0.9180327868852459,0.7941131907308377,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,test,40,auc_batchsafe,0.9180327868852459,0.7941131907308377,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,test,40,auc_batchsafe,0.9344262295081968,0.8260697032436163,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc1_abs,|z_1|,severson,test,40,auc_batchsafe,0.9180327868852459,0.8055357142857144,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc2_abs,|z_2|,severson,test,40,auc_batchsafe,0.7377049180327869,0.5317460317460317,0.9128658536585363,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,test,40,auc_batchsafe,0.9289617486338798,0.8086044973544974,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,dQ curve,severson,test,40,spearman_vs_l2norm,0.9995469646632437,,,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,"log10 ||z||, K = 5 (ours)",severson,validation,40,auc_batchsafe,0.7933333333333333,0.6127086022496774,0.952981730015674,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,validation,40,auc_batchsafe,0.7966666666666666,0.61328125,0.9533333333333334,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,validation,40,auc_batchsafe,0.7966666666666666,0.61328125,0.9533333333333334,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,validation,40,auc_batchsafe,0.78,0.5877734519836856,0.9500245098039214,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,validation,40,auc_batchsafe,0.78,0.5877734519836856,0.9500245098039214,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,validation,40,auc_batchsafe,0.7966666666666666,0.6164874551971327,0.9553898809523809,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc1_abs,|z_1|,severson,validation,40,auc_batchsafe,0.7733333333333333,0.579953125,0.946236559139785,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc2_abs,|z_2|,severson,validation,40,auc_batchsafe,0.5666666666666667,0.3366484375,0.7966666666666666,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,validation,40,auc_batchsafe,0.7733333333333333,0.5757511007511008,0.9485876116071428,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,dQ curve,severson,validation,40,spearman_vs_l2norm,0.9994371482176362,,,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,"log10 ||z||, K = 5 (ours)",severson,test,60,auc_batchsafe,0.9562841530054644,0.8785666023166023,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,test,60,auc_batchsafe,0.9562841530054644,0.8785666023166023,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,test,60,auc_batchsafe,0.9562841530054644,0.8785666023166023,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,test,60,auc_batchsafe,0.9453551912568307,0.8579203639645059,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,test,60,auc_batchsafe,0.9453551912568307,0.8579203639645059,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,test,60,auc_batchsafe,0.9617486338797814,0.8888888888888888,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc1_abs,|z_1|,severson,test,60,auc_batchsafe,0.9453551912568307,0.8579203639645059,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc2_abs,|z_2|,severson,test,60,auc_batchsafe,0.8961748633879781,0.7747651615029664,0.9835253456221197,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,test,60,auc_batchsafe,0.9562841530054644,0.8783633633633634,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,dQ curve,severson,test,60,spearman_vs_l2norm,0.9998489882210813,,,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,"log10 ||z||, K = 5 (ours)",severson,validation,60,auc_batchsafe,0.7966666666666666,0.613282131661442,0.956989247311828,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,validation,60,auc_batchsafe,0.7966666666666666,0.613282131661442,0.956989247311828,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,validation,60,auc_batchsafe,0.7966666666666666,0.613282131661442,0.956989247311828,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,validation,60,auc_batchsafe,0.78,0.5949512768817203,0.9464345238095238,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,validation,60,auc_batchsafe,0.78,0.5949512768817203,0.9464345238095238,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,validation,60,auc_batchsafe,0.81,0.6274313725490196,0.968654486677116,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc1_abs,|z_1|,severson,validation,60,auc_batchsafe,0.7733333333333333,0.5799345238095238,0.9428787878787878,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc2_abs,|z_2|,severson,validation,60,auc_batchsafe,0.5266666666666666,0.28524263937549943,0.7600247252747252,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,validation,60,auc_batchsafe,0.78,0.586200161637931,0.9453463541666665,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,dQ curve,severson,validation,60,spearman_vs_l2norm,0.9994371482176362,,,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,"log10 ||z||, K = 5 (ours)",severson,test,100,auc_batchsafe,0.9617486338797814,0.8883677596417738,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,test,100,auc_batchsafe,0.9617486338797814,0.8883677596417738,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,test,100,auc_batchsafe,0.9617486338797814,0.8883677596417738,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,test,100,auc_batchsafe,0.9508196721311475,0.8684171131421368,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,test,100,auc_batchsafe,0.9508196721311475,0.8684171131421368,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,test,100,auc_batchsafe,0.9781420765027322,0.9255785064278492,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc1_abs,|z_1|,severson,test,100,auc_batchsafe,0.9508196721311475,0.8684171131421368,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc2_abs,|z_2|,severson,test,100,auc_batchsafe,0.907103825136612,0.7941176470588235,0.9885730519480519,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,test,100,auc_batchsafe,0.9508196721311475,0.8684171131421368,1.0,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,dQ curve,severson,test,100,spearman_vs_l2norm,0.9995469646632437,,,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,"log10 ||z||, K = 5 (ours)",severson,validation,100,auc_batchsafe,0.7833333333333333,0.5757005539263604,0.9609375,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,validation,100,auc_batchsafe,0.7833333333333333,0.5757005539263604,0.9609375,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,validation,100,auc_batchsafe,0.7833333333333333,0.5757005539263604,0.9609375,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,validation,100,auc_batchsafe,0.7766666666666666,0.5627693990597217,0.9609375,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,validation,100,auc_batchsafe,0.7766666666666666,0.5627693990597217,0.9609375,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,validation,100,auc_batchsafe,0.7933333333333333,0.5999686520376175,0.956126698014629,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc1_abs,|z_1|,severson,validation,100,auc_batchsafe,0.7866666666666666,0.579953125,0.9609375,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc2_abs,|z_2|,severson,validation,100,auc_batchsafe,0.7633333333333333,0.5339801747311829,0.952981730015674,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,validation,100,auc_batchsafe,0.7733333333333333,0.5627184139784946,0.9600234374999999,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,pca_drift,dQ curve,severson,validation,100,spearman_vs_l2norm,0.9996247654784242,,,,"Eq. 2, q = 0.25",,,,
+E5_norm_components,l2_norm,||dQ_N||_2,hust,hust,50,auc,0.48157894736842105,0.33663412430913076,0.637267406962785,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,hust,hust,50,auc,0.48157894736842105,0.33663412430913076,0.637267406962785,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,shift_abs,|mean_V dQ_N|,hust,hust,50,auc,0.6350877192982456,0.505351584606678,0.7584876033057849,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,shift_only,-mean_V dQ_N,hust,hust,50,auc,0.75,0.5774141911184011,0.8979499176082861,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,shape_only,log10 Var_V dQ_N,hust,hust,50,auc,0.2789473684210526,0.13689612135176651,0.44299546535831097,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pc1_abs,|z_1|,hust,hust,50,auc,0.5043859649122807,0.36128010308362213,0.6526329937747595,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pc2_abs,|z_2|,hust,hust,50,auc,0.35175438596491226,0.22471719457013575,0.4925984744990892,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",hust,hust,50,auc,0.4824561403508772,0.33858283680900364,0.6388515060786585,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pca_drift,"log10 ||z||, K = 5 (ours)",hust,hust,50,auc,0.48157894736842105,0.33663412430913076,0.637267406962785,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pca_drift,dQ curve,hust,hust,50,spearman_vs_l2norm,0.9999737105000263,,,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,l2_norm,||dQ_N||_2,hust,hust,100,auc,0.8666666666666667,0.7777777777777778,0.9380104903688505,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,hust,hust,100,auc,0.8666666666666667,0.7777777777777778,0.9380104903688505,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,shift_abs,|mean_V dQ_N|,hust,hust,100,auc,0.8903508771929824,0.7981505102040817,0.9622721730201514,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,shift_only,-mean_V dQ_N,hust,hust,100,auc,0.7929824561403509,0.6120362763749567,0.9355971904398678,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,shape_only,log10 Var_V dQ_N,hust,hust,100,auc,0.2771929824561403,0.13156904357668364,0.4501052487698195,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pc1_abs,|z_1|,hust,hust,100,auc,0.874561403508772,0.7940529635569283,0.9433962264150944,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pc2_abs,|z_2|,hust,hust,100,auc,0.306140350877193,0.17686074429771909,0.44628387645380707,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",hust,hust,100,auc,0.868421052631579,0.7812990069292839,0.9387118036571289,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pca_drift,"log10 ||z||, K = 5 (ours)",hust,hust,100,auc,0.8666666666666667,0.7777777777777778,0.9380104903688505,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pca_drift,dQ curve,hust,hust,100,spearman_vs_l2norm,0.9999737105000263,,,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,l2_norm,||dQ_N||_2,hust,hust,150,auc,0.9307017543859649,0.853763440860215,0.9882401555663588,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,hust,hust,150,auc,0.9307017543859649,0.853763440860215,0.9882401555663588,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,shift_abs,|mean_V dQ_N|,hust,hust,150,auc,0.8771929824561403,0.7560068341651544,0.9696143513902736,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,shift_only,-mean_V dQ_N,hust,hust,150,auc,0.8122807017543859,0.6306574809665674,0.9508856682769726,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,shape_only,log10 Var_V dQ_N,hust,hust,150,auc,0.29385964912280704,0.14733724705853302,0.4592236894757901,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pc1_abs,|z_1|,hust,hust,150,auc,0.8885964912280702,0.7919886935576647,0.9634353741496599,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pc2_abs,|z_2|,hust,hust,150,auc,0.3350877192982456,0.2035018349445041,0.4771981861433244,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",hust,hust,150,auc,0.9271929824561403,0.8457142278398962,0.9901960784313726,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pca_drift,"log10 ||z||, K = 5 (ours)",hust,hust,150,auc,0.9307017543859649,0.853763440860215,0.9882401555663588,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pca_drift,dQ curve,hust,hust,150,spearman_vs_l2norm,1.0,,,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,l2_norm,||dQ_N||_2,hust,hust,200,auc,0.8885964912280702,0.778062865497076,0.9754995625143124,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,hust,hust,200,auc,0.8885964912280702,0.778062865497076,0.9754995625143124,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,shift_abs,|mean_V dQ_N|,hust,hust,200,auc,0.8254385964912281,0.6644992710041917,0.9532435229082558,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,shift_only,-mean_V dQ_N,hust,hust,200,auc,0.8035087719298246,0.617701063476238,0.9455535390199638,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,shape_only,log10 Var_V dQ_N,hust,hust,200,auc,0.3043859649122807,0.15701678765880217,0.47066176470588195,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pc1_abs,|z_1|,hust,hust,200,auc,0.8710526315789474,0.7608164828431373,0.9555415632677754,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pc2_abs,|z_2|,hust,hust,200,auc,0.35964912280701755,0.21819842896174865,0.5136165457918704,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",hust,hust,200,auc,0.8833333333333333,0.7645951035781544,0.975067749422818,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pca_drift,"log10 ||z||, K = 5 (ours)",hust,hust,200,auc,0.887719298245614,0.7769410952435858,0.975067749422818,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,pca_drift,dQ curve,hust,hust,200,spearman_vs_l2norm,0.9999737105000263,,,,exploratory (not pre-registered); 5-fold cross-fitting (folds seed 0),,,,charge1c
+E5_norm_components,l2_norm,||dQ_N||_2,severson,test,20,delta_auc_vs_ours,0.0,-0.027210884353741527,0.02898550724637683,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,test,20,delta_auc_vs_ours,0.0,-0.027210884353741527,0.02898550724637683,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,test,20,delta_auc_vs_ours,-0.05464480874316935,-0.22164948453608246,0.12169312169312163,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.5417,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,test,20,delta_auc_vs_ours,-0.11475409836065564,-0.26797554073175667,0.024242424242424288,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.1219,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,test,20,delta_auc_vs_ours,0.02732240437158473,-0.02777777777777779,0.0928581186572989,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.4154,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,pc1_abs,|z_1|,severson,test,20,delta_auc_vs_ours,-0.07650273224043713,-0.26111318407960205,0.1120124999999989,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.4324,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,pc2_abs,|z_2|,severson,test,20,delta_auc_vs_ours,0.1803278688524591,0.030303030303030276,0.34167338709677364,0.6262,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.0202,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,test,20,delta_auc_vs_ours,-0.010928961748633892,-0.07526881720430112,0.050000000000000044,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.8195,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,test,40,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,test,40,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,test,40,delta_auc_vs_ours,0.021857923497267784,0.0,0.06701572381529883,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.3011,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,test,40,delta_auc_vs_ours,0.021857923497267784,0.0,0.06701572381529883,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.3011,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,test,40,delta_auc_vs_ours,0.005464480874316946,-0.034729166666666644,0.04977375565610853,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.9677,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,pc1_abs,|z_1|,severson,test,40,delta_auc_vs_ours,0.021857923497267784,0.0,0.07143711551606222,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.3159,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,pc2_abs,|z_2|,severson,test,40,delta_auc_vs_ours,0.20218579234972678,0.0460463539574126,0.3870967741935484,0.3872,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.0121,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,test,40,delta_auc_vs_ours,0.010928961748633892,0.0,0.04371584699453557,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.712,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,test,60,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,test,60,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,test,60,delta_auc_vs_ours,0.010928961748633781,-0.018294081449988828,0.04999999999999993,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.6948,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,test,60,delta_auc_vs_ours,0.010928961748633781,-0.018294081449988828,0.04999999999999993,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.6948,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,test,60,delta_auc_vs_ours,-0.005464480874316946,-0.053847305389221584,0.03960396039603953,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.9536,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,pc1_abs,|z_1|,severson,test,60,delta_auc_vs_ours,0.010928961748633781,-0.018294081449988828,0.04999999999999993,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.6948,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,pc2_abs,|z_2|,severson,test,60,delta_auc_vs_ours,0.060109289617486295,-0.042424242424242475,0.17475897888519237,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.2756,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,test,60,delta_auc_vs_ours,0.0,-0.023121387283236983,0.02285714285714291,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,test,100,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,test,100,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,test,100,delta_auc_vs_ours,0.010928961748633892,0.0,0.044117647058823595,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.7145,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,test,100,delta_auc_vs_ours,0.010928961748633892,0.0,0.044117647058823595,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.7145,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,test,100,delta_auc_vs_ours,-0.016393442622950838,-0.05999999999999994,0.0,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.4971,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,pc1_abs,|z_1|,severson,test,100,delta_auc_vs_ours,0.010928961748633892,0.0,0.044117647058823595,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.7145,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,pc2_abs,|z_2|,severson,test,100,delta_auc_vs_ours,0.05464480874316935,-0.05161290322580647,0.17410930299539146,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.3442,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,test,100,delta_auc_vs_ours,0.010928961748633892,0.0,0.044117647058823595,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.7145,"E5 scores (8 x 4 N), test",pca_drift,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,validation,20,delta_auc_vs_ours,0.013333333333333308,0.0,0.043333333333333335,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.33781689084454225,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,validation,20,delta_auc_vs_ours,0.013333333333333308,0.0,0.043333333333333335,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.33781689084454225,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,validation,20,delta_auc_vs_ours,-0.023333333333333317,-0.17663817663817666,0.14695340501792115,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.7580379018950948,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,validation,20,delta_auc_vs_ours,-0.29333333333333333,-0.5297805642633229,-0.06372549019607843,0.4224211210560528,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.01320066003300165,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,validation,20,delta_auc_vs_ours,0.06666666666666665,-0.03449022242125696,0.19122257053291536,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.23001150057502875,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,pc1_abs,|z_1|,severson,validation,20,delta_auc_vs_ours,-0.07666666666666666,-0.25806451612903225,0.11328125,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.41082054102705134,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,pc2_abs,|z_2|,severson,validation,20,delta_auc_vs_ours,0.21666666666666662,-0.011936483057172693,0.4642857142857143,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.06810340517025851,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,validation,20,delta_auc_vs_ours,0.0033333333333332993,-0.06553354053354055,0.07738095238095233,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.9850492524626231,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,validation,40,delta_auc_vs_ours,-0.0033333333333332993,-0.018808777429467072,0.0,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,validation,40,delta_auc_vs_ours,-0.0033333333333332993,-0.018808777429467072,0.0,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,validation,40,delta_auc_vs_ours,0.013333333333333308,-0.030000000000000027,0.05714285714285716,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.5430271513575678,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,validation,40,delta_auc_vs_ours,0.013333333333333308,-0.030000000000000027,0.05714285714285716,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.5430271513575678,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,validation,40,delta_auc_vs_ours,-0.0033333333333332993,-0.05654761904761907,0.043887147335423204,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.9975498774938747,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,pc1_abs,|z_1|,severson,validation,40,delta_auc_vs_ours,0.020000000000000018,-0.02508960573476704,0.07168458781362008,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.42542127106355315,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,pc2_abs,|z_2|,severson,validation,40,delta_auc_vs_ours,0.22666666666666668,0.02941176470588236,0.4333333333333333,0.7905395269763488,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.025501275063753187,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,validation,40,delta_auc_vs_ours,0.020000000000000018,-0.010752688172043001,0.06810035842293904,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.3369168458422921,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,validation,60,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,validation,60,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,validation,60,delta_auc_vs_ours,0.016666666666666607,-0.021943573667711602,0.06285714285714283,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.44422221111055554,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,validation,60,delta_auc_vs_ours,0.016666666666666607,-0.021943573667711602,0.06285714285714283,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.44422221111055554,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,validation,60,delta_auc_vs_ours,-0.01333333333333342,-0.08571428571428574,0.05017921146953408,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.7302365118255912,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,pc1_abs,|z_1|,severson,validation,60,delta_auc_vs_ours,0.023333333333333317,-0.015625,0.06857142857142862,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.27251362568128407,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,pc2_abs,|z_2|,severson,validation,60,delta_auc_vs_ours,0.27,-0.019943019943019946,0.5555555555555556,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.06770338516925846,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,validation,60,delta_auc_vs_ours,0.016666666666666607,-0.01253918495297801,0.051948051948051965,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.3142157107855393,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,l2_norm,||dQ_N||_2,severson,validation,100,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,severson,validation,100,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,shift_abs,|mean_V dQ_N|,severson,validation,100,delta_auc_vs_ours,0.00666666666666671,0.0,0.030000000000000027,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.8772438621931097,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,shift_only,-mean_V dQ_N,severson,validation,100,delta_auc_vs_ours,0.00666666666666671,0.0,0.030000000000000027,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.8772438621931097,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,shape_only,log10 Var_V dQ_N,severson,validation,100,delta_auc_vs_ours,-0.010000000000000009,-0.04761904761904767,0.0234375,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.6285314265713285,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,pc1_abs,|z_1|,severson,validation,100,delta_auc_vs_ours,-0.0033333333333332993,-0.03428571428571425,0.021505376344086002,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.999849992499625,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,pc2_abs,|z_2|,severson,validation,100,delta_auc_vs_ours,0.020000000000000018,-0.06819153069153074,0.11827956989247312,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.7007350367518376,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",severson,validation,100,delta_auc_vs_ours,0.010000000000000009,0.0,0.03571428571428581,1.0,"AUC(ours) - AUC(score); paired bootstrap 20,000",0.5166258312915646,"E5 scores (8 x 4 N), validation",pca_drift,
+E5_norm_components,l2_norm,||dQ_N||_2,hust,hust,50,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,hust,hust,50,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,shift_abs,|mean_V dQ_N|,hust,hust,50,delta_auc_vs_ours,-0.15350877192982454,-0.2401150714523098,-0.07719298245614037,0.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,shift_only,-mean_V dQ_N,hust,hust,50,delta_auc_vs_ours,-0.26842105263157895,-0.5271934300035803,0.020430172146402047,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.068,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,shape_only,log10 Var_V dQ_N,hust,hust,50,delta_auc_vs_ours,0.20263157894736844,0.09110799319727889,0.3206981712032167,0.0125,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.0005,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,pc1_abs,|z_1|,hust,hust,50,delta_auc_vs_ours,-0.022807017543859665,-0.05932203389830509,0.009070294784580546,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.1699,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,pc2_abs,|z_2|,hust,hust,50,delta_auc_vs_ours,0.1298245614035088,-0.04932329383366244,0.3042565181374257,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.1523,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",hust,hust,50,delta_auc_vs_ours,-0.0008771929824561431,-0.005102040816326536,0.0,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,l2_norm,||dQ_N||_2,hust,hust,100,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,hust,hust,100,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,shift_abs,|mean_V dQ_N|,hust,hust,100,delta_auc_vs_ours,-0.023684210526315752,-0.13582203223270442,0.09117693303736586,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.6681,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,shift_only,-mean_V dQ_N,hust,hust,100,delta_auc_vs_ours,0.0736842105263158,-0.1069254385964912,0.27846798493408603,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.4716,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,shape_only,log10 Var_V dQ_N,hust,hust,100,delta_auc_vs_ours,0.5894736842105264,0.4251125883339323,0.745166873449131,0.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,pc1_abs,|z_1|,hust,hust,100,delta_auc_vs_ours,-0.007894736842105288,-0.04245283018867918,0.026729559748427723,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.6432,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,pc2_abs,|z_2|,hust,hust,100,delta_auc_vs_ours,0.5605263157894738,0.4129032258064516,0.7031295196280988,0.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",hust,hust,100,delta_auc_vs_ours,-0.0017543859649122862,-0.010204081632653073,0.0035087719298245723,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.9143,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,l2_norm,||dQ_N||_2,hust,hust,150,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,hust,hust,150,delta_auc_vs_ours,0.0,0.0,0.0,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,shift_abs,|mean_V dQ_N|,hust,hust,150,delta_auc_vs_ours,0.05350877192982462,0.002049180327868827,0.12456140350877198,0.7879999999999999,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.0394,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,shift_only,-mean_V dQ_N,hust,hust,150,delta_auc_vs_ours,0.11842105263157898,0.013605442176870763,0.2568027210884354,0.5355,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.0255,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,shape_only,log10 Var_V dQ_N,hust,hust,150,delta_auc_vs_ours,0.6368421052631579,0.4149590163934426,0.8294871794871795,0.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,pc1_abs,|z_1|,hust,hust,150,delta_auc_vs_ours,0.04210526315789476,0.006802721088435382,0.08892921960072586,0.2728,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.0124,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,pc2_abs,|z_2|,hust,hust,150,delta_auc_vs_ours,0.5956140350877193,0.4053763440860215,0.7663946042898032,0.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",hust,hust,150,delta_auc_vs_ours,0.0035087719298245723,-0.005444646098003658,0.01789077212806023,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.7173,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,l2_norm,||dQ_N||_2,hust,hust,200,delta_auc_vs_ours,-0.0008771929824561431,-0.0052631578947368585,0.0,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,log_l2_norm,log10 ||dQ_N||_2,hust,hust,200,delta_auc_vs_ours,-0.0008771929824561431,-0.0052631578947368585,0.0,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",1.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,shift_abs,|mean_V dQ_N|,hust,hust,200,delta_auc_vs_ours,0.062280701754385936,0.011299435028248594,0.13043560233457926,0.1035,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.0045,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,shift_only,-mean_V dQ_N,hust,hust,200,delta_auc_vs_ours,0.0842105263157894,0.014344262295082011,0.1795724781921431,0.0624,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.0026,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,shape_only,log10 Var_V dQ_N,hust,hust,200,delta_auc_vs_ours,0.5833333333333333,0.31887755102040816,0.8125023148148146,0.005200000000000001,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.0002,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,pc1_abs,|z_1|,hust,hust,200,delta_auc_vs_ours,0.016666666666666607,-0.023140495867768562,0.05430327868852458,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.3659,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,pc2_abs,|z_2|,hust,hust,200,delta_auc_vs_ours,0.5280701754385965,0.2941176470588236,0.738095238095238,0.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.0,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
+E5_norm_components,pc12_norm,"||(z_1, z_2)||",hust,hust,200,delta_auc_vs_ours,0.004385964912280715,0.0,0.017204301075268717,1.0,"exploratory (not pre-registered); AUC(ours) - AUC(score); paired bootstrap 20,000",0.7475,"E5 scores (8 x 4 N), hust",pca_drift,charge1c
