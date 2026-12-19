@@ -1,0 +1,22 @@
+# Output of: python src/hust_curves.py
+# Run on: 2026-11-27 15:16
+
+77 cell files; reading cycles 1..200 of each
+  10/77 cells read
+  20/77 cells read
+  30/77 cells read
+  40/77 cells read
+  50/77 cells read
+  60/77 cells read
+  70/77 cells read
+  77/77 cells read
+
+Data quality of each candidate curve:
+ candidate voltage grid (V)  points/cycle (median)  voltage noise (mV, median)  cycles covering grid (%)  NaN left C-rates at cycle 10
+  charge5c    3.163 - 3.515                    114                         0.0                     95.03         0           {5.0: 77}
+  charge1c    3.389 - 3.597                    191                         0.0                     94.64         0           {1.0: 77}
+dis_stage3    1.997 - 3.112                    107                         0.0                     94.06       200           {2.0: 77}
+
+Saved /home/subh/battery-early-anomaly/data/processed/hust_curves.npz
+Saved /home/subh/battery-early-anomaly/results/hust_curve_quality.png
+[elapsed 67.54s, peak RAM 501412KB]

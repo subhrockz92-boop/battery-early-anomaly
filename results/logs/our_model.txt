@@ -1,0 +1,256 @@
+# OUR MODEL (pca_drift): every result for the PCA drift detector, collected in one place
+# Extracted verbatim from the per-step logs in this folder (regenerated 2026-11-27).
+# Sources: step11_latent_drift.txt, step13_14_compare.txt (Part 2), ts_models.txt,
+#          step17_hust_score.txt, step19_alarms.txt
+
+################ 1. Model definition and Severson results (Step 11, src/latent_drift.py) ################
+PCA on 3690 training drift curves; variance explained by the first 1: 95.9%, 2: 100.0%, 3: 100.0%, 4: 100.0%, 5: 100.0%
+N =  20: done
+N =  30: done
+N =  40: done
+N =  50: done
+N =  60: done
+N =  80: done
+N = 100: done
+
+Analysis: within-batch rank correlation of each shape's amount with short life
+(sign of a PC is arbitrary; what matters is its size and whether it AGREES between train and batch 3)
+      variance  train N=40  batch3 N=40  train N=60  batch3 N=60  train N=100  batch3 N=100
+shape                                                                                      
+PC1      95.9%       -0.43        -0.58       -0.54        -0.63        -0.57         -0.73
+PC2       4.0%       -0.41        -0.51       -0.52        -0.48        -0.49         -0.62
+PC3       0.0%        0.61         0.73        0.72         0.75         0.65          0.77
+PC4       0.0%        0.25        -0.09        0.32        -0.26         0.15         -0.48
+PC5       0.0%       -0.02        -0.03       -0.07        -0.06        -0.14         -0.20
+
+(dq_logvar_point = the Step 10 single-cycle variance score, for comparison)
+
+1. Test set: AUC, bottom 25% of own batch:
+N                 20    30    40    50    60    80    100
+model                                                    
+dq_logvar_point  0.71  0.96  0.93  0.95  0.96  0.97  0.98
+pca_drift        0.74  0.95  0.94  0.96  0.96  0.96  0.96
+pca_drift_white  0.57  0.85  0.88  0.81  0.88  0.89  0.89
+pca_resid        0.77  0.81  0.73  0.64  0.55  0.57  0.77
+
+2. Batch 3: AUC, bottom 25% of own batch:
+N                 20    30    40    50    60    80    100
+model                                                    
+dq_logvar_point  0.44  0.74  0.80  0.77  0.81  0.79  0.79
+pca_drift        0.50  0.75  0.79  0.77  0.80  0.76  0.78
+pca_drift_white  0.43  0.54  0.64  0.59  0.59  0.73  0.76
+pca_resid        0.24  0.37  0.73  0.44  0.49  0.68  0.63
+
+3. Test set: within-batch rank correlation:
+N                 20    30    40    50    60    80    100
+model                                                    
+dq_logvar_point  0.41  0.69  0.71  0.78  0.75  0.78  0.79
+pca_drift        0.48  0.73  0.73  0.81  0.77  0.78  0.80
+pca_drift_white  0.01  0.33  0.50  0.50  0.58  0.64  0.69
+pca_resid        0.36  0.36  0.37  0.17  0.09  0.03  0.30
+
+4. Batch 3: within-batch rank correlation:
+N                 20    30    40    50    60    80    100
+model                                                    
+dq_logvar_point -0.05  0.41  0.65  0.60  0.69  0.70  0.76
+pca_drift        0.04  0.43  0.63  0.57  0.67  0.63  0.73
+pca_drift_white  0.06  0.19  0.28  0.32  0.25  0.62  0.64
+pca_resid       -0.30 -0.17  0.25 -0.08 -0.12  0.16  0.12
+
+Saved /home/subh/battery-early-anomaly/results/latent_drift.png
+
+################ 2. Our model vs every baseline, paired bootstrap (Step 14, src/compare.py Part 2) ################
+============================== PART 2: OUR MODEL (pca_drift) vs every other method ==============================
+
+Test set: AUC(pca_drift) - AUC(model)   [positive = our model is better], 95% interval   (* = significant after Holm correction)
+N                                     20                      40                      60                      100
+model                                                                                                            
+dq_logvar          +0.03 [-0.01, +0.09]    +0.01 [-0.03, +0.05]    -0.01 [-0.06, +0.04]    -0.02 [-0.06, +0.00]  
+dq_logvar_smooth   +0.09 [-0.01, +0.19]    +0.03 [-0.04, +0.11]    +0.03 [-0.01, +0.08]    +0.03 [-0.04, +0.12]  
+pca_lr_SUPERVISED  +0.02 [-0.19, +0.23]    +0.04 [+0.00, +0.15]    -0.02 [-0.08, +0.05]    -0.02 [-0.09, +0.02]  
+logreg_SUPERVISED  +0.27 [+0.04, +0.50]    +0.22 [+0.08, +0.38]    +0.16 [+0.03, +0.31]    +0.17 [+0.03, +0.31]  
+isolation_forest   +0.30 [+0.07, +0.51]    +0.35 [+0.16, +0.56] *  +0.37 [+0.16, +0.57] *  +0.35 [+0.14, +0.57] *
+lof                +0.26 [+0.03, +0.51]    +0.38 [+0.16, +0.60] *  +0.39 [+0.18, +0.60] *  +0.37 [+0.16, +0.59] *
+mahalanobis        +0.27 [+0.02, +0.50]    +0.32 [+0.13, +0.52] *  +0.28 [+0.10, +0.47]    +0.32 [+0.12, +0.52] *
+capacity_slope     +0.13 [-0.10, +0.36]    +0.34 [+0.13, +0.59] *  +0.36 [+0.14, +0.60] *  +0.26 [+0.05, +0.48]  
+   Holm-corrected p-values:
+N                    20     40     60     100
+model                                        
+dq_logvar          1.000  1.000  1.000  1.000
+dq_logvar_smooth   0.910  1.000  1.000  1.000
+pca_lr_SUPERVISED  1.000  1.000  1.000  1.000
+logreg_SUPERVISED  0.357  0.066  0.270  0.357
+isolation_forest   0.209  0.000  0.027  0.000
+lof                0.450  0.000  0.027  0.000
+mahalanobis        0.546  0.000  0.066  0.048
+capacity_slope     1.000  0.048  0.027  0.120
+
+Batch 3: AUC(pca_drift) - AUC(model)   [positive = our model is better], 95% interval   (* = significant after Holm correction)
+N                                     20                      40                      60                      100
+model                                                                                                            
+dq_logvar          +0.07 [-0.04, +0.20]    +0.00 [-0.05, +0.05]    -0.01 [-0.08, +0.06]    -0.01 [-0.04, +0.03]  
+dq_logvar_smooth   +0.10 [-0.05, +0.25]    +0.01 [-0.10, +0.10]    -0.05 [-0.16, +0.05]    -0.01 [-0.09, +0.06]  
+pca_lr_SUPERVISED  -0.13 [-0.31, +0.03]    -0.01 [-0.07, +0.06]    -0.05 [-0.15, +0.01]    -0.03 [-0.10, +0.03]  
+logreg_SUPERVISED  +0.21 [-0.15, +0.58]    +0.25 [-0.12, +0.64]    +0.18 [-0.15, +0.54]    +0.14 [-0.22, +0.47]  
+isolation_forest   +0.23 [-0.02, +0.47]    +0.41 [+0.08, +0.68]    +0.43 [+0.09, +0.71]    +0.23 [-0.09, +0.58]  
+lof                +0.00 [-0.24, +0.24]    +0.35 [+0.06, +0.63]    +0.45 [+0.14, +0.70]    +0.22 [-0.08, +0.56]  
+mahalanobis        +0.06 [-0.18, +0.29]    +0.37 [+0.08, +0.64]    +0.45 [+0.16, +0.71]    +0.22 [-0.10, +0.58]  
+capacity_slope     +0.02 [-0.15, +0.20]    +0.27 [+0.11, +0.46] *  +0.24 [+0.09, +0.41]    +0.16 [-0.02, +0.36]  
+   Holm-corrected p-values:
+N                  20     40     60   100
+model                                    
+dq_logvar          1.0  1.000  1.000  1.0
+dq_logvar_smooth   1.0  1.000  1.000  1.0
+pca_lr_SUPERVISED  1.0  1.000  1.000  1.0
+logreg_SUPERVISED  1.0  1.000  1.000  1.0
+isolation_forest   1.0  0.297  0.390  1.0
+lof                1.0  0.500  0.261  1.0
+mahalanobis        1.0  0.261  0.093  1.0
+capacity_slope     1.0  0.032  0.093  1.0
+
+pca_drift: batch-safe AUC on its own
+          N=20  N=40  N=60  N=100
+split                            
+Test set  0.74  0.94  0.96   0.96
+Batch 3   0.50  0.79  0.80   0.78
+
+Saved /home/subh/battery-early-anomaly/results/comparisons.csv
+Saved /home/subh/battery-early-anomaly/results/comparisons_pca_drift.csv
+Saved /home/subh/battery-early-anomaly/results/pca_drift_vs_baselines.png
+
+################ 3. Our model vs standard time-series models (Step 20, src/ts_models.py) ################
+Test set: AUC(pca_drift) - AUC(model), 95% interval  (positive = our model better, * = significant after Holm)
+N                                            20                      40                      60                      100
+model                                                                                                                   
+dq_logvar                 +0.03 [-0.03, +0.09]    +0.01 [-0.03, +0.05]    -0.01 [-0.05, +0.04]    -0.02 [-0.06, +0.00]  
+arima[cap]                +0.27 [-0.01, +0.56]    +0.44 [+0.19, +0.68] *  +0.46 [+0.26, +0.67] *  +0.32 [+0.12, +0.56] *
+arima[drift]              +0.22 [-0.09, +0.51]    +0.42 [+0.16, +0.66]    +0.56 [+0.35, +0.76] *  +0.60 [+0.37, +0.81] *
+holt[cap]                 +0.07 [-0.18, +0.35]    +0.13 [+0.01, +0.26]    +0.23 [+0.10, +0.41] *  +0.08 [+0.01, +0.19]  
+holt[drift]               +0.20 [-0.07, +0.44]    +0.33 [+0.14, +0.55] *  +0.22 [+0.04, +0.42]    +0.46 [+0.25, +0.66] *
+kalman[cap]               +0.03 [-0.22, +0.28]    +0.18 [+0.05, +0.34]    +0.25 [+0.07, +0.44]    +0.10 [-0.02, +0.25]  
+kalman[drift]             +0.10 [-0.16, +0.36]    +0.32 [+0.10, +0.55]    +0.30 [+0.10, +0.50]    +0.55 [+0.32, +0.77] *
+cusum[cap]                +0.15 [-0.04, +0.36]    +0.24 [+0.09, +0.41] *  +0.20 [+0.07, +0.36] *  +0.18 [+0.06, +0.33] *
+cusum[drift]              +0.21 [-0.04, +0.46]    +0.28 [+0.10, +0.47]    +0.27 [+0.10, +0.46]    +0.30 [+0.15, +0.47] *
+dtw_knn[cap]              +0.15 [-0.08, +0.38]    +0.40 [+0.18, +0.65] *  +0.39 [+0.18, +0.60] *  +0.37 [+0.18, +0.59] *
+dtw_knn[drift]            +0.41 [+0.17, +0.65]    +0.52 [+0.30, +0.75] *  +0.54 [+0.29, +0.78] *  +0.52 [+0.28, +0.75] *
+lstm_ae[cap]              +0.45 [+0.19, +0.69] *  +0.26 [+0.04, +0.50]    +0.15 [+0.03, +0.31]    +0.16 [+0.04, +0.31]  
+lstm_ae[drift]            +0.44 [+0.18, +0.68]    +0.56 [+0.31, +0.79] *  +0.57 [+0.34, +0.79] *  +0.53 [+0.30, +0.74] *
+rocket_SUPERVISED[cap]    +0.23 [+0.02, +0.46]    +0.28 [+0.10, +0.48] *  +0.25 [+0.07, +0.45]    +0.17 [+0.06, +0.30] *
+rocket_SUPERVISED[drift]  +0.12 [-0.04, +0.29]    +0.20 [+0.06, +0.35]    +0.23 [+0.07, +0.41]    +0.14 [-0.02, +0.30]  
+
+Batch 3: AUC(pca_drift) - AUC(model), 95% interval  (positive = our model better, * = significant after Holm)
+N                                            20                      40                      60                      100
+model                                                                                                                   
+dq_logvar                 +0.07 [-0.03, +0.19]    -0.00 [-0.05, +0.04]    -0.01 [-0.09, +0.05]    -0.01 [-0.05, +0.02]  
+arima[cap]                +0.09 [-0.29, +0.46]    +0.31 [-0.07, +0.67]    +0.42 [+0.10, +0.73]    +0.43 [+0.02, +0.80]  
+arima[drift]              -0.03 [-0.47, +0.38]    +0.43 [+0.08, +0.76]    +0.43 [+0.08, +0.74]    +0.42 [+0.07, +0.73]  
+holt[cap]                 -0.08 [-0.30, +0.15]    +0.18 [+0.04, +0.36]    +0.13 [-0.08, +0.35]    +0.00 [-0.17, +0.15]  
+holt[drift]               +0.16 [-0.05, +0.37]    +0.18 [-0.07, +0.41]    +0.26 [-0.02, +0.52]    +0.22 [-0.07, +0.49]  
+kalman[cap]               -0.17 [-0.41, +0.09]    +0.22 [+0.08, +0.40]    +0.17 [-0.05, +0.43]    +0.06 [-0.10, +0.21]  
+kalman[drift]             +0.12 [-0.16, +0.41]    +0.25 [-0.02, +0.49]    +0.22 [-0.05, +0.51]    +0.23 [-0.12, +0.55]  
+cusum[cap]                -0.18 [-0.32, -0.02]    +0.09 [-0.01, +0.22]    +0.18 [+0.06, +0.34]    +0.20 [+0.06, +0.37] *
+cusum[drift]              +0.12 [-0.06, +0.32]    +0.36 [+0.12, +0.61]    +0.31 [+0.03, +0.57]    +0.21 [-0.02, +0.43]  
+dtw_knn[cap]              -0.15 [-0.40, +0.09]    -0.02 [-0.19, +0.16]    -0.04 [-0.25, +0.15]    +0.05 [-0.26, +0.33]  
+dtw_knn[drift]            +0.07 [-0.36, +0.49]    +0.48 [+0.13, +0.79]    +0.56 [+0.18, +0.85]    +0.51 [+0.12, +0.84]  
+lstm_ae[cap]              +0.12 [-0.35, +0.58]    +0.14 [-0.06, +0.36]    +0.19 [+0.02, +0.38]    +0.17 [+0.02, +0.37]  
+lstm_ae[drift]            +0.23 [-0.17, +0.58]    +0.55 [+0.21, +0.83]    +0.61 [+0.25, +0.88]    +0.54 [+0.19, +0.80]  
+rocket_SUPERVISED[cap]    -0.11 [-0.29, +0.08]    +0.09 [-0.08, +0.27]    +0.12 [-0.01, +0.27]    +0.13 [-0.01, +0.29]  
+rocket_SUPERVISED[drift]  -0.19 [-0.39, -0.02]    -0.06 [-0.20, +0.06]    +0.06 [-0.14, +0.27]    +0.22 [-0.02, +0.46]  
+
+
+################ 4. External validation on HUST, pre-registered (Step 17, src/hust_score.py) ################
+AUC [95% CI], curve charge1c (PRIMARY):
+N                               20                 30                 50                 100                150                200
+method                                                                                                                            
+pca_drift         0.42 [0.27, 0.58]  0.45 [0.30, 0.60]  0.48 [0.33, 0.64]  0.87 [0.79, 0.94]  0.93 [0.85, 0.99]  0.89 [0.77, 0.98]
+dq_logvar         0.31 [0.17, 0.47]  0.28 [0.14, 0.43]  0.28 [0.14, 0.44]  0.28 [0.13, 0.44]  0.29 [0.15, 0.46]  0.30 [0.16, 0.47]
+isolation_forest  0.52 [0.39, 0.66]  0.56 [0.42, 0.69]  0.73 [0.61, 0.85]  0.68 [0.54, 0.81]  0.64 [0.50, 0.78]  0.64 [0.50, 0.78]
+capacity_slope    0.59 [0.44, 0.73]  0.59 [0.43, 0.73]  0.61 [0.46, 0.76]  0.64 [0.49, 0.79]  0.65 [0.51, 0.79]  0.64 [0.49, 0.78]
+
+===== PRE-REGISTERED TESTS (primary curve, N = 100) =====
+H1  our model detects short life:   AUC 0.87 [0.78, 0.94]  -> PASS (needs interval above 0.5)
+H2  matches dq_logvar:              diff +0.59 [+0.42, +0.74]  -> FAIL (needs interval within +-0.10)
+H3  beats Isolation Forest:         diff +0.19 [+0.07, +0.32], p_Holm 0.004  -> PASS
+H4  beats capacity slope:           diff +0.22 [+0.04, +0.41], p_Holm 0.021  -> PASS
+H5  AUC >= 0.8 by N = 200:            first N = 100  -> PASS   (AUC by N: 20: 0.42, 30: 0.45, 50: 0.48, 100: 0.87, 150: 0.93, 200: 0.89)
+
+===== secondary: primary curve, N = 200 =====
+H1  our model detects short life:   AUC 0.89 [0.78, 0.97]  -> PASS (needs interval above 0.5)
+H2  matches dq_logvar:              diff +0.58 [+0.30, +0.80]  -> FAIL (needs interval within +-0.10)
+H3  beats Isolation Forest:         diff +0.24 [+0.10, +0.40], p_Holm 0.002  -> PASS
+H4  beats capacity slope:           diff +0.25 [+0.14, +0.36], p_Holm 0.000  -> PASS
+
+===== secondary: dis_stage3, N = 100 =====
+H1  our model detects short life:   AUC 0.76 [0.65, 0.87]  -> PASS (needs interval above 0.5)
+H2  matches dq_logvar:              diff +0.40 [+0.16, +0.62]  -> FAIL (needs interval within +-0.10)
+H3  beats Isolation Forest:         diff +0.21 [+0.08, +0.34], p_Holm 0.000  -> PASS
+H4  beats capacity slope:           diff +0.12 [+0.03, +0.21], p_Holm 0.008  -> PASS
+
+
+################ 5. Conformal alarms from our model (Step 19, src/alarms.py) ################
+Alarms from our model (pca_drift) with a conformal threshold
+'caught' = share of short-lived cells flagged; the false-alarm rate should stay at or below the target
+
+Severson test, N=40   (43 cells, 12 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             3     3       9             0        25.0                   0.0          100.0
+10                            8     7       5             1        58.0                   3.0           88.0
+20                           12     7       5             5        58.0                  16.0           58.0
+
+Severson batch 3, N=40   (40 cells, 10 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             0     0      10             0         0.0                   0.0            NaN
+10                            2     2       8             0        20.0                   0.0          100.0
+20                            2     2       8             0        20.0                   0.0          100.0
+
+Severson test, N=60   (43 cells, 12 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             2     2      10             0        17.0                   0.0          100.0
+10                            5     5       7             0        42.0                   0.0          100.0
+20                           10     7       5             3        58.0                  10.0           70.0
+
+Severson batch 3, N=60   (40 cells, 10 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             0     0      10             0         0.0                   0.0            NaN
+10                            0     0      10             0         0.0                   0.0            NaN
+20                            1     1       9             0        10.0                   0.0          100.0
+
+Severson test, N=100   (43 cells, 12 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             2     2      10             0        17.0                   0.0          100.0
+10                            7     6       6             1        50.0                   3.0           86.0
+20                            9     7       5             2        58.0                   6.0           78.0
+
+Severson batch 3, N=100   (40 cells, 10 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             0     0      10             0         0.0                   0.0            NaN
+10                            1     1       9             0        10.0                   0.0          100.0
+20                            2     2       8             0        20.0                   0.0          100.0
+
+HUST charge1c, N=100   (77 cells, 20 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             5     3      17             2        15.0                   4.0           60.0
+10                            9     4      16             5        20.0                   9.0           44.0
+20                           26    16       4            10        80.0                  18.0           62.0
+
+HUST charge1c, N=150   (77 cells, 20 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                            16    14       6             2        70.0                   4.0           88.0
+10                           23    17       3             6        85.0                  11.0           74.0
+20                           29    18       2            11        90.0                  19.0           62.0
+
+HUST charge1c, N=200   (77 cells, 20 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                            16    14       6             2        70.0                   4.0           88.0
+10                           20    15       5             5        75.0                   9.0           75.0
+20                           27    16       4            11        80.0                  19.0           59.0
+

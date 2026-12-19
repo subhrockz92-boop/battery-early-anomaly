@@ -1,0 +1,40 @@
+# Output of: python src/why_drift.py
+# Run on: 2026-11-27 15:18
+
+AUC of each score (Severson: batch-safe AUC; HUST: AUC, bottom 25% of lifetimes)
+'shift share' = median share of the drift that is a uniform shift of the whole curve
+
+                         shift share of drift  shape_only  shift_only  full_size  pca_drift
+setting                                                                                    
+Severson test, N=40                      0.55        0.93        0.92       0.94       0.94
+Severson batch 3, N=40                   0.41        0.80        0.78       0.80       0.79
+Severson test, N=60                      0.61        0.96        0.95       0.96       0.96
+Severson batch 3, N=60                   0.48        0.81        0.78       0.80       0.80
+Severson test, N=100                     0.66        0.98        0.95       0.96       0.96
+Severson batch 3, N=100                  0.63        0.79        0.78       0.78       0.78
+HUST charge1c, N=100                     0.49        0.28        0.79       0.87       0.87
+HUST charge1c, N=150                     0.68        0.29        0.81       0.93       0.93
+HUST charge1c, N=200                     0.78        0.30        0.80       0.89       0.89
+HUST dis_stage3, N=100                   0.98        0.36        0.71       0.76       0.76
+HUST dis_stage3, N=150                   0.99        0.37        0.71       0.76       0.76
+HUST dis_stage3, N=200                   0.98        0.39        0.71       0.73       0.73
+
+How closely our model follows each simple score (Spearman rank correlation across cells):
+
+                         pca_drift vs shape_only  pca_drift vs shift_only  pca_drift vs full_size
+setting                                                                                          
+Severson test, N=40                         0.98                     0.99                     1.0
+Severson batch 3, N=40                      0.96                     0.97                     1.0
+Severson test, N=60                         0.98                     1.00                     1.0
+Severson batch 3, N=60                      0.91                     0.98                     1.0
+Severson test, N=100                        0.99                     1.00                     1.0
+Severson batch 3, N=100                     0.99                     1.00                     1.0
+HUST charge1c, N=100                        0.06                     0.04                     1.0
+HUST charge1c, N=150                       -0.50                     0.62                     1.0
+HUST charge1c, N=200                       -0.69                     0.82                     1.0
+HUST dis_stage3, N=100                     -0.51                     0.70                     1.0
+HUST dis_stage3, N=150                     -0.74                     0.89                     1.0
+HUST dis_stage3, N=200                     -0.81                     0.98                     1.0
+
+Saved /home/subh/battery-early-anomaly/results/why_drift.png
+[elapsed 24.44s, peak RAM 457700KB]

@@ -6,4 +6,5 @@ matplotlib
 h5py
 pyarrow
 ruptures
+statsmodels
 torch  # pip install torch --index-url https://download.pytorch.org/whl/cpu

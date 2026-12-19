@@ -1,0 +1,10 @@
+# Output of: python src/make_curves.py
+# Run on: 2026-11-27 15:10
+
+Loaded 124 cells: batch1=41, batch2=43, batch3=40
+Broken curves filled from a neighbouring cycle: 41
+  cycle 1: 41 cells
+Saved shape (124, 100, 200); non-finite values left: 0
+Saved /home/subh/battery-early-anomaly/data/processed/qv_curves.npz
+Saved /home/subh/battery-early-anomaly/results/curves_overview.png
+[elapsed 12.77s, peak RAM 4301484KB]

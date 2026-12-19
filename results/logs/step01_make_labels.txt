@@ -1,0 +1,18 @@
+# Output of: python src/make_labels.py
+# Run on: 2026-11-27 15:05
+
+Loaded 124 cells: batch1=41, batch2=43, batch3=40
+Saved split to /home/subh/battery-early-anomaly/splits.json
+
+Saved 124 cells to /home/subh/battery-early-anomaly/data/processed/labels.csv
+
+Short-life cells (cycle life < 550) in each split:
+                cells  short_life  percent
+split                                     
+secondary_test     40           1      2.5
+test               43          21     48.8
+train              41          21     51.2
+
+Cycle life range: 148 to 2237
+Distinct charging policies: 69
+[elapsed 11.88s, peak RAM 4161920KB]

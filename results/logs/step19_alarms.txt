@@ -1,0 +1,72 @@
+# Output of: python src/alarms.py
+# Run on: 2026-11-27 15:18
+
+Alarms from our model (pca_drift) with a conformal threshold
+'caught' = share of short-lived cells flagged; the false-alarm rate should stay at or below the target
+
+Severson test, N=40   (43 cells, 12 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             3     3       9             0        25.0                   0.0          100.0
+10                            8     7       5             1        58.0                   3.0           88.0
+20                           12     7       5             5        58.0                  16.0           58.0
+
+Severson batch 3, N=40   (40 cells, 10 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             0     0      10             0         0.0                   0.0            NaN
+10                            2     2       8             0        20.0                   0.0          100.0
+20                            2     2       8             0        20.0                   0.0          100.0
+
+Severson test, N=60   (43 cells, 12 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             2     2      10             0        17.0                   0.0          100.0
+10                            5     5       7             0        42.0                   0.0          100.0
+20                           10     7       5             3        58.0                  10.0           70.0
+
+Severson batch 3, N=60   (40 cells, 10 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             0     0      10             0         0.0                   0.0            NaN
+10                            0     0      10             0         0.0                   0.0            NaN
+20                            1     1       9             0        10.0                   0.0          100.0
+
+Severson test, N=100   (43 cells, 12 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             2     2      10             0        17.0                   0.0          100.0
+10                            7     6       6             1        50.0                   3.0           86.0
+20                            9     7       5             2        58.0                   6.0           78.0
+
+Severson batch 3, N=100   (40 cells, 10 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             0     0      10             0         0.0                   0.0            NaN
+10                            1     1       9             0        10.0                   0.0          100.0
+20                            2     2       8             0        20.0                   0.0          100.0
+
+HUST charge1c, N=100   (77 cells, 20 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                             5     3      17             2        15.0                   4.0           60.0
+10                            9     4      16             5        20.0                   9.0           44.0
+20                           26    16       4            10        80.0                  18.0           62.0
+
+HUST charge1c, N=150   (77 cells, 20 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                            16    14       6             2        70.0                   4.0           88.0
+10                           23    17       3             6        85.0                  11.0           74.0
+20                           29    18       2            11        90.0                  19.0           62.0
+
+HUST charge1c, N=200   (77 cells, 20 short-lived)
+                        flagged  hits  misses  false_alarms  caught (%)  false-alarm rate (%)  precision (%)
+target false-alarm (%)                                                                                      
+5                            16    14       6             2        70.0                   4.0           88.0
+10                           20    15       5             5        75.0                   9.0           75.0
+20                           27    16       4            11        80.0                  19.0           59.0
+
+Saved /home/subh/battery-early-anomaly/results/alarms.csv
+Saved /home/subh/battery-early-anomaly/results/alarms.png
+[elapsed 12.74s, peak RAM 393948KB]

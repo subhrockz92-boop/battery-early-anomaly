@@ -12,3 +12,9 @@ paper/*.bbl
 paper/*.log
 paper/*.out
 results/revision/run_all_logs/
+
+# Local packaged copies
+battery-early-anomaly-code.zip
+results.zip
+revision_v3_package.zip
+src.zip
