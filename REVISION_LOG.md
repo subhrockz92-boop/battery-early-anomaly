@@ -94,6 +94,15 @@ scikit-learn 1.9.0, statsmodels 0.15.0, torch 2.15.0, matplotlib 3.11.0. 12 CPU 
 | D6 | 1 | Untracked files of the authors (`README.md`, `src/demo.py`, `results/logs/`, zips, the reviewed PDF, the `requirements.txt` edit) are left out of every revision commit. | Authors' decision (2026-12-19). |
 | D7 | 1 | **Seed policy.** All new random steps (bootstrap CIs, paired tests, label-efficiency draws, new models) use `SEED = 2027`. Seeds inside the existing methods stay as they are: Isolation Forest `random_state=0`, PCA, HUST 5-fold split seed 0 (pre-registered), LSTM / ROCKET seed 0. Changing those would alter the methods being reproduced. Pre-registered HUST results keep their original seed-0 bootstrap stream (rule 4). | Rule 6 vs rules 1 and 4. |
 | D8 | 1 | **Seed sensitivity of significance.** Moving the Severson bootstrap from seed 0 to 2027 flips 7 of 184 Holm decisions (3 of 64 in the Table 1 family, 4 of 120 in the Table 2 family), e.g. Mahalanobis at N = 60: p_Holm 0.066 → 0.026. Cause: with 2,000 resamples a two-sided bootstrap p moves in steps of 0.001, and Holm multiplies the smallest p by up to 60, so p_raw = 0.000 vs 0.002 decides significance. Not changed, and flagged to the authors. Options for Phase 2: report p_Holm with this caveat, or use more resamples for the paired tests. | Rule 6 fixes 2,000. |
+| D10 | 2 | **Authors' decision (2026-12-19):** paired tests use 20,000 within-batch resamples; confidence intervals keep 2,000 (the first 2,000 of the same resampling stream). R00 was re-run under this rule. Effect: 5 of 184 Holm decisions now differ from v2 (was 7 with 2,000), all with p near 0.05. | Fixes D8. |
+| D11 | 2 | E4: added N = 20 (Table 1 has that column); every Severson feature is defined for N ≥ 11. Variance model fitted with ElasticNetCV like the others (Severson fit it without model selection; with one feature the ranking is the same). `ElasticNetCV(alphas=100)` (scikit-learn 1.9 renamed `n_alphas`). | Table 1 layout; instruction. |
+| D12 | 2 | E6: grid 400 = linear interpolation of the 1000-point Qdlin (1000/400 is not a whole block); grids 100 and 200 are block means. HUST grid variants re-gridded with the `src/hust_curves.py` code (checked: reproduces the main 200-point curve exactly). | Instruction asks for {100, 200, 400}. |
+| D13 | 2 | E7: instead of picking a "best detector / best supervised / best time-series" row (which would mean choosing on test results), all three detectors, all four supervised models and Holt-capacity (the v2 Table-1 row) are shown. | Rule 2. |
+| D14 | 2 | E8: the v2 setting is always one of the candidates (added where the suggested grid did not contain it: Holt with estimated α/β, Kalman with maximum-likelihood variances, LSTM 16 units / 300 epochs / no early stopping). Kalman grid uses an own vectorised local-linear-trend filter with noise ratios relative to each cell's measurement noise. Per-cell models (ARIMA, Holt, Kalman, CUSUM) do not learn across cells, so their 5-fold "CV" AUC is the AUC on the training cells; failed per-cell fits get the median score of the same cell set (v2 used the median over all cells). LSTM early stopping: 20 % of the fitting cells held out, patience 10 epochs, best weights restored. | Instruction allows adapting the grids. |
+| D15 | 2 | E9: the main test uses the batch-safe label on test and validation (instruction). The v2 computation (training cells, label life < 550) and per-test-batch results are reported too, outside the Holm family. | Traceability of the v2 sentence. |
+| D16 | 2 | E10: HUST alarm table at N ∈ {50, 100, 150, 200} (our score is below chance at N ≤ 50 on HUST, so N = 40/60 would only show that); detection-time grid every 10 cycles. | Instruction lists N ∈ {40, 60, 100} for all sets. |
+| D17 | 2 | E11: plateau shift measured as the shift of the largest dQ/dV value in 3.0–3.3 V (15-point moving average of the 1000-point Qdlin, parabolic refinement); capacity = Q at 2.0 V on the 200-point curve. Corrupt curves excluded. | Instruction offers dQ/dV peak as an alternative. |
+| D18 | 2 | **More data glitches found (E9), nothing changed:** the per-cycle summary discharge capacity `QD` is 1.54 Ah at b1c0 cycle 12 and 2.88 Ah at b1c18 cycle 40 (both test cells; normal ≈ 1.0–1.1 Ah). They enter the 15-feature v2 baselines (`qd_max_minus_c2` from N = 12 / 40, slope / intercept) and Severson's discharge and full models (max − cycle 2, slope, intercept), and make b1c18 / b1c0 extreme outliers (distance 946 / 241 training SDs). A fairness check with these two values cleaned has **not** been run; flagged to the authors. | Rule 5 (fair baselines) vs rule 1. |
 | D9 | 1 | The palette validator of the dataviz guidance (`validate_palette.js`) could not be run (no Node.js on this machine). Figures use that guidance's reference palette unchanged, whose documentation records it as passing the adjacent-pair colour-vision checks in light mode. Every series also has its own line style and marker (hatching on bars) for greyscale print. | Tool not available. |
 
 ## Phase 1 — Shared infrastructure
@@ -116,16 +125,37 @@ LaTeX requirements for the generated files: `\usepackage{booktabs}`, and `\input
 ### Values that differ from the v2 text once regenerated (to review in Phase 3; not errors in the code)
 | Macro | v2 text | Now | Why |
 |---|---|---|---|
-| `\pHolmMahalSixty` | 0.066 (not significant) | 0.026 (significant) | Bootstrap seed 0 → 2027 (see D7) |
-| `\nDetNotSig` | 1 ("all except Mahalanobis at 60") | 0 | same |
-| `\nTsSigWorse` | 9 of 14 | 10 of 14 | same |
-| Table 2 stars | — | 4 of 56 stars changed | same |
+| `\pHolmMahalSixty` | 0.066 (not significant) | 0.052 (not significant, borderline) | Seed 0 → 2027 and 2,000 → 20,000 paired resamples (D8, D10). With 2,000 / seed 2027 it was 0.026. |
+| `\nDetNotSig` | 1 ("all except Mahalanobis at 60") | 1 | same as v2 after D10 |
+| `\nTsSigWorse` | 9 of 14 | 9 of 14 | same as v2 after D10 |
+| Holm decisions (R00) | — | 5 of 184 differ from v2, all borderline; logistic regression at test N = 40 is now significantly below ours (p_Holm 0.046; v2 0.066) | D10 |
 | `\aucLabelSix/Ten/Twenty` | 0.83 / 0.89 / 0.91 | 0.87 / 0.85 / 0.90 | 30 random label draws, seed 0 → 2027. The "label efficiency" curve is not stable at this number of draws. |
 | `\rhoSupTestMax` | 0.40 | 0.37 | v2 range included N = 80. The registry uses N ∈ {40, 60, 100}. |
 | `\ratioHustLife` | 2.3 | 2.5 (median / median) | v2's 2.3 is not logged anywhere. It matches HUST median / Severson mean (2.34). Other definitions give 2.37 (mean/mean); against the validation batch alone the ratio is 1.8–1.9. Superseded by E10 (R23). |
 | `\aucHustRejectedMin` | 0.29 | 0.28 | v2 rounding of 0.285 |
 | `\ciHalfWidthOurs` | "about ±0.15" | 0.17 (median half-width, ours, N ≥ 40) | — |
 | `\aucBatchIndicator` | "0.86–0.90" | 0.93 | v2 quoted the detectors' batch-membership AUC (0.86–0.90 = `\aucDetMemberTenMin/Max`) |
+
+## Phase 2 — Experiments (all on branch `revision-v3`, one commit each)
+
+| Exp. | R | Script → output | Run time | Key result |
+|---|---|---|---|---|
+| E1 | R17 | `e01_confound.py` → `E1_confound.csv`, `table_e1_confound`, `fig_e1_confound` | 1 min | For every method the original pooled AUC ≈ its batch-2-membership AUC (points on y = x). Supervised model: 0.87 original vs 0.60 batch-safe at N = 10; a pure batch indicator: 0.93 vs 0.50. Our score also has membership AUC 0.84–0.85 at N ≥ 60 (batch-2 cells really wear faster), so membership alone does not prove a shortcut; the original-vs-batch-safe gap does. |
+| E2 | R14 | `e02_table1_ci.py` → `E2_table1_ci.csv`, new Table 1 | 30 s | Ours is the bold (highest) entry in 1 of 8 columns (test N = 40). Severson discharge model bold in 3 columns, drift formula / Severson variance tied bold at test N = 100, Severson full 2, Holt-capacity at validation N = 20. With Holm over 80 tests nearly every method is not significantly different from the column best (daggers), except the 15-feature detectors in some columns. |
+| E3 | R15 | `e03_detectors_dq.py` → `E3_detectors_dq.csv`, `table_e3_detectors` | 1 min | Detectors on the same input do not catch up. Best: Mahalanobis on the raw ΔQ curve, test 0.68–0.77, but 0.38–0.46 on validation; HUST ≤ 0.64 at every N vs ours 0.87–0.93 (N ≥ 100). |
+| E4 | R3 | `e04_severson_elasticnet.py` → `E4_severson_elasticnet.csv`, `E4_severson_features.csv` | 25 s | Severson's models tie ours on the test set (0.84–0.98) and the **discharge model is higher on validation** (0.90 / 0.91 / 0.86 vs 0.79 / 0.80 / 0.78 at N = 40 / 60 / 100); no difference significant after Holm. Variance-model RMSE at N = 100: 104 cycles (train), 139 (test). |
+| E5 | R6 | `e05_norm_components.py` → `E5_norm_components.csv`, `table_e5_signal` | 45 s | Our score ranks cells like ‖ΔQ_N‖₂ (Spearman 0.998–1.000 in every split and N; identical AUCs). PC1 carries the signal; \|z₂\| alone fails on HUST (0.31–0.36). Exploratory: on HUST at N = 50 the uniform shift (0.64 unsigned, 0.75 signed) beats ours (0.48). |
+| E6 | R12, R11 | `e06_ablation.py` → `E6_ablation.csv`, `table_e6_ablation` | 80 s | K, grid, fit window and cleaning change AUC by ≤ 0.02. **Reference cycle matters:** ref 5 → HUST 0.61 (main 0.87), validation N = 40 0.86; ref 20 → HUST 0.91, validation N = 40 0.70. Explained variance (PC1–5): main 95.9 / 4.0 / 0.0 / 0.0 / 0.0 %; cleaned 95.9 / 2.3 / 1.0 / 0.6 / 0.1 %; HUST 88.3 / 10.8 / 0.7 / 0.1 / 0.0 %. |
+| E7 | R10 | `e07_label_sensitivity.py` → `E7_label_sensitivity.csv`, `table_e7_counts`, `table_e7_auc` | 30 s | n+/n− at q = 0.25: test batch 1 7/14, test batch 2 5/17, validation 10/30, HUST 20/57. Method ranking stable over q; ours 0.94–0.99 on test for every q. HUST q = 0.10: Isolation Forest 0.82 vs ours 0.83 (exploratory). |
+| E8 | R16 | `e08_timeseries_tuned.py` → `E8_timeseries_tuned.csv`, `E8_chosen_configs.json`, new Table 2 + `table_e8_timeseries_v2` | 8 min | After tuning on training cells, 12 of 14 model–input pairs are significantly below ours on test at N = 40 or 60 (v2 settings: 10 of 14, same statistics); none significantly above ours anywhere. Best tuned rival on test N = 40: Kalman-capacity 0.78; at N = 100 Holt-capacity 0.94 (ours 0.96). On validation DTW-capacity 0.82 at N = 40/60 (ours 0.79/0.80), n.s. v2 setting chosen in 15 of 56 cases. |
+| E9 | R18 | `e09_distance.py` → `E9_distance.csv`, `fig_e9_distance` | 5 s | The v2 claim is not supported: training-cell version p = 0.43; on test and validation no difference after Holm (all p_Holm = 1), direction varies (rank-biserial −0.25 to +0.27). Two test outliers come from the QD glitches (D18). |
+| E10 | R22, R23, R25 | `e10_alarms.py` → `E10_alarms.csv`, `E10_detection_time.csv`, `table_e10_alarms` | 15 s | Calibration n = 30 (Severson; p step 0.032), 43–49 (HUST; 0.020). Validation: 0–2 of 10 caught at any α, N. Negated drift formula on HUST: 0.69–0.72 at every N (better than ours at N ≤ 50, worse from 100). First alarm (α = 10 %): HUST median 8.1 % of lifetime (IQR 7.4–8.6 %, 20/20 detected); Severson test 6.2 % (3.3–9.0 %, 8/12 detected); but 30 % (HUST) / 16 % (test) of normal cells are alarmed at least once on the grid. |
+| E11 | R26 | `e11_components_physical.py` → `E11_components_physical.csv`, `E11_points.csv`, `fig_e11_components` | 3 s | z₁ ↔ capacity loss: ρ −0.94 pooled, −0.99 within cell (both W). z₂ ↔ dQ/dV peak shift: 0.71 / 0.79 with the main W, but only 0.26 / 0.40 with the cleaned W, where z₂ is also unrelated to capacity loss (0.10). "PC2 = plateau shift" is not robust. |
+
+Infrastructure added in Phase 2: `revision/common.py` (cached inputs; `data/processed/revision/`),
+vectorised batch-safe AUC and 20,000-resample paired tests in `stats.py`, signed significance markers
+(`*` below ours, `†` above ours) and daggers in `fmt.py`. `check_numbers.py` passes after every experiment
+(it caught two real ordering bugs in generated tables, both fixed before commit).
 
 ## Seeds
 - Existing scripts (reproduction): seed 0 everywhere (`compare.py`, `ts_models.py`, `hust_score.py`, IF `random_state=0`, KFold seed 0).
@@ -156,6 +186,7 @@ LaTeX requirements for the generated files: `\usepackage{booktabs}`, and `\input
 ## Run times
 | Step | Time |
 |---|---|
-| Phase 1 `r00_paper_v2.py` | 2 min 53 s |
+| Phase 1 `r00_paper_v2.py` | 2 min 53 s (2 min 27 s after the vectorised bootstrap, D10) |
+| Phase 2 E1–E11 (all) | about 13 min in total (E8 8 min; cache build 1 min) |
 | Phase 1 `build_paper_assets.sh` (tables, macros, figures, check) | about 15 s |
 | Phase 0.2 full pipeline re-run (sandbox, 15 scripts) | 14 min 7 s (05:41:24–05:55:31); slowest: `run_baselines.py` 4.0 min, `compare.py` 1.3 min, `ts_models.py` 1.3 min |
