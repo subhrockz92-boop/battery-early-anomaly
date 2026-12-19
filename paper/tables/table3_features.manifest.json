@@ -1,0 +1,161 @@
+{
+ "values": [
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "ir_cycle2",
+    "metric": "spearman_short_pooled",
+    "split": "train",
+    "N": 100
+   },
+   "text": ".73"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "ir_cycle2",
+    "metric": "spearman_short_pooled",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$-$.19"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "chargetime_first5",
+    "metric": "spearman_short_pooled",
+    "split": "train",
+    "N": 100
+   },
+   "text": "$-$.50"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "chargetime_first5",
+    "metric": "spearman_short_pooled",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$-$.08"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "qd_cycle2",
+    "metric": "spearman_short_pooled",
+    "split": "train",
+    "N": 100
+   },
+   "text": "$-$.48"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "qd_cycle2",
+    "metric": "spearman_short_pooled",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$-$.20"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "dq_logvar",
+    "metric": "spearman_short_pooled",
+    "split": "train",
+    "N": 100
+   },
+   "text": ".79"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "dq_logvar",
+    "metric": "spearman_short_pooled",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".76"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "dq_logmin",
+    "metric": "spearman_short_pooled",
+    "split": "train",
+    "N": 100
+   },
+   "text": ".78"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "dq_logmin",
+    "metric": "spearman_short_pooled",
+    "split": "validation",
+    "N": 100
+   },
+   "text": ".74"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "dq_mean",
+    "metric": "spearman_short_pooled",
+    "split": "train",
+    "N": 100
+   },
+   "text": "$-$.78"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "auc",
+   "q": {
+    "method": "dq_mean",
+    "metric": "spearman_short_pooled",
+    "split": "validation",
+    "N": 100
+   },
+   "text": "$-$.72"
+  }
+ ],
+ "static": []
+}

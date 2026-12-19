@@ -88,7 +88,44 @@ scikit-learn 1.9.0, statsmodels 0.15.0, torch 2.15.0, matplotlib 3.11.0. 12 CPU 
 | D1 | 0.2 | The reproduction re-runs every analysis script of `src/` in a sandbox copy (`revision/reproduce_pipeline.sh`). `data/processed/` is regenerated from the pickles. The `.mat` → pickle step (`prepare_data.py`) is **not** re-run. | Rule 7 (never overwrite `results/`). The pickles already exist, and the conversion takes hours on 7.8 GB of `.mat` files. |
 | D2 | 0.2 | The paper's figures 3, 5 and 6 are not checked pixel-by-pixel; their plotted values are checked through the numbers they show (Table 1, Sec. V-F, Sec. V-G). | No script for them exists. |
 | D3 | 0.4 | The upstream Severson `Qdlin` construction was looked up in the authors' public repo (code reads `Qdlin` only) and SI (Supplementary Fig. 29: "smoothing spline"). The main-text Methods were not reachable (publisher login). | R13 asks for exact method and parameters; upstream parameters are unknown. |
-| D4 | 0.4 | Found 6 corrupt batch-1 Q(V) curves (cycles 12–13; values up to 44 Ah). Two are in the PCA training window and dominate the PCA (99.9 % of the sum of squares). **Nothing changed** (rule 1: main model fixed). Reported in R13 and the Phase 0 report. | Affects R11 / R26 / E6 / E11 interpretation. Decision needed from the authors. |
+| D4 | 0.4 | Found 6 corrupt batch-1 Q(V) curves (cycles 12–13; values up to 44 Ah). Two are in the PCA training window and dominate the PCA (99.9 % of the sum of squares). **Nothing changed** (rule 1: main model fixed). Reported in R13 and the Phase 0 report. | Affects R11 / R26 / E6 / E11 interpretation. |
+| D4b | 1 | **Authors' decision (2026-12-19):** keep the main model as is; E6 adds an ablation row in which the six corrupt curves are treated like the other broken cycles (replaced by the nearest valid cycle), so the paper can report clean explained-variance numbers next to the main ones. | User instruction "go with your suggestions". |
+| D5 | 1 | Paper source still missing. Phase 1 writes all generated assets to `paper/` (`tables/`, `figures/`, `numbers.tex`). Replacing the numbers in the text happens in Phase 3 once the `.tex` is available (or the paper is rebuilt from the PDF text). | No `.tex` exists (Phase 0.1). |
+| D6 | 1 | Untracked files of the authors (`README.md`, `src/demo.py`, `results/logs/`, zips, the reviewed PDF, the `requirements.txt` edit) are left out of every revision commit. | Authors' decision (2026-12-19). |
+| D7 | 1 | **Seed policy.** All new random steps (bootstrap CIs, paired tests, label-efficiency draws, new models) use `SEED = 2027`. Seeds inside the existing methods stay as they are: Isolation Forest `random_state=0`, PCA, HUST 5-fold split seed 0 (pre-registered), LSTM / ROCKET seed 0. Changing those would alter the methods being reproduced. Pre-registered HUST results keep their original seed-0 bootstrap stream (rule 4). | Rule 6 vs rules 1 and 4. |
+| D8 | 1 | **Seed sensitivity of significance.** Moving the Severson bootstrap from seed 0 to 2027 flips 7 of 184 Holm decisions (3 of 64 in the Table 1 family, 4 of 120 in the Table 2 family), e.g. Mahalanobis at N = 60: p_Holm 0.066 → 0.026. Cause: with 2,000 resamples a two-sided bootstrap p moves in steps of 0.001, and Holm multiplies the smallest p by up to 60, so p_raw = 0.000 vs 0.002 decides significance. Not changed, and flagged to the authors. Options for Phase 2: report p_Holm with this caveat, or use more resamples for the paired tests. | Rule 6 fixes 2,000. |
+| D9 | 1 | The palette validator of the dataviz guidance (`validate_palette.js`) could not be run (no Node.js on this machine). Figures use that guidance's reference palette unchanged, whose documentation records it as passing the adjacent-pair colour-vision checks in light mode. Every series also has its own line style and marker (hatching on bars) for greyscale print. | Tool not available. |
+
+## Phase 1 — Shared infrastructure
+
+| Item | File | What it does |
+|---|---|---|
+| Statistics (rule 6) | `revision/stats.py` | Reuses `auc_within`, `fast_auc`, `holm` from `src/compare.py`. Adds `labels(q)` (Eq. 1, any quantile, split renamed `validation`), `rho_within` (Eq. 3), and `joint_bootstrap` (2,000 within-batch resamples, every method on the same resample, 95% percentile CI, paired two-sided p vs a reference). `SEED = 2027`. |
+| 1.1 Registry | `revision/registry.py` | Tidy CSV schema `experiment, method, input, dataset, split, N, metric, value, ci_low, ci_high, p_holm, notes` + optional `p_raw, family, versus, key`; duplicate-row guard. |
+| Names | `revision/names.py` | Code name → paper name (R24); split names (R20). |
+| Baseline registry | `revision/r00_paper_v2.py` → `results/revision/R00_v2.csv` (2,852 rows), `R00_v2_pca_components.csv` | Every result of the v2 paper recomputed with the existing `src/` code. Point estimates identical to v2 (checked against `results/*.csv`: max diff 0). HUST pre-registered values identical (same seed-0 stream). Run time 2 min 53 s. |
+| 1.2 Tables | `revision/make_tables.py` → `paper/tables/table{1..4}_*.tex` + `.manifest.json` | Format `.94 [.88, .98]`. Every value wrapped in `\rv{}`. Table 1 already uses the honest bolding rule (highest point estimate per column, whoever it is). Daggers come with E2. |
+| 1.3 Macros | `revision/make_numbers.py` → `paper/numbers.tex` (89 macros) | One `\newcommand` per result number in the v2 text. Registry refs with min/max/... aggregation, or derived quantities. |
+| 1.4 Figures | `revision/make_figures.py` → `paper/figures/fig{2..6}_*.pdf` + `.sources.json` | Vector PDF at 3.5 in, 8 pt fonts, paper names only, fixed colour per method, line style + marker (hatching for bars) so they read in greyscale. Fig. 2 now shows all five PCs (R11). Fig. 6 adds the validation-set alarm curve (R25). |
+| 1.5 Check | `revision/check_numbers.py` | Recomputes every macro and every `\rv{}` table value from the CSVs, flags hand-typed decimals in tables, stale figures (SHA-256 of source CSVs) and figures wider than one column. In Phase 3 it also scans the paper text for hard-coded numbers. Negative test passed: a changed value, an inserted number and a stale macro were all caught. |
+| One command | `bash revision/build_paper_assets.sh` | tables → numbers → figures → check |
+
+LaTeX requirements for the generated files: `\usepackage{booktabs}`, and `\input{numbers}` in the preamble
+(it defines `\rv`).
+
+### Values that differ from the v2 text once regenerated (to review in Phase 3; not errors in the code)
+| Macro | v2 text | Now | Why |
+|---|---|---|---|
+| `\pHolmMahalSixty` | 0.066 (not significant) | 0.026 (significant) | Bootstrap seed 0 → 2027 (see D7) |
+| `\nDetNotSig` | 1 ("all except Mahalanobis at 60") | 0 | same |
+| `\nTsSigWorse` | 9 of 14 | 10 of 14 | same |
+| Table 2 stars | — | 4 of 56 stars changed | same |
+| `\aucLabelSix/Ten/Twenty` | 0.83 / 0.89 / 0.91 | 0.87 / 0.85 / 0.90 | 30 random label draws, seed 0 → 2027. The "label efficiency" curve is not stable at this number of draws. |
+| `\rhoSupTestMax` | 0.40 | 0.37 | v2 range included N = 80. The registry uses N ∈ {40, 60, 100}. |
+| `\ratioHustLife` | 2.3 | 2.5 (median / median) | v2's 2.3 is not logged anywhere. It matches HUST median / Severson mean (2.34). Other definitions give 2.37 (mean/mean); against the validation batch alone the ratio is 1.8–1.9. Superseded by E10 (R23). |
+| `\aucHustRejectedMin` | 0.29 | 0.28 | v2 rounding of 0.285 |
+| `\ciHalfWidthOurs` | "about ±0.15" | 0.17 (median half-width, ours, N ≥ 40) | — |
+| `\aucBatchIndicator` | "0.86–0.90" | 0.93 | v2 quoted the detectors' batch-membership AUC (0.86–0.90 = `\aucDetMemberTenMin/Max`) |
 
 ## Seeds
 - Existing scripts (reproduction): seed 0 everywhere (`compare.py`, `ts_models.py`, `hust_score.py`, IF `random_state=0`, KFold seed 0).
@@ -119,4 +156,6 @@ scikit-learn 1.9.0, statsmodels 0.15.0, torch 2.15.0, matplotlib 3.11.0. 12 CPU 
 ## Run times
 | Step | Time |
 |---|---|
+| Phase 1 `r00_paper_v2.py` | 2 min 53 s |
+| Phase 1 `build_paper_assets.sh` (tables, macros, figures, check) | about 15 s |
 | Phase 0.2 full pipeline re-run (sandbox, 15 scripts) | 14 min 7 s (05:41:24–05:55:31); slowest: `run_baselines.py` 4.0 min, `compare.py` 1.3 min, `ts_models.py` 1.3 min |

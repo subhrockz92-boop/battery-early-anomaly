@@ -1,0 +1,1633 @@
+[
+ {
+  "macro": "nSevMinLife",
+  "text": "148",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "min_life",
+    "split": ""
+   }
+  },
+  "where": "III-A lifetimes range"
+ },
+ {
+  "macro": "nSevMaxLife",
+  "text": "2{,}237",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "max_life",
+    "split": ""
+   }
+  },
+  "where": "III-A"
+ },
+ {
+  "macro": "nTrainCells",
+  "text": "41",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_cells",
+    "split": "train",
+    "key": "all batches"
+   }
+  },
+  "where": "III-A"
+ },
+ {
+  "macro": "nTestCells",
+  "text": "43",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_cells",
+    "split": "test",
+    "key": "all batches"
+   }
+  },
+  "where": "III-A"
+ },
+ {
+  "macro": "nValCells",
+  "text": "40",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_cells",
+    "split": "validation",
+    "key": "all batches"
+   }
+  },
+  "where": "III-A"
+ },
+ {
+  "macro": "nHustMinLife",
+  "text": "1{,}142",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "min_life",
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "III-A"
+ },
+ {
+  "macro": "nHustMaxLife",
+  "text": "2{,}689",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "max_life",
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "III-A"
+ },
+ {
+  "macro": "nHustMedianLife",
+  "text": "1{,}875",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "median_life",
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "III-A"
+ },
+ {
+  "macro": "nTestBTwoShortFiveFifty",
+  "text": "20",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_life_lt_550",
+    "split": "test",
+    "key": "batch 2"
+   }
+  },
+  "where": "III-C"
+ },
+ {
+  "macro": "nTestBTwo",
+  "text": "22",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_cells",
+    "split": "test",
+    "key": "batch 2"
+   }
+  },
+  "where": "III-C"
+ },
+ {
+  "macro": "nTestBOneShortFiveFifty",
+  "text": "1",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_life_lt_550",
+    "split": "test",
+    "key": "batch 1"
+   }
+  },
+  "where": "III-C"
+ },
+ {
+  "macro": "nTestBOne",
+  "text": "21",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_cells",
+    "split": "test",
+    "key": "batch 1"
+   }
+  },
+  "where": "III-C"
+ },
+ {
+  "macro": "aucBatchIndicator",
+  "text": "0.93",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "batch2_indicator",
+    "metric": "auc_pooled_550",
+    "split": "test"
+   }
+  },
+  "where": "III-C (v2 text quotes 0.86-0.90; see CLAIMS)"
+ },
+ {
+  "macro": "thrBatchOne",
+  "text": "702",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "threshold_cycles",
+    "split": "",
+    "key": "batch 1"
+   }
+  },
+  "where": "III-C"
+ },
+ {
+  "macro": "thrBatchTwo",
+  "text": "461",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "threshold_cycles",
+    "split": "",
+    "key": "batch 2"
+   }
+  },
+  "where": "III-C"
+ },
+ {
+  "macro": "thrBatchThree",
+  "text": "825",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "threshold_cycles",
+    "split": "",
+    "key": "batch 3"
+   }
+  },
+  "where": "III-C"
+ },
+ {
+  "macro": "nHustShort",
+  "text": "20",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "n_pos",
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "III-C"
+ },
+ {
+  "macro": "thrHust",
+  "text": "1{,}609",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "label",
+    "metric": "threshold_cycles",
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "III-C"
+ },
+ {
+  "macro": "pctPCOne",
+  "text": "95.9",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "split": "train",
+    "key": "PC1"
+   }
+  },
+  "where": "IV-B"
+ },
+ {
+  "macro": "pctPCTwo",
+  "text": "4.0",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct1",
+   "q": {
+    "method": "pca_drift",
+    "metric": "explained_variance_ratio",
+    "split": "train",
+    "key": "PC2"
+   }
+  },
+  "where": "IV-B"
+ },
+ {
+  "macro": "rhoOursNormMin",
+  "text": "1.00",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num2",
+   "q": {
+    "method": "pca_drift",
+    "metric": "spearman_vs_l2norm",
+    "split": [
+     "test",
+     "validation"
+    ],
+    "N": [
+     40,
+     60,
+     100
+    ]
+   }
+  },
+  "where": "IV-B 'Spearman 1.00'"
+ },
+ {
+  "macro": "aucSupPooledTen",
+  "text": "0.87",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "logreg_SUPERVISED",
+    "metric": "auc_pooled_550",
+    "split": "test",
+    "N": 10
+   }
+  },
+  "where": "V-A"
+ },
+ {
+  "macro": "aucDetPooledTenMin",
+  "text": "0.84",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num2",
+   "q": {
+    "method": [
+     "isolation_forest_dq",
+     "lof_dq",
+     "mahalanobis_dq"
+    ],
+    "metric": "auc_pooled_550",
+    "split": "test",
+    "N": 10
+   }
+  },
+  "where": "V-A"
+ },
+ {
+  "macro": "aucDetPooledTenMax",
+  "text": "0.87",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "max",
+   "fmt": "num2",
+   "q": {
+    "method": [
+     "isolation_forest_dq",
+     "lof_dq",
+     "mahalanobis_dq"
+    ],
+    "metric": "auc_pooled_550",
+    "split": "test",
+    "N": 10
+   }
+  },
+  "where": "V-A"
+ },
+ {
+  "macro": "aucDetMemberTenMin",
+  "text": "0.86",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num2",
+   "q": {
+    "method": [
+     "isolation_forest_dq",
+     "lof_dq",
+     "mahalanobis_dq"
+    ],
+    "metric": "auc_batch2_membership",
+    "split": "test",
+    "N": 10
+   }
+  },
+  "where": "V-A, III-C"
+ },
+ {
+  "macro": "aucDetMemberTenMax",
+  "text": "0.90",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "max",
+   "fmt": "num2",
+   "q": {
+    "method": [
+     "isolation_forest_dq",
+     "lof_dq",
+     "mahalanobis_dq"
+    ],
+    "metric": "auc_batch2_membership",
+    "split": "test",
+    "N": 10
+   }
+  },
+  "where": "V-A, III-C"
+ },
+ {
+  "macro": "rhoDetValTenMin",
+  "text": "0.20",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num2",
+   "q": {
+    "method": [
+     "isolation_forest_dq",
+     "lof_dq",
+     "mahalanobis_dq"
+    ],
+    "metric": "rho_within",
+    "split": "validation",
+    "N": 10
+   }
+  },
+  "where": "V-A"
+ },
+ {
+  "macro": "rhoDetValTenMax",
+  "text": "0.28",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "max",
+   "fmt": "num2",
+   "q": {
+    "method": [
+     "isolation_forest_dq",
+     "lof_dq",
+     "mahalanobis_dq"
+    ],
+    "metric": "rho_within",
+    "split": "validation",
+    "N": 10
+   }
+  },
+  "where": "V-A"
+ },
+ {
+  "macro": "rhoSupTestMin",
+  "text": "0.23",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num2",
+   "q": {
+    "method": "logreg_SUPERVISED",
+    "metric": "rho_within",
+    "split": "test",
+    "N": [
+     40,
+     60,
+     100
+    ]
+   }
+  },
+  "where": "V-A (v2: 'at every N')"
+ },
+ {
+  "macro": "rhoSupTestMax",
+  "text": "0.37",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "max",
+   "fmt": "num2",
+   "q": {
+    "method": "logreg_SUPERVISED",
+    "metric": "rho_within",
+    "split": "test",
+    "N": [
+     40,
+     60,
+     100
+    ]
+   }
+  },
+  "where": "V-A"
+ },
+ {
+  "macro": "distLongForty",
+  "text": "3.64",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "15 standardised features",
+    "metric": "mean_distance_from_centre",
+    "split": "train",
+    "N": 40,
+    "key": "long_550"
+   }
+  },
+  "where": "V-B"
+ },
+ {
+  "macro": "distShortForty",
+  "text": "3.20",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "15 standardised features",
+    "metric": "mean_distance_from_centre",
+    "split": "train",
+    "N": 40,
+    "key": "short_550"
+   }
+  },
+  "where": "V-B"
+ },
+ {
+  "macro": "aucOursTestMinFromForty",
+  "text": "0.94",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": [
+     40,
+     60,
+     100
+    ]
+   }
+  },
+  "where": "abstract, V-C, IX"
+ },
+ {
+  "macro": "aucOursTestMaxFromForty",
+  "text": "0.96",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "max",
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": [
+     40,
+     60,
+     100
+    ]
+   }
+  },
+  "where": "abstract, V-C, IX"
+ },
+ {
+  "macro": "aucOursValMinFromForty",
+  "text": "0.78",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": [
+     40,
+     60,
+     100
+    ]
+   }
+  },
+  "where": "abstract, V-C"
+ },
+ {
+  "macro": "aucOursValMaxFromForty",
+  "text": "0.80",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "max",
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "validation",
+    "N": [
+     40,
+     60,
+     100
+    ]
+   }
+  },
+  "where": "abstract, V-C"
+ },
+ {
+  "macro": "aucOursTestForty",
+  "text": "0.94",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 40
+   }
+  },
+  "where": "V-D"
+ },
+ {
+  "macro": "aucOursTestSixty",
+  "text": "0.96",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "pca_drift",
+    "split": "test",
+    "N": 60
+   }
+  },
+  "where": "V-C"
+ },
+ {
+  "macro": "diffOursFormulaMaxAbs",
+  "text": "0.02",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "absmax",
+   "fmt": "num2",
+   "q": {
+    "method": "dq_logvar",
+    "metric": "delta_auc_vs_ours",
+    "split": [
+     "test",
+     "validation"
+    ],
+    "N": [
+     40,
+     60,
+     100
+    ]
+   }
+  },
+  "where": "V-C 'within +-0.02'"
+ },
+ {
+  "macro": "gapDetMin",
+  "text": "0.28",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num2",
+   "q": {
+    "method": [
+     "isolation_forest",
+     "lof",
+     "mahalanobis",
+     "capacity_slope"
+    ],
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": [
+     40,
+     60
+    ]
+   }
+  },
+  "where": "V-C"
+ },
+ {
+  "macro": "gapDetMax",
+  "text": "0.39",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "max",
+   "fmt": "num2",
+   "q": {
+    "method": [
+     "isolation_forest",
+     "lof",
+     "mahalanobis",
+     "capacity_slope"
+    ],
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": [
+     40,
+     60
+    ]
+   }
+  },
+  "where": "V-C"
+ },
+ {
+  "macro": "nDetNotSig",
+  "text": "0",
+  "spec": {
+   "derived": "n_det_not_sig",
+   "fmt": "int"
+  },
+  "where": "V-C (v2: 'all ... except Mahalanobis at 60')"
+ },
+ {
+  "macro": "pHolmMahalSixty",
+  "text": "0.026",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "p",
+   "q": {
+    "method": "mahalanobis",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": 60
+   }
+  },
+  "where": "V-C"
+ },
+ {
+  "macro": "gapSupMin",
+  "text": "0.16",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num2",
+   "q": {
+    "method": "logreg_SUPERVISED",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": [
+     40,
+     60
+    ]
+   }
+  },
+  "where": "V-C"
+ },
+ {
+  "macro": "gapSupMax",
+  "text": "0.22",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "max",
+   "fmt": "num2",
+   "q": {
+    "method": "logreg_SUPERVISED",
+    "metric": "delta_auc_vs_ours",
+    "split": "test",
+    "N": [
+     40,
+     60
+    ]
+   }
+  },
+  "where": "V-C"
+ },
+ {
+  "macro": "aucLabelSix",
+  "text": "0.87",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "pca_lr_SUPERVISED",
+    "metric": "auc_batchsafe_mean_draws",
+    "split": "test",
+    "N": 60,
+    "key": "k=6"
+   }
+  },
+  "where": "V-C"
+ },
+ {
+  "macro": "aucLabelTen",
+  "text": "0.85",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "pca_lr_SUPERVISED",
+    "metric": "auc_batchsafe_mean_draws",
+    "split": "test",
+    "N": 60,
+    "key": "k=10"
+   }
+  },
+  "where": "V-C"
+ },
+ {
+  "macro": "aucLabelTwenty",
+  "text": "0.90",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "pca_lr_SUPERVISED",
+    "metric": "auc_batchsafe_mean_draws",
+    "split": "test",
+    "N": 60,
+    "key": "k=20"
+   }
+  },
+  "where": "V-C"
+ },
+ {
+  "macro": "aucLabelAll",
+  "text": "0.97",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "pca_lr_SUPERVISED",
+    "metric": "auc_batchsafe_mean_draws",
+    "split": "test",
+    "N": 60,
+    "key": "k=41"
+   }
+  },
+  "where": "V-C"
+ },
+ {
+  "macro": "aucIFValSixty",
+  "text": "0.37",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "isolation_forest",
+    "split": "validation",
+    "N": 60
+   }
+  },
+  "where": "V-C"
+ },
+ {
+  "macro": "aucHoltCapTestForty",
+  "text": "0.81",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "holt[cap]",
+    "split": "test",
+    "N": 40
+   }
+  },
+  "where": "abstract, V-D"
+ },
+ {
+  "macro": "aucBestTsTest",
+  "text": "0.81",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "max",
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": [
+     "arima[cap]",
+     "arima[drift]",
+     "holt[cap]",
+     "holt[drift]",
+     "kalman[cap]",
+     "kalman[drift]",
+     "cusum[cap]",
+     "cusum[drift]",
+     "dtw_knn[cap]",
+     "dtw_knn[drift]",
+     "lstm_ae[cap]",
+     "lstm_ae[drift]",
+     "rocket_SUPERVISED[cap]",
+     "rocket_SUPERVISED[drift]"
+    ],
+    "split": "test",
+    "N": [
+     40,
+     60
+    ]
+   }
+  },
+  "where": "abstract, V-D"
+ },
+ {
+  "macro": "nTsSigWorse",
+  "text": "10",
+  "spec": {
+   "derived": "n_ts_sig_worse",
+   "fmt": "int"
+  },
+  "where": "V-D 'nine of the 14'"
+ },
+ {
+  "macro": "aucDtwCapValMin",
+  "text": "0.81",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dtw_knn[cap]",
+    "split": "validation",
+    "N": [
+     40,
+     60
+    ]
+   }
+  },
+  "where": "V-D"
+ },
+ {
+  "macro": "aucDtwCapValMax",
+  "text": "0.83",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "max",
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "dtw_knn[cap]",
+    "split": "validation",
+    "N": [
+     40,
+     60
+    ]
+   }
+  },
+  "where": "V-D"
+ },
+ {
+  "macro": "aucRocketDriftValForty",
+  "text": "0.85",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "rocket_SUPERVISED[drift]",
+    "split": "validation",
+    "N": 40
+   }
+  },
+  "where": "V-D"
+ },
+ {
+  "macro": "aucHustOursHundred",
+  "text": "0.87",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "key": "charge1c",
+    "N": 100,
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "abstract, V-E"
+ },
+ {
+  "macro": "aucHustOursOneFifty",
+  "text": "0.93",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "key": "charge1c",
+    "N": 150,
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "V-E"
+ },
+ {
+  "macro": "nHustPass",
+  "text": "4",
+  "spec": {
+   "derived": "hust_n_pass",
+   "fmt": "int"
+  },
+  "where": "abstract, V-E 'four of five'"
+ },
+ {
+  "macro": "aucHustFormulaMin",
+  "text": "0.28",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num2",
+   "q": {
+    "method": "dq_logvar",
+    "metric": "auc",
+    "key": "charge1c",
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "V-E"
+ },
+ {
+  "macro": "aucHustFormulaMax",
+  "text": "0.31",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "max",
+   "fmt": "num2",
+   "q": {
+    "method": "dq_logvar",
+    "metric": "auc",
+    "key": "charge1c",
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "V-E"
+ },
+ {
+  "macro": "aucHustOursEarlyMin",
+  "text": "0.42",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num2",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "key": "charge1c",
+    "N": [
+     20,
+     30,
+     50
+    ],
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "V-E"
+ },
+ {
+  "macro": "aucHustOursEarlyMax",
+  "text": "0.48",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "max",
+   "fmt": "num2",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "key": "charge1c",
+    "N": [
+     20,
+     30,
+     50
+    ],
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "V-E"
+ },
+ {
+  "macro": "ratioHustLife",
+  "text": "2.5",
+  "spec": {
+   "derived": "hust_life_ratio",
+   "fmt": "fmt1"
+  },
+  "where": "V-E '2.3 times longer'"
+ },
+ {
+  "macro": "aucHustSecondaryHundred",
+  "text": "0.76",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "key": "dis_stage3",
+    "N": 100,
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "V-E"
+ },
+ {
+  "macro": "aucHustRejectedMin",
+  "text": "0.28",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "min",
+   "fmt": "num2",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "key": "charge5c",
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "V-E"
+ },
+ {
+  "macro": "aucHustRejectedMax",
+  "text": "0.45",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": "max",
+   "fmt": "num2",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc",
+    "key": "charge5c",
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "V-E"
+ },
+ {
+  "macro": "aucShapeTestSixty",
+  "text": "0.96",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shape_only",
+    "split": "test",
+    "N": 60
+   }
+  },
+  "where": "V-F"
+ },
+ {
+  "macro": "aucShiftTestSixty",
+  "text": "0.95",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "metric": "auc_batchsafe",
+    "method": "shift_only",
+    "split": "test",
+    "N": 60
+   }
+  },
+  "where": "V-F"
+ },
+ {
+  "macro": "aucHustShapeHundred",
+  "text": "0.28",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "shape_only",
+    "metric": "auc",
+    "key": "charge1c",
+    "N": 100,
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "V-F"
+ },
+ {
+  "macro": "aucHustShiftHundred",
+  "text": "0.79",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "shift_only",
+    "metric": "auc",
+    "key": "charge1c",
+    "N": 100,
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "V-F"
+ },
+ {
+  "macro": "aucHustFullHundred",
+  "text": "0.87",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "full_size",
+    "metric": "auc",
+    "key": "charge1c",
+    "N": 100,
+    "dataset": "hust",
+    "split": "hust"
+   }
+  },
+  "where": "V-F"
+ },
+ {
+  "macro": "nAlarmHustFiveHits",
+  "text": "14",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "alarm_hits",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.05"
+   }
+  },
+  "where": "V-G"
+ },
+ {
+  "macro": "nAlarmHustShort",
+  "text": "20",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "alarm_n_short",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.05"
+   }
+  },
+  "where": "V-G"
+ },
+ {
+  "macro": "nAlarmHustFiveFalse",
+  "text": "2",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "alarm_false",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.05"
+   }
+  },
+  "where": "V-G"
+ },
+ {
+  "macro": "nAlarmHustNormal",
+  "text": "57",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "alarm_n_normal",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.05"
+   }
+  },
+  "where": "V-G"
+ },
+ {
+  "macro": "pctAlarmHustFivePrecision",
+  "text": "88",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "pct0",
+   "q": {
+    "method": "pca_drift",
+    "metric": "alarm_precision_pct",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.05"
+   }
+  },
+  "where": "V-G"
+ },
+ {
+  "macro": "nAlarmHustTenHits",
+  "text": "17",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "alarm_hits",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.10"
+   }
+  },
+  "where": "V-G"
+ },
+ {
+  "macro": "nAlarmHustTenFalse",
+  "text": "6",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "alarm_false",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150,
+    "key": "alpha=0.10"
+   }
+  },
+  "where": "V-G"
+ },
+ {
+  "macro": "nAlarmTestTenHits",
+  "text": "7",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "alarm_hits",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.10",
+    "dataset": "severson"
+   }
+  },
+  "where": "V-G"
+ },
+ {
+  "macro": "nAlarmTestShort",
+  "text": "12",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "alarm_n_short",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.10",
+    "dataset": "severson"
+   }
+  },
+  "where": "V-G"
+ },
+ {
+  "macro": "nAlarmTestTenFalse",
+  "text": "1",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "alarm_false",
+    "split": "test",
+    "N": 40,
+    "key": "alpha=0.10",
+    "dataset": "severson"
+   }
+  },
+  "where": "V-G"
+ },
+ {
+  "macro": "nAlarmValTwentyHits",
+  "text": "1",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "alarm_hits",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.20",
+    "dataset": "severson"
+   }
+  },
+  "where": "V-G, abstract (R25)"
+ },
+ {
+  "macro": "nAlarmValShort",
+  "text": "10",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "alarm_n_short",
+    "split": "validation",
+    "N": 60,
+    "key": "alpha=0.20",
+    "dataset": "severson"
+   }
+  },
+  "where": "V-G"
+ },
+ {
+  "macro": "ppAlarmMaxExcess",
+  "text": "0.5",
+  "spec": {
+   "derived": "alarm_max_excess",
+   "fmt": "fmt1"
+  },
+  "where": "V-G 'never exceeded the target by more than about one point'"
+ },
+ {
+  "macro": "nCalSeverson",
+  "text": "30",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "n_calibration_max",
+    "split": "test",
+    "N": 40,
+    "dataset": "severson"
+   }
+  },
+  "where": "V-G (R25)"
+ },
+ {
+  "macro": "nCalHustMin",
+  "text": "43",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "n_calibration_min",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   }
+  },
+  "where": "V-G (R25)"
+ },
+ {
+  "macro": "nCalHustMax",
+  "text": "49",
+  "spec": {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "n_calibration_max",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 150
+   }
+  },
+  "where": "V-G (R25)"
+ },
+ {
+  "macro": "ciHalfWidthOurs",
+  "text": "0.17",
+  "spec": {
+   "derived": "ci_halfwidth",
+   "fmt": "num2"
+  },
+  "where": "VII 'intervals about +-0.15'"
+ }
+]

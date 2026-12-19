@@ -1,0 +1,172 @@
+{
+ "values": [
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_H1",
+    "key": "charge1c",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "0.87"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_H1",
+    "key": "charge1c",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "0.78"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "num2",
+   "q": {
+    "method": "pca_drift",
+    "metric": "auc_H1",
+    "key": "charge1c",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "0.94"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "signed2",
+   "q": {
+    "method": "dq_logvar",
+    "metric": "delta_auc_vs_ours",
+    "key": "charge1c H2",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "+0.59"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "ci_low",
+   "agg": null,
+   "fmt": "signed2",
+   "q": {
+    "method": "dq_logvar",
+    "metric": "delta_auc_vs_ours",
+    "key": "charge1c H2",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "+0.42"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "ci_high",
+   "agg": null,
+   "fmt": "signed2",
+   "q": {
+    "method": "dq_logvar",
+    "metric": "delta_auc_vs_ours",
+    "key": "charge1c H2",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "+0.74"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "signed2",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "delta_auc_vs_ours",
+    "key": "charge1c H3",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "+0.19"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "p",
+   "q": {
+    "method": "isolation_forest",
+    "metric": "delta_auc_vs_ours",
+    "key": "charge1c H3",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "0.004"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "signed2",
+   "q": {
+    "method": "capacity_slope",
+    "metric": "delta_auc_vs_ours",
+    "key": "charge1c H4",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "+0.22"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "p_holm",
+   "agg": null,
+   "fmt": "p",
+   "q": {
+    "method": "capacity_slope",
+    "metric": "delta_auc_vs_ours",
+    "key": "charge1c H4",
+    "dataset": "hust",
+    "split": "hust",
+    "N": 100
+   },
+   "text": "0.021"
+  },
+  {
+   "csv": "R00_v2",
+   "field": "value",
+   "agg": null,
+   "fmt": "int",
+   "q": {
+    "method": "pca_drift",
+    "metric": "first_N_auc_ge_0.8",
+    "dataset": "hust",
+    "split": "hust",
+    "key": "charge1c"
+   },
+   "text": "100"
+  }
+ ],
+ "static": [
+  "0.10",
+  "0.8"
+ ]
+}
