@@ -11,3 +11,4 @@ paper/*.blg
 paper/*.bbl
 paper/*.log
 paper/*.out
+results/revision/run_all_logs/
