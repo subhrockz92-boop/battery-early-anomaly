@@ -344,6 +344,61 @@ def table_e6(csv="E6_ablation"):
     t.save(body)
 
 
+# ------------------------------------------------------------------ E7: label sensitivity (R10), appendix
+E7_METHODS = ["pca_drift", "dq_logvar", "isolation_forest", "lof", "mahalanobis", "holt[cap]", "logreg_SUPERVISED",
+              "severson_variance", "severson_discharge", "severson_full"]
+QKEYS = [("q=0.10", "0.10", ""), ("q=0.25", "0.25", " (main)"), ("q=0.33", "0.33", "")]
+
+
+def table_e7(csv="E7_label_sensitivity"):
+    t = Tab("table_e7_counts")
+    sets = [("test", "batch 1", "Test, batch 1"), ("test", "batch 2", "Test, batch 2"),
+            ("validation", "batch 3", "Validation (batch 3)"), ("train", "batch 1", "Training, batch 1"),
+            ("train", "batch 2", "Training, batch 2")]
+    rows = []
+    for sp, fam, label in sets:
+        cells = [f"{t.cell(R(csv, fmt='int', method='label', metric='n_pos', split=sp, family=fam, key=k))}/"
+                 f"{t.cell(R(csv, fmt='int', method='label', metric='n_neg', split=sp, family=fam, key=k))}"
+                 for k, _, _ in QKEYS]
+        rows.append(f"{label} & " + " & ".join(cells) + " \\\\")
+    cells = [f"{t.cell(R(csv, fmt='int', method='label', metric='n_pos', dataset='hust', split='hust', key=k))}/"
+             f"{t.cell(R(csv, fmt='int', method='label', metric='n_neg', dataset='hust', split='hust', key=k))}"
+             for k, _, _ in QKEYS]
+    rows.append("HUST & " + " & ".join(cells) + " \\\\")
+    body = (
+        "\\begin{table}[t]\n\\centering\n"
+        "\\caption{Short-lived / other cells ($n^+/n^-$) per batch and split for three label quantiles $q$ "
+        "(Eq.~1).}\n\\label{tab:counts}\n\\footnotesize\n"
+        "\\begin{tabular}{lccc}\n\\toprule\n"
+        "& " + " & ".join(f"$q = {t.static(lab)}${extra}" for _, lab, extra in QKEYS) + " \\\\\n\\midrule\n"
+        + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
+    t.save(body)
+
+    t = Tab("table_e7_auc")
+    cols = [("test", 40), ("test", 60), ("test", 100), ("validation", 40), ("validation", 60), ("validation", 100)]
+    rows = []
+    for k, lab, extra in QKEYS:
+        rows.append(f"\\multicolumn{{9}}{{l}}{{\\emph{{$q = {t.static(lab)}${extra}}}}} \\\\")
+        for m in E7_METHODS:
+            cells = [t.cell(R(csv, method=m, metric="auc_batchsafe", split=s, N=N, key=k)) for s, N in cols]
+            cells += [t.cell(R(csv, method=m, metric="auc_batch", split="test", N=60, key=k, family=f"batch {b}"))
+                      for b in [1, 2]]
+            rows.append(f"\\quad {names.method(m)} & " + " & ".join(cells) + " \\\\")
+    body = (
+        "\\begin{table*}[t]\n\\centering\n"
+        "\\caption{Label sensitivity: batch-safe AUC for three label quantiles $q$, and the per-batch AUCs of the "
+        "two test batches at $N = 60$ (the counts are in Table~\\ref{tab:counts}). The supervised models do not "
+        "depend on $q$ (logistic regression is trained on lifetime $<$ 550 cycles, the Severson models on log "
+        "lifetime). 95\\% intervals: \\texttt{E7\\_label\\_sensitivity.csv}.}\n"
+        "\\label{tab:labelsens}\n\\footnotesize\n\\setlength{\\tabcolsep}{4pt}\n"
+        "\\begin{tabular}{lcccccccc}\n\\toprule\n"
+        "& \\multicolumn{3}{c}{Test} & \\multicolumn{3}{c}{Validation} & \\multicolumn{2}{c}{Test, $N = 60$} \\\\\n"
+        "\\cmidrule(lr){2-4}\\cmidrule(lr){5-7}\\cmidrule(lr){8-9}\n"
+        "Method, $N$ = & 40 & 60 & 100 & 40 & 60 & 100 & batch 1 & batch 2 \\\\\n\\midrule\n"
+        + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table*}\n")
+    t.save(body)
+
+
 def main():
     table1()
     table2()
@@ -353,6 +408,7 @@ def main():
     table_e3()
     table_e5()
     table_e6()
+    table_e7()
 
 
 if __name__ == "__main__":
