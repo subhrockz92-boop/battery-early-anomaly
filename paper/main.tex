@@ -1,0 +1,510 @@
+% Interim v3. Rebuilt from the text of research_paper_ml_interim_v2_REVIEWED.pdf (no LaTeX source existed).
+% The prose of v2 is kept; the revision only (a) replaces every result number by a generated macro
+% (numbers.tex, from results/revision/*.csv), (b) inserts the regenerated / new tables and figures,
+% (c) renames batch 3 to "validation set" (R20), (d) labels every HUST result "pre-registered" or
+% "exploratory" and (e) adds short factual pointers to the new results, shown in blue (\revnew).
+% Sentences that the new results weaken or contradict are shown in red with their reviewer comment (\chk);
+% the list with old -> new numbers is results/revision/CLAIMS_TO_REVIEW.md.
+% Switch the colours off for submission:  \revisionmarksfalse
+\documentclass[conference]{IEEEtran}
+\usepackage{iftex}
+\ifXeTeX   % Times under XeTeX/Tectonic (TeX Gyre Termes, loaded by file name); pdflatex uses IEEEtran's Times
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold,
+                               ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
+\fi
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage{cite}
+\usepackage{url}
+
+\newif\ifrevisionmarks \revisionmarkstrue
+\ifrevisionmarks
+  \newcommand{\revnew}[1]{{\color{blue!70!black}#1}}
+  \newcommand{\chk}[2]{{\color{red!75!black}#2}\textsuperscript{\color{red!75!black}\,[#1]}}
+\else
+  \newcommand{\revnew}[1]{#1}
+  \newcommand{\chk}[2]{#2}
+\fi
+\newcommand{\cst}[1]{#1}   % a design constant or setting (not a result); check_numbers.py ignores it
+\input{numbers}
+
+\begin{document}
+
+\title{Self-Referenced Discharge-Curve Drift for Batch-Invariant, Label-Free Early Detection of Short-Lived Lithium-Ion Cells}
+\author{\IEEEauthorblockN{Raj Kesharwani, Subh Agarwal, Anto Jose}
+\IEEEauthorblockA{BITS Pilani, K K Birla Goa Campus, Goa, India}}
+\maketitle
+
+\begin{abstract}
+Lithium-ion cells made in the same way can have very different lifetimes, but the difference is hard to see in
+their first cycles. We present a label-free model that flags cells likely to die early. Building on the drift
+feature of Severson et al., it compares each cell's discharge curve at cycle $N$ with the same cell's curve at
+cycle 10, encodes the whole drift with principal component analysis (PCA) learned from training cells, and uses
+the size of the encoded drift as the score. A conformal threshold turns the score into an alarm with a chosen
+false-alarm rate. On the 124-cell Severson dataset we first show that the standard test split is confounded with
+batch, and we propose a batch-safe AUC. Under it, our model reaches an AUC of
+\aucOursTestMinFromForty--\aucOursTestMaxFromForty{} on the test set and about \aucOursValMaxFromForty{} on
+\chk{R2, R20}{the validation set (batch 3)} from 40 cycles. \chk{R2}{It is significantly better than Isolation
+Forest, LOF, Mahalanobis distance and capacity fade}, \chk{R16}{beats seven standard time-series models on the
+test set (best: \aucBestTsTest) while tying the best of them on the validation set}, and \chk{R3, R19}{ties a
+supervised model trained on all labels}. On 77 cells from a second lab, scored once with pre-registered
+predictions, it reaches \aucHustOursHundred{} at 100 cycles, and \chk{R4, R22}{\nHustPass{} of five
+predictions held}.
+\end{abstract}
+
+\begin{IEEEkeywords}
+lithium-ion batteries, anomaly detection, early failure, PCA, time series, conformal prediction
+\end{IEEEkeywords}
+
+\section{Introduction}
+Cells built and cycled in the same way can differ in lifetime by a factor of ten, and the cells that will fail
+early look almost normal at first. Testing cells to failure takes months, so an early warning saves time and cost
+in manufacturing, screening and second-life use.
+
+Severson et al.~\cite{severson2019} showed that the first 100 cycles predict cycle life well, using supervised
+models. Lifetime labels, however, are expensive. We therefore treat early screening as anomaly detection: score
+each cell from its first $N$ cycles, without labels, so that cells which will die early score high.
+
+Our contributions are:
+\begin{itemize}
+\item A batch-safe evaluation. We show that the standard test split of~\cite{severson2019} lets a model score well
+by recognising the batch, we remove this effect, and we show which early results it inflates.
+\item \chk{R6}{A label-free PCA drift model that, like the drift feature of~\cite{severson2019}, compares each cell
+with its own early cycles, but scores the whole drift rather than its variance}, plus conformal alarms with a
+chosen false-alarm rate.
+\item Paired significance tests against anomaly detectors, a supervised model and seven standard time-series
+models.
+\item A pre-registered external test on 77 cells from another lab.
+\end{itemize}
+Section~\ref{sec:related} reviews related work, Section~\ref{sec:data} describes the data and the evaluation,
+Section~\ref{sec:method} the method, and Section~\ref{sec:results} the results. Sections~\ref{sec:discussion}--\ref{sec:future}
+discuss the findings, their limits and the next steps.
+
+\section{Related Work}\label{sec:related}
+Severson et al.~\cite{severson2019} found that the variance of the discharge-curve change between cycles 10 and
+100 tracks cycle life; this self-referenced drift is the starting point of our work. Attia et
+al.~\cite{attia2020} used such predictors to design charging protocols faster, and Attia et al.~\cite{attia2021}
+showed that simple linear models on a baseline-subtracted ``capacity matrix'' perform comparably to the best
+published models on the same data. Geslin et al.~\cite{geslin2023} showed that, on this dataset, features that
+encode the cycling conditions inflate accuracy; the batch confound we report in Sec.~\ref{sec:batchsafe} is a
+related shortcut. Li et al.~\cite{li2024} found that $\Delta Q(V)$ features may not explain lifetime differences
+between cells cycled under widely varying conditions, which agrees with our HUST result
+(Sec.~\ref{sec:whyhust}). Unlike these works, which fit lifetime labels, we use the drift as a label-free score
+and test it on an external dataset with predictions fixed in advance. Ma et al.~\cite{ma2022} released the HUST
+dataset, which we use for external testing. Standard unsupervised detectors include Isolation
+Forest~\cite{liu2008}, LOF~\cite{breunig2000} and Mahalanobis distance with a shrinkage
+covariance~\cite{ledoit2004}; they flag points far from the rest of the data. Common time-series methods include
+ARIMA~\cite{box2015}, exponential smoothing~\cite{holt2004}, Kalman filters~\cite{harvey1990},
+CUSUM~\cite{page1954}, dynamic time warping~\cite{sakoe1978}, LSTM autoencoders~\cite{malhotra2016} and
+ROCKET~\cite{dempster2020}. Conformal prediction~\cite{vovk2005} gives thresholds with a guaranteed error rate. It
+has been used to put intervals on predicted battery lifetimes~\cite{wu2026}; we use it instead to set alarm
+thresholds for a label-free score.
+
+\section{Data and Evaluation}\label{sec:data}
+\subsection{Datasets}
+Severson~\cite{severson2019}: 124 LFP/graphite cells (A123 APR18650M1A, \cst{1.1}~Ah) cycled with fast-charging
+protocols in three batches and discharged identically~\cite{geslin2023}. Cycle life is the number of cycles until
+the capacity falls below 80\% of its nominal value (\cst{0.88}~Ah); lifetimes range from \nSevMinLife{} to
+\nSevMaxLife{} cycles. We use the original split: \nTrainCells{} training and \nTestCells{} test cells (batches
+1--2) and \nValCells{} \revnew{validation} cells (batch 3, recorded later).
+
+HUST~\cite{ma2022}: 77 cells of the same type from another lab, in one batch, with the same charging protocol and
+77 different discharge protocols. Lifetimes are \nHustMinLife--\nHustMaxLife{} cycles (median \nHustMedianLife).
+Each HUST discharge has four stages at different currents, so the voltage jumps up whenever the current steps
+down, and the discharge curve is not a single smooth curve as in Severson. We therefore considered three
+candidate curves: the 1C charge segment (from 80\% state of charge up to \cst{3.6}~V), which is the same for every
+cell; the last discharge stage; and the 5C charge segment. Judged only on curve quality in three random cells with
+lifetimes hidden, we chose the 1C charge segment as the primary curve and the last discharge stage as the
+secondary curve, and rejected the 5C segment because of a break-in effect over roughly its first 50 cycles.
+
+\subsection{Task}
+A model may use only cycles $1,\dots,N$ of a cell and must output a score $s$, where higher means ``more likely
+to die early''. \chk{R9}{Lifetimes are used only to grade the scores, to train the supervised references, and to
+choose normal cells for calibrating the alarms.}
+
+\subsection{Batch-safe evaluation}\label{sec:batchsafe}
+The usual label, ``lifetime below 550 cycles'', is almost a batch label on the test set:
+\nTestBTwoShortFiveFifty{} of its \nTestBTwo{} batch-2 cells are short-lived, but only \nTestBOneShortFiveFifty{}
+of its \nTestBOne{} batch-1 cells. \chk{R17}{A score that only recognises batch 2 reaches an AUC of
+\aucDetMemberTenMin--\aucDetMemberTenMax.} We therefore label a cell as short-lived if its lifetime $L_i$ is in the
+bottom quarter of its own batch $b(i)$,
+\begin{equation}
+y_i = \mathbf{1}\!\left[L_i \le q_{\cst{0.25}}\!\left(L \mid b(i)\right)\right],\label{eq:label}
+\end{equation}
+and compute the AUC only between cells of the same batch. With $n_b^+$ short-lived and $n_b^-$ other cells in
+batch $b$, the per-batch AUCs are averaged with weights equal to their number of cell pairs:
+\begin{equation}
+\mathrm{AUC} = \frac{\sum_b n_b^+ n_b^- \,\mathrm{AUC}_b}{\sum_b n_b^+ n_b^-}.\label{eq:auc}
+\end{equation}
+On Severson, (\ref{eq:label}) gives thresholds of \thrBatchOne, \thrBatchTwo{} and \thrBatchThree{} cycles for
+batches 1--3. As a check, random scores get about \cst{0.5}, the true lifetimes get \cst{1.0}, and a score equal to the
+batch number now gets exactly \cst{0.5} on every split. HUST is a single batch, so (\ref{eq:label}) gives its
+\nHustShort{} cells with lifetimes of at most \thrHust{} cycles, and (\ref{eq:auc}) is the ordinary AUC.
+\revnew{The short-lived / other cells are \nPosTestBOne/\nNegTestBOne{} and \nPosTestBTwo/\nNegTestBTwo{} in the
+two test batches, \nPosVal/\nNegVal{} in the validation set and \nHustShort/\nNegHust{} in HUST
+(Table~\ref{tab:counts} gives the counts for the bottom 10\% and 33\%). With these other quantiles our model's
+batch-safe AUC from 40 cycles stays between \aucOursTestQMin{} and \aucOursTestQMax{} on the test set and between
+\aucOursValQMin{} and \aucOursValQMax{} on the validation set (Table~\ref{tab:labelsens}).}
+As a second, threshold-free metric we use the within-batch rank correlation
+\begin{equation}
+\rho = \frac{1}{B}\sum_{b=1}^{B} \rho_S\!\left(s, -L \mid b\right),\label{eq:rho}
+\end{equation}
+the Spearman correlation between score and negative lifetime inside each batch, averaged over the $B$ batches; a
+positive $\rho$ means that higher scores go with shorter lives.
+
+\subsection{Statistics}
+To compare two models we resample cells \revnew{\cst{20{,}000}} times within each batch, recompute both AUCs on the
+same resample, and take the 95\% interval of their difference. Two-sided bootstrap $p$-values are corrected for the
+number of comparisons with the Holm method~\cite{holm1979}. Single AUCs are reported with 95\% bootstrap intervals
+from \revnew{the first \cst{2{,}000} resamples of} the same resampling. \revnew{Every random step uses seed 2027.}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\footnotesize, node distance=3.5mm and 2.5mm,
+  box/.style={draw, rounded corners=2pt, align=center, inner sep=3pt, minimum height=8mm},
+  ar/.style={-{Stealth[length=2mm]}}]
+\node[box] (c) {Curves\\$Q_{10}(V)$ and $Q_N(V)$};
+\node[box, right=of c] (d) {Drift $\Delta Q_N$\\(200 values)};
+\node[box, right=of d] (p) {PCA encoder\\$W$ ($5\times200$)};
+\node[box, below=of p] (s) {Score\\$s_N=\log_{10}\lVert z_N\rVert$};
+\node[box, left=of s] (q) {Conformal $p$-value\\vs.\ normal cells};
+\node[box, left=of q] (a) {Alarm\\if $p\le\alpha$};
+\node[font=\scriptsize, align=center, above=1mm of p] {fit once on training\\drift curves, no labels};
+\draw[ar] (c) -- (d); \draw[ar] (d) -- (p); \draw[ar] (p) -- node[right, font=\scriptsize]{$z_N$} (s);
+\draw[ar] (s) -- (q); \draw[ar] (q) -- (a);
+\end{tikzpicture}
+\caption{The PCA drift detector. Each cell is compared only with its own cycle 10; no lifetime labels are used.}
+\label{fig:schematic}
+\end{figure}
+
+\section{Method}\label{sec:method}
+\subsection{Drift}
+Let $Q_k(V)$ be a cell's capacity at cycle $k$ as a function of voltage $V$, on a fixed 200-point grid
+(Severson: discharge, \cst{3.5} to \cst{2.0}~V; HUST: the 1C charging stage, which is the same for every cell,
+smoothed to be monotone). \revnew{For Severson we average the released 1000-point curves $Q(V)$, which Severson et
+al.\ obtained with a smoothing spline~\cite{severson2019}, over blocks of 5 points; for HUST the measured voltage is
+made monotone in time by isotonic regression and $Q(V)$ is then linearly interpolated onto the grid
+(\texttt{R13\_method\_details.md}).} The drift of a cell relative to its own early state is
+\begin{equation}
+\Delta Q_N(V) = Q_N(V) - Q_{10}(V).\label{eq:drift}
+\end{equation}
+
+\subsection{PCA encoder and score}
+We stack the drift curves of the \nTrainCells{} training cells at cycles 11--100, which gives 3{,}690 curves, and
+keep the top $K = 5$ eigenvectors $w_j$ of their covariance $C$:
+\begin{equation}
+C w_j = \lambda_j w_j,\qquad W = [w_1,\dots,w_5]^\top.\label{eq:pca}
+\end{equation}
+No labels are used. Each new cell is encoded and scored by
+\begin{equation}
+z_N = W\,\Delta Q_N,\qquad s_N = \log_{10}\lVert z_N\rVert.\label{eq:score}
+\end{equation}
+\chk{R11, R26}{The first shape explains \pctPCOne\% of the drift and is a uniform drop of the curve below
+\cst{3.0}~V, i.e. capacity loss; the second (\pctPCTwo\%) is a shift of the voltage plateau between \cst{3.2} and
+\cst{3.0}~V (Fig.~\ref{fig:shapes}).} \revnew{Fig.~\ref{fig:components} relates the first two shapes to capacity
+loss and to the shift of the main $\mathrm{d}Q/\mathrm{d}V$ peak; Table~\ref{tab:ablation} varies $K$, the reference
+cycle, the grid and the PCA training window one at a time.} Because two shapes explain almost all of the drift,
+\chk{R6}{$s_N$ ranks cells exactly as the total drift size $\lVert\Delta Q_N\rVert$ does (Spearman
+$\rho = \rhoOursNormMin$). PCA gives a learned, readable basis; more importantly, unlike the variance used
+in~\cite{severson2019}, it keeps the uniform shift of the curve, which matters on HUST (Sec.~\ref{sec:whyhust}).}
+\revnew{Table~\ref{tab:signal} compares our score with the plain drift norm and with its parts.} On HUST, which has
+no training split, $W$ is fitted with 5-fold cross-fitting: each cell is scored by a PCA fitted on the other four
+folds.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig2_drift_shapes.pdf}
+\caption{Drift shapes learned by PCA from the training cells \revnew{(all $K = 5$ components; the loading is the
+weight of each voltage point in a unit-norm shape)}.}
+\label{fig:shapes}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_e11_components.pdf}
+\caption{\revnew{Amounts of the first two drift shapes in the training cells (cycles 11--100) against the capacity
+lost since cycle 10 and the shift of the largest $\mathrm{d}Q/\mathrm{d}V$ value between \cst{3.0} and \cst{3.3}~V.
+The six corrupt curves of Sec.~\ref{sec:supp} are excluded. Correlations for the PCA refitted without them:
+\texttt{E11\_components\_physical.csv}.}}
+\label{fig:components}
+\end{figure}
+
+\subsection{Alarms}
+Given the scores $s^{(1)},\dots,s^{(n)}$ of $n$ calibration cells known to be normal, a new cell with score $s$
+gets the conformal $p$-value
+\begin{equation}
+p = \frac{1 + \#\{\,i : s^{(i)} \ge s\,\}}{n + 1},\label{eq:pvalue}
+\end{equation}
+and an alarm is raised if $p \le \alpha$. If the calibration cells and new normal cells are exchangeable, the
+false-alarm rate is at most $\alpha$~\cite{vovk2005}. Severson alarms are calibrated on the normal training cells;
+HUST alarms on the normal cells of the other four folds.
+
+\subsection{Baselines}
+Drift formula~\cite{severson2019}: $\log_{10}\mathrm{Var}_V\,\Delta Q_N$. Capacity fade: the negative slope of
+capacity over cycles $2,\dots,N$. Anomaly detectors: Isolation Forest (500 trees), LOF ($k = 10$) and Mahalanobis
+distance with Ledoit--Wolf shrinkage, fitted on the training cells' 15 early-cycle features: five drift
+statistics (log-variance, log-minimum, mean, skewness and kurtosis of $\Delta Q_N$), four capacity features (fade
+slope, intercept, capacity at cycle 2 and its largest increase), three internal-resistance features (at cycle 2,
+minimum and change), the early charge time, and the mean and maximum temperature. \revnew{The same three detectors
+are also fitted on exactly our model's input: the 200-point drift $\Delta Q_N$ (each point standardised with the
+training cells' statistics) and the 5-dimensional code $z_N$.} Supervised reference: logistic regression trained
+with labels on the same 15 features. \revnew{Supervised references from~\cite{severson2019}: the published
+``variance'', ``discharge'' and ``full'' elastic-net models (features as in~\cite{severson2019}), trained on the
+log lifetimes of the \nTrainCells{} training cells with the penalty chosen by 4-fold cross-validation on those
+cells; score = minus the predicted log lifetime.} Time-series models, each run on two per-cycle series, capacity
+loss since cycle 2 and drift size $\log_{10}\mathrm{Var}_V\,\Delta Q_k$: ARIMA(1,1,0) fitted on the first 60\% of
+a cell's series, scored by its forecast error on the rest; Holt smoothing, scored by its trend at cycle $N$; a
+Kalman filter with a local linear trend, scored by the trend divided by its standard error; CUSUM against the
+cell's first quarter of cycles; DTW (10\% band), scored by the mean distance to the 5 nearest training cells; an
+LSTM autoencoder trained on the training cells, scored by its reconstruction error; and ROCKET (2{,}000 random
+kernels) with a ridge classifier trained with labels. \revnew{These are the settings of Table~\ref{tab:ts_v2}; for
+Table~\ref{tab:ts} each model's setting was chosen from at most 20 configurations by 5-fold cross-validation on the
+training cells.} On HUST, the pre-registered baselines are the drift formula, Isolation Forest (500 trees) on the
+five drift statistics with the same 5-fold cross-fitting as our model, and capacity fade. All scores are oriented
+so that higher means ``more likely to die early''.
+
+\section{Results}\label{sec:results}
+\subsection{The original split is confounded}
+Under the original metric (lifetime below 550 cycles, AUC over all test cells), the supervised model with all
+features reaches \aucSupPooledTen{} on the test set at $N = 10$, and anomaly detectors on drift features alone
+reach \aucDetPooledTenMin--\aucDetPooledTenMax. At 10 cycles, however, the cells have barely changed. The AUC of the
+same scores for predicting batch-2 membership is \aucDetMemberTenMin--\aucDetMemberTenMax, nearly the same value,
+and on \revnew{the validation set} these detectors reach a rank correlation with lifetime of only
+\rhoDetValTenMin--\rhoDetValTenMax. Under the batch-safe metric, \chk{R17}{the supervised model's test-set
+within-batch rank correlation drops to \rhoSupTestMin--\rhoSupTestMax{} at every $N$}. The good early results were
+therefore largely the models recognising the batch, which is why we use the batch-safe metric for every result
+below. \revnew{Table~\ref{tab:confound} and Fig.~\ref{fig:confound} show the original AUC, the batch-membership AUC
+and the batch-safe AUC for every method.}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_e1_confound.pdf}
+\caption{\revnew{The batch confound. Each point is one method at one $N$ (10, 20, 40, 60, 100; lines connect the
+$N$ in order, open markers are the smallest $N$). Under the original metric every method scores about as well at
+recognising batch 2 as at finding short-lived cells.}}
+\label{fig:confound}
+\end{figure}
+
+\input{tables/table_e1_confound}
+
+\subsection{Start-of-life features do not transfer}
+Table~\ref{tab:features} lists the Spearman correlation of single features with short life on the training cells
+and on the \revnew{validation set}. Internal resistance at cycle 2, early charge time and initial capacity correlate
+with lifetime on the training cells but are weak or reversed on the \revnew{validation set}, and they do not change
+with $N$: they describe how a cell started, or which batch it came from, not how it is wearing. The drift
+features, which measure change, keep their correlation on the \revnew{validation set}. \chk{R18}{A second effect
+explains why the anomaly detectors fail: from 40 cycles, long-lived cells sit farther from the centre of the data
+than short-lived ones (average distance \distLongForty{} against \distShortForty). Short-lived cells die within a
+narrow window and look alike, while long-lived cells are spread out, so ``unusual'' points mostly belong to
+long-lived cells.} \revnew{The distance is the Euclidean distance to the training mean of the 15 standardised
+early-cycle features (Fig.~\ref{fig:distance}).}
+
+\input{tables/table3_features}
+
+\subsection{Severson benchmark}
+Table~\ref{tab:main} and Fig.~\ref{fig:aucn} give the main results. From 40 cycles our model reaches
+\aucOursTestMinFromForty--\aucOursTestMaxFromForty{} on the test set and
+\aucOursValMinFromForty--\aucOursValMaxFromForty{} on the \revnew{validation set}, without labels. At 20 cycles no
+method is reliable: the cells have not yet separated. From 40 cycles our model ties the drift formula (all
+differences within $\pm$\diffOursFormulaMaxAbs, not significant), which is expected, since both measure the drift
+of the same curves.
+
+\input{tables/table1_main}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig3_auc_vs_n.pdf}
+\caption{Batch-safe AUC on Severson against the number of cycles used. Our model (thick blue) and the drift formula
+(dashed) lead from 40 cycles on both sets; the \revnew{thin grey} line is guessing.}
+\label{fig:aucn}
+\end{figure}
+
+\chk{R2}{The paired tests show that on the test set our model is better than Isolation Forest, LOF, Mahalanobis
+distance and capacity fade by \gapDetMin{} to \gapDetMax{} AUC at 40 and 60 cycles; all of these gaps are
+significant after Holm correction except Mahalanobis at 60 cycles ($p = \pHolmMahalSixty$).} \chk{R3, R19}{Against
+the supervised model the gap at 40 and 60 cycles is +\gapSupMin{} to +\gapSupMax, but not significant.} The
+\revnew{validation set} shows the same pattern with wider intervals, since it has only \nPosVal{} short-lived
+cells. \chk{R3}{A logistic regression on our five PCA amounts needs all \nTrainCells{} training labels to match the
+label-free score (test AUC at 60 cycles: \aucLabelSix, \aucLabelTen, \aucLabelTwenty{} and \aucLabelAll{} with 6,
+10, 20 and 41 labels, against \aucOursTestSixty{} without labels).} \revnew{Severson et al.'s elastic-net models are
+in the last rows of Table~\ref{tab:main}; Table~\ref{tab:detectors} gives the detectors on our model's own input.}
+
+\chk{R15, R18}{The standard detectors fail because short-lived cells are alike while long-lived cells are spread
+out, so the outliers are mostly long-lived cells} (Isolation Forest: \aucIFValSixty{} on the \revnew{validation set}
+at 60 cycles). Asking how much a cell has changed since its own cycle 10 avoids this.
+
+\input{tables/table_e3_detectors}
+\input{tables/table_e5_signal}
+\input{tables/table_e6_ablation}
+
+\subsection{Standard time-series models}
+Table~\ref{tab:ts} compares our model with the seven time-series models. On the test set, every model and input
+scores below ours at 40 and 60 cycles; \chk{R16}{the best is Holt smoothing on capacity} (\aucBestTsTest{} at 40
+cycles, against our \aucOursTestForty). \chk{R16}{\NTsSigWorse{} of the 14 model--input pairs are
+significantly worse after Holm correction at 40 or 60 cycles.} On the \revnew{validation set} the best rivals, DTW
+on capacity (\aucDtwCapValMin--\aucDtwCapValMax) and the supervised ROCKET on drift (\aucRocketDriftValForty{} at
+40 cycles), are level with our model; none of these differences is significant.
+
+\input{tables/table2_timeseries}
+
+Three patterns explain the gap. ARIMA is near chance: wear is smooth, so every cell follows its own forecast, and
+failing cells do not ``surprise'' the model; they simply drift more. Most models do better on capacity than on
+drift size, because they model how a series moves, while the signal is the size of the drift. And reconstruction
+and distance scores on the drift series (LSTM autoencoder, DTW) fall below \cst{0.5}: an unusual cell is not the
+same as a short-lived cell.
+
+\subsection{Pre-registered external test (HUST)}\label{sec:hust}
+\chk{R2, R20}{Batch 3 was inspected often during development, so we needed an untouched test.} Before computing any
+HUST score, we committed the curve, the label, every setting and five predictions to our repository (commit
+71d49c2, 4 November 2026); the curve was chosen from three random cells with lifetimes hidden
+(Sec.~\ref{sec:data}). \chk{R21}{The predictions}, made for the primary curve at $N = 100$, were: H1, our model
+detects short-lived cells (95\% interval above \cst{0.5}); H2, it ties the drift formula (difference within
+$\pm$\cst{0.10}); H3 and H4, it beats Isolation Forest and capacity fade (paired test, $p_\mathrm{Holm} <
+\cst{0.05}$, Holm over H2--H4); and H5, it reaches an AUC of \cst{0.8} by $N = 200$. We also committed to reporting
+every outcome. Table~\ref{tab:prereg} and Fig.~\ref{fig:hust} show the outcome. \NHustPass{} of five predictions
+held: at 100 cycles our model reaches \aucHustOursHundred{} and significantly beats Isolation Forest and capacity
+fade; it reaches \aucHustOursOneFifty{} at 150 cycles \revnew{(pre-registered secondary analysis)}. \chk{R22}{The
+one failure is in our favour: we predicted a tie with the drift formula, but the formula falls below chance on HUST
+(\aucHustFormulaMin--\aucHustFormulaMax{} at every $N$).} Up to 50 cycles no method works (ours:
+\aucHustOursEarlyMin--\aucHustOursEarlyMax), \chk{R23}{likely because HUST cells live about \ratioHustLife{} times
+longer, so wear appears later}. On the secondary curve (last discharge stage) it reaches \aucHustSecondaryHundred{}
+\revnew{(pre-registered secondary analysis)}; on the curve rejected before scoring it fails
+(\aucHustRejectedMin--\aucHustRejectedMax{}; \revnew{exploratory, as pre-registered}), which supports the blind
+choice.
+
+\input{tables/table4_prereg}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig4_hust_auc_vs_n.pdf}
+\caption{HUST, primary curve \revnew{(pre-registered)}: AUC against the number of cycles used, with 95\% bootstrap
+bands. The vertical line marks the pre-registered checkpoint, $N = 100$.}
+\label{fig:hust}
+\end{figure}
+
+\subsection{Why the drift formula fails on HUST (exploratory)}\label{sec:whyhust}
+Any drift curve is a uniform shift of the whole curve plus a change in shape. A variance subtracts the mean first,
+so the drift formula sees only the shape part. On Severson both parts point the same way (test, $N = 60$: shape
+only \aucShapeTestSixty, shift only \aucShiftTestSixty). On HUST at 100 cycles the shape part points the wrong way
+(\aucHustShapeHundred), the uniform shift alone scores \aucHustShiftHundred, and the full drift scores
+\aucHustFullHundred, exactly as our model does (Fig.~\ref{fig:parts}). Keeping the whole drift is therefore what
+lets our model transfer. This analysis was done after seeing the HUST results.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig5_drift_parts.pdf}
+\caption{AUC of the two parts of the drift \revnew{(HUST bars: exploratory, not pre-registered)}. On HUST the shape
+part, which is all the drift formula sees, points the wrong way; the full drift, as used by our model, works on both
+datasets.}
+\label{fig:parts}
+\end{figure}
+
+\subsection{Alarms}
+Fig.~\ref{fig:alarms} summarises the alarms. On HUST \revnew{(exploratory: alarms were not pre-registered)} at 150
+cycles with a 5\% target, the alarm caught \nAlarmHustFiveHits{} of the \nAlarmHustShort{} short-lived cells with
+\nAlarmHustFiveFalse{} false alarms among \nAlarmHustNormal{} normal cells (\pctAlarmHustFivePrecision\% of alarms
+correct); with a 10\% target it caught \nAlarmHustTenHits{} of \nAlarmHustShort{} with \nAlarmHustTenFalse{} false
+alarms. On the Severson test set at 40 cycles with a 10\% target it caught \nAlarmTestTenHits{} of
+\nAlarmTestShort{} with \nAlarmTestTenFalse{} false alarm. The observed false-alarm rate never exceeded the target by
+more than \ppAlarmMaxExcess{} percentage points: on HUST it tracked the target closely, and on the Severson test set
+it stayed below it. \chk{R1, R25}{On the \revnew{validation set}, however, the threshold calibrated on batches 1--2
+almost never fired (at 60 cycles and a 20\% target: \nAlarmValTwentyHits{} of \nAlarmValShort{} caught): rankings
+transfer to a new batch, but a fixed threshold does not.} \revnew{Table~\ref{tab:alarms} lists every setting.}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig6_alarms.pdf}
+\caption{Conformal alarms. Left: observed against target false-alarm rate (\revnew{thin grey line}: equal). Right:
+share of short-lived cells caught. \revnew{Calibration sets: $n = \nCalSeverson$ normal training cells for
+Severson ($p$-values move in steps of $1/(n+1) = \pResSeverson$) and $n = \nCalHustMin$--$\nCalHustMax$ per fold for
+HUST (step $\le \pResHust$). HUST alarms are exploratory (not pre-registered).}}
+\label{fig:alarms}
+\end{figure}
+
+\input{tables/table_e10_alarms}
+
+\section{Discussion}\label{sec:discussion}
+\textbf{What the score measures.} Our score ranks cells exactly as the total size of the self-referenced drift
+does, so its accuracy comes from what is measured, not from a complex model: the whole change of a cell's own curve
+since cycle 10. The drift formula of~\cite{severson2019} measures the same change but, being a variance, removes its
+average, the uniform shift. This makes no difference on Severson and is what breaks the formula on HUST. PCA's role
+is to learn and show the shapes the drift is made of, which makes the score readable, and to keep the shift by
+construction.
+
+\textbf{Why label-free works here.} Wear moves a cell's curve in one direction, so the size of a cell's change since
+its own early cycles is a one-sided signal: more change means more wear. \chk{R18}{Distance-based detectors measure
+difference from other cells in any direction, and in this data the most different cells are long-lived ones.}
+Comparing each cell with itself also cancels start-of-life differences between batches, which is why the ranking
+transfers to the \revnew{validation set} and to HUST.
+
+\textbf{Use in practice.} The results suggest screening cells after a few dozen cycles (about 40 on Severson, 100 on
+HUST) instead of cycling them for months: rank the cells of a production batch by their score and set aside the
+highest. The conformal alarm adds a false-alarm rate chosen in advance, but only after it is calibrated on normal
+cells from the same batch.
+
+\section{Limitations}\label{sec:limits}
+The test sets are small (40--77 cells), so AUC intervals are about $\pm$\ciHalfWidthOurs. The \revnew{validation set
+(batch 3)} was inspected often during development, so HUST is our only clean test, and it is our only external
+dataset; both datasets use the same commercial LFP/graphite cell, so transfer to other chemistries is untested. The
+time-series comparison was run on Severson only. On Severson our score ranks cells like the total drift size, so
+PCA adds robustness and readability rather than accuracy there. The analysis of why the drift formula fails was
+done after seeing the HUST results. No method works before about 20 cycles on Severson or 100 on HUST, and alarm
+thresholds must be recalibrated for each new batch.
+
+\section{Future Work}\label{sec:future}
+We plan to (i) calibrate the alarm thresholds of a new batch without labels, for example from the score
+distribution of its own early cycles; (ii) locate where detection starts on HUST between 50 and 100 cycles and
+compare detection time as a fraction of each cell's lifetime; (iii) test the method on other datasets and
+chemistries, and run the time-series comparison on HUST; and (iv) relate the learned drift shapes to physical
+degradation modes.
+
+\section{Conclusion}
+A fair, batch-safe evaluation changes which methods look good for early battery screening. \chk{R6, R28}{Scoring the
+whole self-referenced drift of each cell~\cite{severson2019}, rather than only its variance, with a label-free PCA
+drift model flags short-lived cells from 40 cycles with an AUC of
+\aucOursTestMinFromForty--\aucOursTestMaxFromForty{} on the Severson test set.} \chk{R2, R16, R20}{It beats standard
+anomaly detectors, beats seven standard time-series models on the test set and ties the best of them on the
+\revnew{validation set}}, \chk{R3, R19}{matches a supervised model trained on all labels}, and held up in a
+pre-registered test on a second lab's data, where a well-known drift formula fails.
+
+\section*{Data and Code Availability}
+Both datasets are public and were released by their original authors~\cite{severson2019,ma2022}. \chk{R21,
+R29}{Our code, the pre-registration file and the commit history are kept in our project repository.}
+
+\section*{Acknowledgment}
+We thank Dr. Shivin Srivastava for his guidance and feedback, and the authors of~\cite{severson2019}
+and~\cite{ma2022} for making their data public.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\clearpage
+\appendices
+\section{Supplementary material}\label{sec:supp}
+\revnew{Data quality. Six batch-1 discharge curves are corrupt (b1c0, b1c3 and b1c4 at cycle 12; b1c20 and b1c21 at
+cycle 13; b1c36 at cycle 73: values outside $\cst{-0.05}$ to \cst{1.2}~Ah or a step of more than \cst{0.1}~Ah inside the
+curve); three belong to training cells in the PCA training window and are kept in the main model
+(Table~\ref{tab:ablation} replaces them). Two values of the per-cycle discharge capacity are also corrupt (test
+cells b1c0, cycle 12, and b1c18, cycle 40); Table~\ref{tab:glitch} shows the baselines with them replaced.}
+
+\input{tables/table_e7_counts}
+\input{tables/table_e7_auc}
+\input{tables/table_e8_timeseries_v2}
+\input{tables/table_e12_glitch_fairness}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_e9_distance.pdf}
+\caption{\revnew{Distance of each cell from the centre of the training cells (15 early-cycle features, each
+standardised with the training mean and standard deviation; Euclidean distance, log scale). No difference between
+short-lived and other cells is significant (two-sided Mann--Whitney $U$, Holm over the six comparisons;
+\texttt{E9\_distance.csv}).}}
+\label{fig:distance}
+\end{figure}
+
+\end{document}

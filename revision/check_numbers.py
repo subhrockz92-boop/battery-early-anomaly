@@ -139,13 +139,28 @@ def check_paper_text():
     if not texs:
         notes.append("paper text: no paper/*.tex yet (Phase 3) -- skipped")
         return
+    n_lines = 0
     for p in texs:
-        for ln, line in enumerate(p.read_text().splitlines(), 1):
-            code = UNESC.split(line)[0]
-            if "\\input" in code or "\\includegraphics" in code:
+        text = "\n".join(UNESC.split(l)[0] for l in p.read_text().splitlines())
+        # design constants are declared with \cst{...}; preamble and bibliography are not result text
+        text = text.split("\\begin{document}", 1)[-1]
+        spans = []
+        i = 0
+        while (j := text.find("\\cst{", i)) >= 0:
+            _, end = braced(text, j + 4)
+            spans.append((j, end))
+            i = end
+        clean = strip_spans(text, spans)
+        for ln, line in enumerate(clean.splitlines(), 1):
+            if "\\input" in line or "\\includegraphics" in line or "\\label" in line:
                 continue
-            for d in DEC.findall(code):
-                errors.append(f"{p.name}:{ln}: hard-coded number '{d}' (use a macro from numbers.tex)")
+            n_lines += 1
+            for d in DEC.findall(line):
+                errors.append(f"{p.name}: hard-coded number '{d}' in '{line.strip()[:70]}' (use a macro or \\cst{{}})")
+        used = set(re.findall(r"\\([A-Za-z]+)", clean))
+        defined = {n for n, _, _ in make_numbers.SPEC}
+        notes.append(f"{p.name}: no hard-coded decimal result in {n_lines} lines; {len(defined & used)} of "
+                     f"{len(defined)} macros used ({len(defined - used)} defined but not used in the text)")
 
 
 def main():

@@ -10,7 +10,7 @@ Method & $N = 20$ & $N = 40$ & $N = 60$ & $N = 100$ \\
 \midrule
 \multicolumn{5}{l}{\emph{Test set (batches 1--2)}} \\
 PCA drift (ours) & \rv{.74} [\rv{.56}, \rv{.89}]\rv{$^\dagger$} & \textbf{\rv{.94}} [\rv{.83}, \rv{1.00}] & \rv{.96} [\rv{.88}, \rv{1.00}]\rv{$^\dagger$} & \rv{.96} [\rv{.89}, \rv{1.00}]\rv{$^\dagger$} \\
-Drift formula [1] & \rv{.70} [\rv{.53}, \rv{.86}]\rv{$^\dagger$} & \rv{.93} [\rv{.83}, \rv{1.00}]\rv{$^\dagger$} & \rv{.96} [\rv{.89}, \rv{1.00}]\rv{$^\dagger$} & \textbf{\rv{.98}} [\rv{.93}, \rv{1.00}] \\
+Drift formula~\cite{severson2019} & \rv{.70} [\rv{.53}, \rv{.86}]\rv{$^\dagger$} & \rv{.93} [\rv{.83}, \rv{1.00}]\rv{$^\dagger$} & \rv{.96} [\rv{.89}, \rv{1.00}]\rv{$^\dagger$} & \textbf{\rv{.98}} [\rv{.93}, \rv{1.00}] \\
 Capacity fade & \rv{.61} [\rv{.35}, \rv{.83}]\rv{$^\dagger$} & \rv{.60} [\rv{.34}, \rv{.83}]\rv{$^\dagger$} & \rv{.60} [\rv{.34}, \rv{.84}]\rv{$^\dagger$} & \rv{.70} [\rv{.46}, \rv{.92}]\rv{$^\dagger$} \\
 Isolation Forest & \rv{.44} [\rv{.25}, \rv{.64}]\rv{} & \rv{.59} [\rv{.38}, \rv{.78}]\rv{} & \rv{.59} [\rv{.38}, \rv{.77}]\rv{} & \rv{.61} [\rv{.41}, \rv{.80}]\rv{} \\
 LOF & \rv{.48} [\rv{.27}, \rv{.69}]\rv{$^\dagger$} & \rv{.56} [\rv{.34}, \rv{.77}]\rv{} & \rv{.56} [\rv{.35}, \rv{.76}]\rv{} & \rv{.60} [\rv{.39}, \rv{.79}]\rv{} \\
@@ -24,7 +24,7 @@ Severson full (sup.) & \rv{.66} [\rv{.46}, \rv{.86}]\rv{$^\dagger$} & \rv{.84} [
 \midrule
 \multicolumn{5}{l}{\emph{Validation set (batch 3)}} \\
 PCA drift (ours) & \rv{.50} [\rv{.26}, \rv{.74}]\rv{$^\dagger$} & \rv{.79} [\rv{.61}, \rv{.95}]\rv{$^\dagger$} & \rv{.80} [\rv{.61}, \rv{.96}]\rv{$^\dagger$} & \rv{.78} [\rv{.58}, \rv{.96}]\rv{$^\dagger$} \\
-Drift formula [1] & \rv{.44} [\rv{.21}, \rv{.68}]\rv{$^\dagger$} & \rv{.79} [\rv{.61}, \rv{.96}]\rv{$^\dagger$} & \rv{.81} [\rv{.62}, \rv{.97}]\rv{$^\dagger$} & \rv{.79} [\rv{.59}, \rv{.95}]\rv{$^\dagger$} \\
+Drift formula~\cite{severson2019} & \rv{.44} [\rv{.21}, \rv{.68}]\rv{$^\dagger$} & \rv{.79} [\rv{.61}, \rv{.96}]\rv{$^\dagger$} & \rv{.81} [\rv{.62}, \rv{.97}]\rv{$^\dagger$} & \rv{.79} [\rv{.59}, \rv{.95}]\rv{$^\dagger$} \\
 Capacity fade & \rv{.49} [\rv{.24}, \rv{.73}]\rv{$^\dagger$} & \rv{.53} [\rv{.28}, \rv{.76}]\rv{$^\dagger$} & \rv{.56} [\rv{.31}, \rv{.80}]\rv{$^\dagger$} & \rv{.62} [\rv{.37}, \rv{.86}]\rv{$^\dagger$} \\
 Isolation Forest & \rv{.27} [\rv{.10}, \rv{.44}]\rv{$^\dagger$} & \rv{.38} [\rv{.18}, \rv{.58}]\rv{} & \rv{.37} [\rv{.18}, \rv{.56}]\rv{} & \rv{.55} [\rv{.29}, \rv{.77}]\rv{$^\dagger$} \\
 LOF & \rv{.50} [\rv{.24}, \rv{.75}]\rv{$^\dagger$} & \rv{.45} [\rv{.22}, \rv{.68}]\rv{} & \rv{.35} [\rv{.16}, \rv{.54}]\rv{} & \rv{.56} [\rv{.29}, \rv{.79}]\rv{$^\dagger$} \\

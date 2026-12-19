@@ -4,3 +4,10 @@ data/
 __pycache__/
 .ipynb_checkpoints/
 .vscode/
+
+# LaTeX build artefacts
+paper/*.aux
+paper/*.blg
+paper/*.bbl
+paper/*.log
+paper/*.out

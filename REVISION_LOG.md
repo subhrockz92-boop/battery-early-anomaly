@@ -103,6 +103,10 @@ scikit-learn 1.9.0, statsmodels 0.15.0, torch 2.15.0, matplotlib 3.11.0. 12 CPU 
 | D16 | 2 | E10: HUST alarm table at N ∈ {50, 100, 150, 200} (our score is below chance at N ≤ 50 on HUST, so N = 40/60 would only show that); detection-time grid every 10 cycles. | Instruction lists N ∈ {40, 60, 100} for all sets. |
 | D17 | 2 | E11: plateau shift measured as the shift of the largest dQ/dV value in 3.0–3.3 V (15-point moving average of the 1000-point Qdlin, parabolic refinement); capacity = Q at 2.0 V on the 200-point curve. Corrupt curves excluded. | Instruction offers dQ/dV peak as an alternative. |
 | D18 | 2 | **More data glitches found (E9), nothing changed:** the per-cycle summary discharge capacity `QD` is 1.54 Ah at b1c0 cycle 12 and 2.88 Ah at b1c18 cycle 40 (both test cells; normal ≈ 1.0–1.1 Ah). They enter the 15-feature v2 baselines (`qd_max_minus_c2` from N = 12 / 40, slope / intercept) and Severson's discharge and full models (max − cycle 2, slope, intercept), and make b1c18 / b1c0 extreme outliers (distance 946 / 241 training SDs). A fairness check with these two values cleaned has **not** been run; flagged to the authors. | Rule 5 (fair baselines) vs rule 1. |
+| D19 | 3 | **Paper rebuilt in LaTeX from the v2 PDF text** (authors' decision, 2026-12-19): `paper/main.tex` (IEEEtran conference class), `paper/references.bib` (the 19 v2 references, unchanged). Equations retyped; Fig. 1 redrawn in TikZ from the PDF's vector drawing. Prose kept verbatim except: numbers → macros, batch 3 → validation set, pre-registered / exploratory labels, new tables / figures, short factual pointers. **The authors should proofread the retyped text against v2.** | No `.tex` source existed. |
+| D20 | 3 | Revision marks in the PDF: blue = text added by the revision (`\revnew`), red + [R##] = sentence the new results weaken or contradict (`\chk`). One switch (`\revisionmarksfalse`) removes the colours. | Makes the changes reviewable. |
+| D21 | 3 | Compiled with Tectonic 0.15 (XeTeX) in a separate conda env `texenv` (no TeX installation existed); Times via TeX Gyre Termes under XeTeX. Remaining warnings: underfull boxes, and four harmless IEEEtran font-substitution warnings. `pdflatex` + `bibtex` should also work (not tested here). | No LaTeX on the machine. |
+| D22 | 3 | Macros that refer to the time-series results now point to the **tuned** Table VII (E8); the abstract / Sec. V-D numbers changed accordingly (best rival 0.81 → 0.78, "nine" → "twelve"), and the sentences are flagged where the wording no longer fits (e.g. the best model is now the Kalman filter). | "Update every number from the new results." |
 | D9 | 1 | The palette validator of the dataviz guidance (`validate_palette.js`) could not be run (no Node.js on this machine). Figures use that guidance's reference palette unchanged, whose documentation records it as passing the adjacent-pair colour-vision checks in light mode. Every series also has its own line style and marker (hatching on bars) for greyscale print. | Tool not available. |
 
 ## Phase 1 — Shared infrastructure
@@ -157,6 +161,19 @@ vectorised batch-safe AUC and 20,000-resample paired tests in `stats.py`, signed
 (`*` below ours, `†` above ours) and daggers in `fmt.py`. `check_numbers.py` passes after every experiment
 (it caught two real ordering bugs in generated tables, both fixed before commit).
 
+## Phase 3 — Paper update
+
+- `bash paper/build.sh` regenerates every table (14), macro (107) and figure (9 PDFs), runs `check_numbers.py`
+  (PASS: no hard-coded decimal result in the 427 text lines, every table value and macro matches the CSVs,
+  every figure is current and one column wide) and compiles `paper/main.pdf` (11 pages; v2 had 6).
+- Tables 1, 2 and Figs. 2–6 replaced by regenerated versions; new tables: batch confound (I), detectors on the
+  same input (IV), what carries the signal (V), ablation (VI), alarms (IX); new figures: batch confound (4),
+  PC amounts vs physical quantities (3). Supplement: label counts and sensitivity (X, XI), time-series v2
+  settings (XII), capacity-glitch fairness check (XIII), distance figure (9).
+- `results/revision/CLAIMS_TO_REVIEW.md`: 31 flagged sentences with old → new numbers, plus every place where a
+  new baseline or variant is close to or above our model. `results/revision/CHANGES.md`: one row per R-number.
+- The extra experiment E12 (fairness check, two corrupt capacity values cleaned) was run first, as agreed.
+
 ## Seeds
 - Existing scripts (reproduction): seed 0 everywhere (`compare.py`, `ts_models.py`, `hust_score.py`, IF `random_state=0`, KFold seed 0).
 - New revision code: `SEED = 2027`.
@@ -188,5 +205,7 @@ vectorised batch-safe AUC and 20,000-resample paired tests in `stats.py`, signed
 |---|---|
 | Phase 1 `r00_paper_v2.py` | 2 min 53 s (2 min 27 s after the vectorised bootstrap, D10) |
 | Phase 2 E1–E11 (all) | about 13 min in total (E8 8 min; cache build 1 min) |
+| E12 fairness check | 2 min 51 s |
+| Phase 3 `paper/build.sh` | about 1.5 min (first Tectonic run: 5 min for package downloads) |
 | Phase 1 `build_paper_assets.sh` (tables, macros, figures, check) | about 15 s |
 | Phase 0.2 full pipeline re-run (sandbox, 15 scripts) | 14 min 7 s (05:41:24–05:55:31); slowest: `run_baselines.py` 4.0 min, `compare.py` 1.3 min, `ts_models.py` 1.3 min |

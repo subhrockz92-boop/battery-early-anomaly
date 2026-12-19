@@ -49,12 +49,25 @@ def d_hust_n_pass(v):
     return float(sum(ok))
 
 
-def d_n_ts_sig_worse(v):
+def d_n_ts_sig_worse(v, key="tuned"):
+    """Model-input pairs of Table 2 (tuned, E8) significantly below ours at N = 40 or 60 on the test set."""
     n = 0
     for m in TS:
-        p = min(v(R(C, field="p_holm", method=m, metric="delta_auc_vs_ours", split="test", N=N)) for N in [40, 60])
+        p = min(v(R("E8_timeseries_tuned", field="p_holm", method=m, metric="delta_auc_vs_ours", split="test", N=N,
+                    key=key)) for N in [40, 60])
         n += p < 0.05
     return float(n)
+
+
+def d_n_ts_sig_worse_v2(v):
+    return d_n_ts_sig_worse(v, key="v2")
+
+
+def d_n_ts_sig_above(v):
+    """Table-2 entries (tuned) significantly ABOVE ours, any split, N = 40 or 60."""
+    df = __import__("fmt").table("E8_timeseries_tuned")
+    d = df[(df.metric == "delta_auc_vs_ours") & (df.key == "tuned") & df.N.astype(str).isin(["40", "60"])]
+    return float(((d.value < 0) & (d.p_holm < 0.05)).sum())
 
 
 def d_n_det_not_sig(v):
@@ -81,8 +94,10 @@ def d_ci_halfwidth(v):
     return float(sorted(hw)[len(hw) // 2])
 
 
-DERIVED = {"hust_life_ratio": (d_hust_life_ratio, "fmt1"), "hust_n_pass": (d_hust_n_pass, "int"),
-           "n_ts_sig_worse": (d_n_ts_sig_worse, "int"), "n_det_not_sig": (d_n_det_not_sig, "int"),
+DERIVED = {"hust_life_ratio": (d_hust_life_ratio, "fmt1"), "hust_n_pass": (d_hust_n_pass, "Word"),
+           "n_ts_sig_worse": (d_n_ts_sig_worse, "word"), "N_ts_sig_worse": (d_n_ts_sig_worse, "Word"),
+           "hust_n_pass_lower": (d_hust_n_pass, "word"), "n_ts_sig_worse_v2": (d_n_ts_sig_worse_v2, "word"),
+           "n_ts_sig_above": (d_n_ts_sig_above, "int"), "n_det_not_sig": (d_n_det_not_sig, "int"),
            "alarm_max_excess": (d_alarm_max_excess, "fmt1"), "ci_halfwidth": (d_ci_halfwidth, "num2")}
 FORMATS["fmt1"] = lambda x: f"{x:.1f}"
 
@@ -115,7 +130,7 @@ SPEC = [
     # --- method (Sec. IV)
     ("pctPCOne", R(C, fmt="pct1", method="pca_drift", metric="explained_variance_ratio", split="train", key="PC1"), "IV-B"),
     ("pctPCTwo", R(C, fmt="pct1", method="pca_drift", metric="explained_variance_ratio", split="train", key="PC2"), "IV-B"),
-    ("rhoOursNormMin", R(C, fmt="num2", agg="min", method="pca_drift", metric="spearman_vs_l2norm", split=["test", "validation"], N=[40, 60, 100]), "IV-B 'Spearman 1.00'"),
+    ("rhoOursNormMin", R("E5_norm_components", fmt="num2", agg="min", method="pca_drift", metric="spearman_vs_l2norm"), "IV-B 'Spearman 1.00' (E5: every split and N)"),
     # --- Sec. V-A confound
     ("aucSupPooledTen", R(C, fmt="num2", method="logreg_SUPERVISED", metric="auc_pooled_550", split="test", N=10), "V-A"),
     ("aucDetPooledTenMin", R(C, fmt="num2", agg="min", method=DET_DQ, metric="auc_pooled_550", split="test", N=10), "V-A"),
@@ -149,16 +164,21 @@ SPEC = [
     ("aucLabelAll", R(C, fmt="num2", method="pca_lr_SUPERVISED", metric="auc_batchsafe_mean_draws", split="test", N=60, key="k=41"), "V-C"),
     ("aucIFValSixty", auc(method="isolation_forest", split="validation", N=60), "V-C"),
     # --- Sec. V-D
-    ("aucHoltCapTestForty", auc(method="holt[cap]", split="test", N=40), "abstract, V-D"),
-    ("aucBestTsTest", auc(agg="max", method=TS, split="test", N=[40, 60]), "abstract, V-D"),
-    ("nTsSigWorse", D("n_ts_sig_worse"), "V-D 'nine of the 14'"),
-    ("aucDtwCapValMin", auc(agg="min", method="dtw_knn[cap]", split="validation", N=[40, 60]), "V-D"),
-    ("aucDtwCapValMax", auc(agg="max", method="dtw_knn[cap]", split="validation", N=[40, 60]), "V-D"),
-    ("aucRocketDriftValForty", auc(method="rocket_SUPERVISED[drift]", split="validation", N=40), "V-D"),
+    ("aucHoltCapTestForty", R("E8_timeseries_tuned", fmt="num2", metric="auc_batchsafe", method="holt[cap]", split="test", N=40, key="tuned"), "V-D (tuned Table 2)"),
+    ("aucBestTsTest", R("E8_timeseries_tuned", fmt="num2", agg="max", metric="auc_batchsafe", method=TS, split="test", N=[40, 60], key="tuned"), "abstract, V-D (tuned Table 2)"),
+    ("aucBestTsTestVtwo", auc(agg="max", method=TS, split="test", N=[40, 60]), "v2 settings, for CLAIMS"),
+    ("nTsSigWorse", D("n_ts_sig_worse"), "V-D 'nine of the 14' (tuned Table 2)"),
+    ("NTsSigWorse", D("N_ts_sig_worse"), "V-D, start of sentence"),
+    ("nTsSigWorseVtwo", D("n_ts_sig_worse_v2"), "v2 settings, same statistics"),
+    ("nTsSigAbove", D("n_ts_sig_above"), "V-D: tuned entries significantly above ours"),
+    ("aucDtwCapValMin", R("E8_timeseries_tuned", fmt="num2", agg="min", metric="auc_batchsafe", method="dtw_knn[cap]", split="validation", N=[40, 60], key="tuned"), "V-D (tuned)"),
+    ("aucDtwCapValMax", R("E8_timeseries_tuned", fmt="num2", agg="max", metric="auc_batchsafe", method="dtw_knn[cap]", split="validation", N=[40, 60], key="tuned"), "V-D (tuned)"),
+    ("aucRocketDriftValForty", R("E8_timeseries_tuned", fmt="num2", metric="auc_batchsafe", method="rocket_SUPERVISED[drift]", split="validation", N=40, key="tuned"), "V-D (tuned)"),
     # --- Sec. V-E HUST (pre-registered)
     ("aucHustOursHundred", R(C, fmt="num2", method="pca_drift", metric="auc", key="charge1c", N=100, **HU), "abstract, V-E"),
     ("aucHustOursOneFifty", R(C, fmt="num2", method="pca_drift", metric="auc", key="charge1c", N=150, **HU), "V-E"),
-    ("nHustPass", D("hust_n_pass"), "abstract, V-E 'four of five'"),
+    ("NHustPass", D("hust_n_pass"), "V-E 'Four of five'"),
+    ("nHustPass", D("hust_n_pass_lower"), "abstract 'four of five'"),
     ("aucHustFormulaMin", R(C, fmt="num2", agg="min", method="dq_logvar", metric="auc", key="charge1c", **HU), "V-E"),
     ("aucHustFormulaMax", R(C, fmt="num2", agg="max", method="dq_logvar", metric="auc", key="charge1c", **HU), "V-E"),
     ("aucHustOursEarlyMin", R(C, fmt="num2", agg="min", method="pca_drift", metric="auc", key="charge1c", N=[20, 30, 50], **HU), "V-E"),
@@ -187,9 +207,23 @@ SPEC = [
     ("nAlarmValTwentyHits", R(C, fmt="int", method="pca_drift", metric="alarm_hits", split="validation", N=60, key="alpha=0.20", **SEV), "V-G, abstract (R25)"),
     ("nAlarmValShort", R(C, fmt="int", method="pca_drift", metric="alarm_n_short", split="validation", N=60, key="alpha=0.20", **SEV), "V-G"),
     ("ppAlarmMaxExcess", D("alarm_max_excess"), "V-G 'never exceeded the target by more than about one point'"),
-    ("nCalSeverson", R(C, fmt="int", method="pca_drift", metric="n_calibration_max", split="test", N=40, **SEV), "V-G (R25)"),
-    ("nCalHustMin", R(C, fmt="int", method="pca_drift", metric="n_calibration_min", dataset="hust", split="hust", N=150), "V-G (R25)"),
-    ("nCalHustMax", R(C, fmt="int", method="pca_drift", metric="n_calibration_max", dataset="hust", split="hust", N=150), "V-G (R25)"),
+    ("nCalSeverson", R("E10_alarms", fmt="int", method="pca_drift", metric="n_calibration_max", split="test", N=40, **SEV), "V-G, Fig. 6 (R25)"),
+    ("pResSeverson", R("E10_alarms", fmt="num3", method="pca_drift", metric="p_resolution", split="test", N=40, **SEV), "Fig. 6 (R25)"),
+    ("nCalHustMin", R("E10_alarms", fmt="int", method="pca_drift", metric="n_calibration_min", dataset="hust", split="hust", N=100), "V-G, Fig. 6 (R25)"),
+    ("nCalHustMax", R("E10_alarms", fmt="int", method="pca_drift", metric="n_calibration_max", dataset="hust", split="hust", N=100), "V-G, Fig. 6 (R25)"),
+    ("pResHust", R("E10_alarms", fmt="num3", method="pca_drift", metric="p_resolution", dataset="hust", split="hust", N=100), "Fig. 6 (R25)"),
+    # --- E7 (R10): counts at q = 0.25 and label sensitivity of our model
+    ("nPosTestBOne", R("E7_label_sensitivity", fmt="int", method="label", metric="n_pos", split="test", family="batch 1", key="q=0.25"), "III-C (R10)"),
+    ("nNegTestBOne", R("E7_label_sensitivity", fmt="int", method="label", metric="n_neg", split="test", family="batch 1", key="q=0.25"), "III-C (R10)"),
+    ("nPosTestBTwo", R("E7_label_sensitivity", fmt="int", method="label", metric="n_pos", split="test", family="batch 2", key="q=0.25"), "III-C (R10)"),
+    ("nNegTestBTwo", R("E7_label_sensitivity", fmt="int", method="label", metric="n_neg", split="test", family="batch 2", key="q=0.25"), "III-C (R10)"),
+    ("nPosVal", R("E7_label_sensitivity", fmt="int", method="label", metric="n_pos", split="validation", family="batch 3", key="q=0.25"), "III-C, V-C (R10)"),
+    ("nNegVal", R("E7_label_sensitivity", fmt="int", method="label", metric="n_neg", split="validation", family="batch 3", key="q=0.25"), "III-C (R10)"),
+    ("nNegHust", R("E7_label_sensitivity", fmt="int", method="label", metric="n_neg", dataset="hust", split="hust", key="q=0.25"), "III-C (R10)"),
+    ("aucOursTestQMin", R("E7_label_sensitivity", fmt="num2", agg="min", method="pca_drift", metric="auc_batchsafe", split="test"), "III-C (R10 sentence)"),
+    ("aucOursTestQMax", R("E7_label_sensitivity", fmt="num2", agg="max", method="pca_drift", metric="auc_batchsafe", split="test"), "III-C (R10 sentence)"),
+    ("aucOursValQMin", R("E7_label_sensitivity", fmt="num2", agg="min", method="pca_drift", metric="auc_batchsafe", split="validation"), "III-C (R10 sentence)"),
+    ("aucOursValQMax", R("E7_label_sensitivity", fmt="num2", agg="max", method="pca_drift", metric="auc_batchsafe", split="validation"), "III-C (R10 sentence)"),
     # --- Sec. VII
     ("ciHalfWidthOurs", D("ci_halfwidth"), "VII 'intervals about +-0.15'"),
 ]

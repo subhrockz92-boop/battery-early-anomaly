@@ -21,7 +21,7 @@
 \newcommand{\thrHust}{1{,}609} % III-C
 \newcommand{\pctPCOne}{95.9} % IV-B
 \newcommand{\pctPCTwo}{4.0} % IV-B
-\newcommand{\rhoOursNormMin}{1.00} % IV-B 'Spearman 1.00'
+\newcommand{\rhoOursNormMin}{1.00} % IV-B 'Spearman 1.00' (E5: every split and N)
 \newcommand{\aucSupPooledTen}{0.87} % V-A
 \newcommand{\aucDetPooledTenMin}{0.84} % V-A
 \newcommand{\aucDetPooledTenMax}{0.87} % V-A
@@ -51,15 +51,20 @@
 \newcommand{\aucLabelTwenty}{0.90} % V-C
 \newcommand{\aucLabelAll}{0.97} % V-C
 \newcommand{\aucIFValSixty}{0.37} % V-C
-\newcommand{\aucHoltCapTestForty}{0.81} % abstract, V-D
-\newcommand{\aucBestTsTest}{0.81} % abstract, V-D
-\newcommand{\nTsSigWorse}{9} % V-D 'nine of the 14'
-\newcommand{\aucDtwCapValMin}{0.81} % V-D
-\newcommand{\aucDtwCapValMax}{0.83} % V-D
-\newcommand{\aucRocketDriftValForty}{0.85} % V-D
+\newcommand{\aucHoltCapTestForty}{0.76} % V-D (tuned Table 2)
+\newcommand{\aucBestTsTest}{0.78} % abstract, V-D (tuned Table 2)
+\newcommand{\aucBestTsTestVtwo}{0.81} % v2 settings, for CLAIMS
+\newcommand{\nTsSigWorse}{twelve} % V-D 'nine of the 14' (tuned Table 2)
+\newcommand{\NTsSigWorse}{Twelve} % V-D, start of sentence
+\newcommand{\nTsSigWorseVtwo}{ten} % v2 settings, same statistics
+\newcommand{\nTsSigAbove}{0} % V-D: tuned entries significantly above ours
+\newcommand{\aucDtwCapValMin}{0.82} % V-D (tuned)
+\newcommand{\aucDtwCapValMax}{0.82} % V-D (tuned)
+\newcommand{\aucRocketDriftValForty}{0.83} % V-D (tuned)
 \newcommand{\aucHustOursHundred}{0.87} % abstract, V-E
 \newcommand{\aucHustOursOneFifty}{0.93} % V-E
-\newcommand{\nHustPass}{4} % abstract, V-E 'four of five'
+\newcommand{\NHustPass}{Four} % V-E 'Four of five'
+\newcommand{\nHustPass}{four} % abstract 'four of five'
 \newcommand{\aucHustFormulaMin}{0.28} % V-E
 \newcommand{\aucHustFormulaMax}{0.31} % V-E
 \newcommand{\aucHustOursEarlyMin}{0.42} % V-E
@@ -86,7 +91,20 @@
 \newcommand{\nAlarmValTwentyHits}{1} % V-G, abstract (R25)
 \newcommand{\nAlarmValShort}{10} % V-G
 \newcommand{\ppAlarmMaxExcess}{0.5} % V-G 'never exceeded the target by more than about one point'
-\newcommand{\nCalSeverson}{30} % V-G (R25)
-\newcommand{\nCalHustMin}{43} % V-G (R25)
-\newcommand{\nCalHustMax}{49} % V-G (R25)
+\newcommand{\nCalSeverson}{30} % V-G, Fig. 6 (R25)
+\newcommand{\pResSeverson}{0.032} % Fig. 6 (R25)
+\newcommand{\nCalHustMin}{43} % V-G, Fig. 6 (R25)
+\newcommand{\nCalHustMax}{49} % V-G, Fig. 6 (R25)
+\newcommand{\pResHust}{0.020} % Fig. 6 (R25)
+\newcommand{\nPosTestBOne}{7} % III-C (R10)
+\newcommand{\nNegTestBOne}{14} % III-C (R10)
+\newcommand{\nPosTestBTwo}{5} % III-C (R10)
+\newcommand{\nNegTestBTwo}{17} % III-C (R10)
+\newcommand{\nPosVal}{10} % III-C, V-C (R10)
+\newcommand{\nNegVal}{30} % III-C (R10)
+\newcommand{\nNegHust}{57} % III-C (R10)
+\newcommand{\aucOursTestQMin}{0.94} % III-C (R10 sentence)
+\newcommand{\aucOursTestQMax}{0.99} % III-C (R10 sentence)
+\newcommand{\aucOursValQMin}{0.77} % III-C (R10 sentence)
+\newcommand{\aucOursValQMax}{1.00} % III-C (R10 sentence)
 \newcommand{\ciHalfWidthOurs}{0.17} % VII 'intervals about +-0.15'

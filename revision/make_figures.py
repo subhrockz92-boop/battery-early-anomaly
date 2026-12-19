@@ -76,7 +76,7 @@ def pdf_width_in(path):
 
 def save(fig, name, csvs, png_dir=None):
     OUT.mkdir(parents=True, exist_ok=True)
-    fig.savefig(OUT / f"{name}.pdf")
+    fig.savefig(OUT / f"{name}.pdf", metadata={"CreationDate": None})     # no timestamp: identical bytes on rebuild
     w = pdf_width_in(OUT / f"{name}.pdf")
     assert w <= COL_W + 0.02, f"{name}: {w:.2f} in wide > {COL_W} in column: fonts would print below 8 pt"
     if png_dir:
