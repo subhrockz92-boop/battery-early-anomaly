@@ -105,7 +105,7 @@ scikit-learn 1.9.0, statsmodels 0.15.0, torch 2.15.0, matplotlib 3.11.0. 12 CPU 
 | D18 | 2 | **More data glitches found (E9), nothing changed:** the per-cycle summary discharge capacity `QD` is 1.54 Ah at b1c0 cycle 12 and 2.88 Ah at b1c18 cycle 40 (both test cells; normal ≈ 1.0–1.1 Ah). They enter the 15-feature v2 baselines (`qd_max_minus_c2` from N = 12 / 40, slope / intercept) and Severson's discharge and full models (max − cycle 2, slope, intercept), and make b1c18 / b1c0 extreme outliers (distance 946 / 241 training SDs). A fairness check with these two values cleaned has **not** been run; flagged to the authors. | Rule 5 (fair baselines) vs rule 1. |
 | D19 | 3 | **Paper rebuilt in LaTeX from the v2 PDF text** (authors' decision, 2026-12-19): `paper/main.tex` (IEEEtran conference class), `paper/references.bib` (the 19 v2 references, unchanged). Equations retyped; Fig. 1 redrawn in TikZ from the PDF's vector drawing. Prose kept verbatim except: numbers → macros, batch 3 → validation set, pre-registered / exploratory labels, new tables / figures, short factual pointers. **The authors should proofread the retyped text against v2.** | No `.tex` source existed. |
 | D20 | 3 | Revision marks in the PDF: blue = text added by the revision (`\revnew`), red + [R##] = sentence the new results weaken or contradict (`\chk`). One switch (`\revisionmarksfalse`) removes the colours. | Makes the changes reviewable. |
-| D21 | 3 | Compiled with Tectonic 0.15 (XeTeX) in a separate conda env `texenv` (no TeX installation existed); Times via TeX Gyre Termes under XeTeX. Remaining warnings: underfull boxes, and four harmless IEEEtran font-substitution warnings. `pdflatex` + `bibtex` should also work (not tested here). | No LaTeX on the machine. |
+| D21 | 3 | Compiled with Tectonic 0.17.0 (XeTeX) in a separate conda env `texenv` (no TeX installation existed); Times via TeX Gyre Termes under XeTeX. Remaining warnings: underfull boxes, and four harmless IEEEtran font-substitution warnings. `pdflatex` + `bibtex` should also work (not tested here). | No LaTeX on the machine. |
 | D22 | 3 | Macros that refer to the time-series results now point to the **tuned** Table VII (E8); the abstract / Sec. V-D numbers changed accordingly (best rival 0.81 → 0.78, "nine" → "twelve"), and the sentences are flagged where the wording no longer fits (e.g. the best model is now the Kalman filter). | "Update every number from the new results." |
 | D9 | 1 | The palette validator of the dataviz guidance (`validate_palette.js`) could not be run (no Node.js on this machine). Figures use that guidance's reference palette unchanged, whose documentation records it as passing the adjacent-pair colour-vision checks in light mode. Every series also has its own line style and marker (hatching on bars) for greyscale print. | Tool not available. |
 
@@ -173,6 +173,48 @@ vectorised batch-safe AUC and 20,000-resample paired tests in `stats.py`, signed
 - `results/revision/CLAIMS_TO_REVIEW.md`: 31 flagged sentences with old → new numbers, plus every place where a
   new baseline or variant is close to or above our model. `results/revision/CHANGES.md`: one row per R-number.
 - The extra experiment E12 (fairness check, two corrupt capacity values cleaned) was run first, as agreed.
+
+## Phase 4 — Reproducibility package (prepared, nothing published)
+
+| Item | File | Notes |
+|---|---|---|
+| One command, raw data → paper | `revision/run_all.sh` | data preparation (v2 code) → v2 reproduction check in a sandbox → R00 → E1–E12 → tables / macros / figures / check → PDF. Logs in `results/revision/run_all_logs/` (git-ignored). `SKIP_V2_CHECK=1`, `SKIP_PAPER=1` to shorten. |
+| Clean-checkout test | — | see "Clean-checkout result" below |
+| Pinned dependencies | `requirements-lock.txt` | Python 3.11.15 + exact versions. `requirements.txt` (with the authors' uncommitted `statsmodels` line) is left untouched (D6); the lock file is a superset. |
+| Anonymised package | `release/anonymous/` (114 files, 3.1 MB), rebuilt by `revision/make_anonymous_release.sh` | code, `HYPOTHESES.md` byte-identical to commit `71d49c2`, pinned requirements, all result CSVs, generated tables / figures / macros, README mapping each table and figure to its script and CSV. Excluded: data, paper source (names), logs (absolute paths), git history. The script fails on author names, e-mails, institution, user paths, git metadata or PDF author fields (pattern tested on identifying strings). |
+
+### Clean-checkout result (2026-12-19)
+`git clone -b revision-v3` into an empty directory, raw data linked in (`data/raw`, `data/hust`; the existing
+`data/pickles` reused, D1), empty `data/processed`, then `bash revision/run_all.sh`:
+- Data preparation, v2 sandbox re-run and comparison: **278 of 278 v2 numbers reproduce from the raw data.**
+- R00, E1–E12, tables, macros, figures, check, PDF: all steps succeed; `check_numbers.py` **PASS**.
+- `git status` in the clone afterwards: **every tracked result CSV, JSON, table, macro file and figure is
+  byte-identical to the committed version** (including the stochastic models: Isolation Forest, LSTM, ROCKET,
+  bootstrap). Only two tracked files differ, both expected: `paper/main.pdf` (build metadata; the extracted text is
+  identical) and `baseline_reproduction_files.csv` (a clean checkout has no pre-existing `hust_capacity.npz` to
+  compare with).
+- Bug found and fixed by this test: `compare_reproduction.py` assumed every `data/processed` file already existed
+  (commit `124cdaa`).
+- Run time: 20 min for steps 1–7 + 22.5 min for the rest (E8 ≈ 3.5 min, E12 9 min in this run).
+
+### Manual steps for the authors (NOT done by the revision; nothing was uploaded or made public)
+1. **R21, pre-registration link.** Make the pre-registration verifiable with a public timestamp, e.g. one of:
+   - push the commit `71d49c2` to a public GitHub repository and create a tag on it (e.g. `prereg-hust`),
+     then archive the tag on Zenodo to get a DOI; or
+   - create an OSF registration and upload `HYPOTHESES.md` from commit `71d49c2` (unchanged; the commit date
+     is 2026-11-04 11:47 UTC, before the first HUST score at 11:59 UTC, commit `56d31f1`).
+   For double-blind review, give an anonymised link (OSF "view-only link, hide contributor names").
+2. **R29, anonymised code.** Upload `release/anonymous/` to https://anonymous.4open.science (it mirrors a
+   GitHub repository: push the folder's contents to a new repository first) and put the link in the
+   "Data and Code Availability" section. Re-run `bash revision/make_anonymous_release.sh` right before uploading.
+3. **Proofread `paper/main.tex` against the v2 PDF** (it was retyped; D19), then rewrite the 31 red sentences
+   using `results/revision/CLAIMS_TO_REVIEW.md`, and switch off the colours (`\revisionmarksfalse`).
+4. Prose comments not handled by the revision: R4 (abstract), R5 (introduction: citation, motivation
+   numbers, research gap), R7 (related work, ~30 references incl. 2023–2026, degradation-mode literature),
+   R8 (citation of the discharge protocol), R26 (LLI / LAM citations; see E11 for what the data support),
+   R27 (limitations), R28 (conclusion), R30 (authorship, venue template), R31 (verify every reference, add DOIs).
+5. Decide whether the main model should use the cleaned curves (D4 / D4b; E6 shows the AUC does not change) and
+   update the PCA description accordingly (CLAIMS #10).
 
 ## Seeds
 - Existing scripts (reproduction): seed 0 everywhere (`compare.py`, `ts_models.py`, `hust_score.py`, IF `random_state=0`, KFold seed 0).
