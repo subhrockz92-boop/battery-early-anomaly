@@ -39,7 +39,7 @@ step 05_hust_curves    python src/hust_curves.py
 
 # 2 -- reproduction check of the v2 paper (sandbox; never writes to results/ except the comparison CSVs)
 if [ "${SKIP_V2_CHECK:-0}" != "1" ]; then
-  BOX="$(mktemp -d)/repro"
+  BOX="$(mktemp -d)/repro"          # set TMPDIR to choose where the sandbox goes
   step 06_v2_pipeline    bash revision/reproduce_pipeline.sh "$BOX"
   step 07_v2_compare     python revision/compare_reproduction.py "$BOX"
 fi

@@ -325,9 +325,15 @@ for f in sorted(R.glob("*.csv")):
     frows.append({"file": f"results/{f.name}", "status": "identical" if d == 0 and same_txt else "differs",
                   "max_abs_numeric_diff": d, "text_columns_identical": same_txt})
 for name in ["labels.csv", "features.csv"]:
+    if not (ROOT / "data/processed" / name).exists():      # clean checkout: not created yet
+        frows.append({"file": f"data/processed/{name}", "status": "no existing copy"})
+        continue
     a, b = pd.read_csv(BOX / "data/processed" / name), pd.read_csv(ROOT / "data/processed" / name)
     frows.append({"file": f"data/processed/{name}", "status": "identical" if a.equals(b) else "differs"})
 for name in ["qv_curves.npz", "dq_curves.npz", "hust_curves.npz", "hust_capacity.npz"]:
+    if not (ROOT / "data/processed" / name).exists():      # e.g. hust_capacity.npz is cached later in run_all.sh
+        frows.append({"file": f"data/processed/{name}", "status": "no existing copy"})
+        continue
     a, b = np.load(BOX / "data/processed" / name, allow_pickle=True), np.load(ROOT / "data/processed" / name, allow_pickle=True)
     diffs = []
     for k in b.files:
