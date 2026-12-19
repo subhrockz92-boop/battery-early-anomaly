@@ -775,7 +775,7 @@
  },
  {
   "macro": "nDetNotSig",
-  "text": "0",
+  "text": "1",
   "spec": {
    "derived": "n_det_not_sig",
    "fmt": "int"
@@ -784,7 +784,7 @@
  },
  {
   "macro": "pHolmMahalSixty",
-  "text": "0.026",
+  "text": "0.052",
   "spec": {
    "csv": "R00_v2",
    "field": "p_holm",
@@ -982,7 +982,7 @@
  },
  {
   "macro": "nTsSigWorse",
-  "text": "10",
+  "text": "9",
   "spec": {
    "derived": "n_ts_sig_worse",
    "fmt": "int"
