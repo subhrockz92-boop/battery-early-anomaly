@@ -62,7 +62,7 @@ def strip_spans(text, spans):
     return "".join(keep)
 
 
-DEC = re.compile(r"(?<![\w.])\d*\.\d+")
+DEC = re.compile(r"(?<![\w.])\d*\.\d+(?!\s*(?:pt|em|ex|in|cm|mm|bp)\b)")   # TeX lengths are layout, not results
 UNESC = re.compile(r"(?<!\\)%")          # comment start (an unescaped %)
 
 

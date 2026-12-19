@@ -8,10 +8,13 @@ Reused from the existing code (unchanged definitions):
 New here:
   labels(q)          batch-safe label for any quantile q (Eq. 1); split 'secondary_test' renamed 'validation'
   rho_within         within-batch Spearman rho with -life, averaged over batches (Eq. 3)
-  joint_bootstrap    2,000 resamples WITHIN each batch; every method is recomputed on the SAME resample.
-                     Returns each method's 95% percentile interval and, against a reference method,
-                     the paired difference's interval and two-sided bootstrap p-value
-                     p = min(1, 2 * min(P(d* <= 0), P(d* >= 0)))   (same formula as src/compare.py)
+  joint_bootstrap    resamples cells WITHIN each batch; every method is recomputed on the SAME resample.
+                     Returns each method's 95% percentile interval (first N_BOOT = 2,000 resamples) and,
+                     against a reference method, the paired difference's interval and two-sided bootstrap
+                     p = min(1, 2 * min(P(d* <= 0), P(d* >= 0)))  (same formula as src/compare.py)
+                     from N_BOOT_PAIRED = 20,000 resamples (authors' decision D10, 2026-12-19: 2,000
+                     resamples made borderline Holm decisions depend on the seed).
+  auc_within_matrix  batch-safe AUC of many scores at once (identical to auc_within, vectorised).
 All scores must be oriented so that higher = "more likely to die early".
 SEED = 2027 for every random step introduced by the revision.
 """
@@ -20,7 +23,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.stats import spearmanr
+from scipy.stats import rankdata, spearmanr
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
@@ -28,11 +31,12 @@ sys.path.insert(0, str(ROOT / "src"))
 from compare import auc_within, fast_auc, holm  # noqa: E402  (reuse, rule 6)
 
 SEED = 2027
-N_BOOT = 2000
+N_BOOT = 2000            # confidence intervals
+N_BOOT_PAIRED = 20000    # paired tests (D10)
 MIN_BATCH_CELLS = 5            # as src/evaluate.py: a batch needs >= 5 cells for a within-batch rho
 SPLIT_NAMES = {"train": "train", "test": "test", "secondary_test": "validation"}
 
-__all__ = ["SEED", "N_BOOT", "auc_within", "fast_auc", "holm", "labels", "rho_within", "auc_pooled",
+__all__ = ["SEED", "N_BOOT", "N_BOOT_PAIRED", "auc_within", "auc_within_matrix", "fast_auc", "holm", "labels", "rho_within", "auc_pooled",
            "joint_bootstrap", "ci", "paired_p"]
 
 
@@ -73,31 +77,55 @@ def paired_p(d):
     return float(min(1.0, 2 * min((d <= 0).mean(), (d >= 0).mean())))
 
 
-def joint_bootstrap(scores, y, batch, ref=None, metric=auc_within, n_boot=N_BOOT, seed=SEED):
+def auc_within_matrix(y, S, batch):
+    """Batch-safe AUC (Eq. 2) for every column of S (n cells x M scores). Same as auc_within, vectorised."""
+    S = np.asarray(S, float)
+    num, den = np.zeros(S.shape[1]), 0.0
+    for b in np.unique(batch):
+        m = batch == b
+        yb = y[m]
+        p = int(yb.sum())
+        n = len(yb) - p
+        if p == 0 or n == 0:
+            continue
+        r = rankdata(S[m], axis=0)
+        num += (r[yb == 1].sum(axis=0) - p * (p + 1) / 2)
+        den += p * n
+    return num / den if den else np.full(S.shape[1], np.nan)
+
+
+def pooled_matrix(y, S, batch=None):
+    return auc_within_matrix(y, S, np.zeros(len(y)))
+
+
+def joint_bootstrap(scores, y, batch, ref=None, metric=auc_within, n_boot=N_BOOT, n_boot_paired=N_BOOT_PAIRED,
+                    seed=SEED):
     """scores: dict name -> score array (same cells, same order as y and batch).
 
     Returns a DataFrame, one row per method, with columns
-      method, value, ci_low, ci_high                       (the metric and its 95% interval)
-      delta, delta_low, delta_high, p                      (only if ref is given: value(ref) - value(method),
-                                                            paired over the same resamples; NaN for ref itself)
+      method, value, ci_low, ci_high          the metric and its 95% interval (first n_boot resamples)
+      delta, delta_low, delta_high, p         only if ref is given: value(ref) - value(method), paired over the
+                                              same resamples (n_boot_paired of them); NaN for ref itself
     Cells are resampled with replacement inside each batch; all methods share each resample.
+    metric: auc_within (batch-safe AUC, vectorised), auc_pooled (ordinary AUC), or any f(y, s, batch).
     """
     names = list(scores)
     S = np.column_stack([np.asarray(scores[m], float) for m in names])
     y, batch = np.asarray(y), np.asarray(batch)
-    point = np.array([metric(y, S[:, j], batch) for j in range(len(names))])
+    fast = {auc_within: auc_within_matrix, auc_pooled: pooled_matrix}.get(metric)
+    f = fast or (lambda yy, SS, bb: np.array([metric(yy, SS[:, j], bb) for j in range(SS.shape[1])]))
+    point = f(y, S, batch)
+    total = max(n_boot, n_boot_paired if ref is not None else 0)
     groups = [np.flatnonzero(batch == b) for b in np.unique(batch)]
     rng = np.random.default_rng(seed)
-    boots = np.full((n_boot, len(names)), np.nan)
-    for i in range(n_boot):
+    boots = np.full((total, len(names)), np.nan)
+    for i in range(total):
         idx = np.concatenate([rng.choice(g, len(g), replace=True) for g in groups])
-        yi, bi = y[idx], batch[idx]
-        for j in range(len(names)):
-            boots[i, j] = metric(yi, S[idx, j], bi)
+        boots[i] = f(y[idx], S[idx], batch[idx])
     rows = []
     r = names.index(ref) if ref is not None else None
     for j, m in enumerate(names):
-        lo, hi = ci(boots[:, j])
+        lo, hi = ci(boots[:n_boot, j])
         row = {"method": m, "value": point[j], "ci_low": lo, "ci_high": hi}
         if r is not None and j != r:
             d = boots[:, r] - boots[:, j]

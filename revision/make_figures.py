@@ -198,6 +198,36 @@ def fig6(png=None):
     save(fig, "fig6_alarms", [C], png)
 
 
+# ------------------------------------------------------------------ E1 figure: original metric vs batch membership
+def fig_e1(png=None):
+    csv = "E1_confound"
+    df = load(csv)
+    ms = ["pca_drift", "dq_logvar", "holt[cap]", "logreg_SUPERVISED", "capacity_slope", "isolation_forest",
+          "lof", "mahalanobis"]
+    fig, ax = plt.subplots(figsize=(COL_W, 3.3))
+    ax.plot([0, 1], [0, 1], color=INK2, lw=0.6, zorder=0)
+    ax.text(0.97, 0.90, "$y = x$", color=INK2, ha="right", fontsize=8)
+    for m in ms:
+        t = df[(df.method == m) & (df.split == "test")]
+        x = t[t.metric == "auc_pooled_550"].set_index("N").value.dropna()
+        y = t[t.metric == "auc_batch2_membership"].set_index("N").value.dropna()
+        Ns = sorted(set(x.index) & set(y.index))
+        c, ls, mk = STYLE[m]
+        ax.plot(x.loc[Ns], y.loc[Ns], color=c, ls=ls, lw=0.8, zorder=2)
+        ax.scatter(x.loc[Ns[1:]], y.loc[Ns[1:]], color=c, marker=mk, s=16, zorder=3, label=names.method(m),
+                   edgecolors="white", linewidths=0.4)
+        ax.scatter(x.loc[Ns[:1]], y.loc[Ns[:1]], facecolors="white", edgecolors=c, marker=mk, s=16, lw=0.9, zorder=3)
+    b = df[(df.method == "batch2_indicator") & (df.split == "test")]
+    bx, by = b[b.metric == "auc_pooled_550"].value.iloc[0], b[b.metric == "auc_batch2_membership"].value.iloc[0]
+    ax.scatter([bx], [by], marker="*", s=60, color=INK, zorder=4, label="Batch-2 indicator")
+    ax.set(xlabel="Original AUC (lifetime < 550 cycles, test set)", ylabel="AUC for 'cell is in batch 2'",
+           xlim=(0.2, 1.0), ylim=(0.2, 1.03), aspect="equal")
+    ax.grid(axis="x", color=GRID, lw=0.5)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=2, handlelength=1.2, columnspacing=1.0,
+              labelspacing=0.4)
+    save(fig, "fig_e1_confound", [csv], png)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--png", help="also write PNG previews to this directory")
@@ -205,7 +235,7 @@ def main():
     if a.png:
         Path(a.png).mkdir(parents=True, exist_ok=True)
     setup()
-    for f in [fig2, fig3, fig4, fig5, fig6]:
+    for f in [fig2, fig3, fig4, fig5, fig6, fig_e1]:
         f(a.png)
 
 

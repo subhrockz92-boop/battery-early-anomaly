@@ -180,11 +180,43 @@ def table4(csv=SRC):
     _ = h1v
 
 
+# ------------------------------------------------------------------ E1: batch confound (R17)
+E1_METHODS = ["pca_drift", "dq_logvar", "capacity_slope", "isolation_forest", "lof", "mahalanobis",
+              "holt[cap]", "logreg_SUPERVISED", "batch2_indicator"]
+
+
+def table_e1(csv="E1_confound"):
+    t = Tab("table_e1_confound")
+    Ns = [10, 40, 100]
+    groups = [("auc_pooled_550", "test"), ("auc_batch2_membership", "test"), ("auc_batchsafe", "test"),
+              ("rho_within", "validation")]
+    rows = []
+    for m in E1_METHODS:
+        cells = [t.cell(R(csv, method=m, metric=g, split=s, N=N)) for g, s in groups for N in Ns]
+        rows.append(f"{names.method(m)} & " + " & ".join(cells) + " \\\\")
+    hdr = " & ".join(f"{N}" for _ in groups for N in Ns)
+    body = (
+        "\\begin{table*}[t]\n\\centering\n"
+        "\\caption{The batch confound. Test set: AUC for the original label (lifetime $<$ 550 cycles, all test cells "
+        "pooled), AUC of the same score for `cell is in batch 2', and the batch-safe AUC (Eq.~2). Validation set: "
+        "within-batch rank correlation with short life (Eq.~3). Columns: cycles used, $N$. "
+        "95\\% intervals for every value are in the supplementary CSV (\\texttt{E1\\_confound.csv}). "
+        "Our model is undefined at $N = 10$ (its drift is measured from cycle 10).}\n"
+        "\\label{tab:confound}\n\\footnotesize\n\\setlength{\\tabcolsep}{3.2pt}\n"
+        "\\begin{tabular}{l" + "ccc" * 4 + "}\n\\toprule\n"
+        "& \\multicolumn{3}{c}{Original AUC} & \\multicolumn{3}{c}{Batch-2 membership AUC} "
+        "& \\multicolumn{3}{c}{Batch-safe AUC} & \\multicolumn{3}{c}{Validation $\\rho$} \\\\\n"
+        "\\cmidrule(lr){2-4}\\cmidrule(lr){5-7}\\cmidrule(lr){8-10}\\cmidrule(lr){11-13}\n"
+        f"Method & {hdr} \\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table*}\n")
+    t.save(body)
+
+
 def main():
     table1()
     table2()
     table3()
     table4()
+    table_e1()
 
 
 if __name__ == "__main__":

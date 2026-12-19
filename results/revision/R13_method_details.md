@@ -41,12 +41,13 @@ scikit-learn 1.9.0, pandas 3.0.5 (Python 3.11.15).
 ### 1c. Data-quality observations made during this check (for the authors; nothing was changed)
 - Of the 12,400 cell-cycle curves (124 cells × cycles 1–100) on the 200-point grid, 2,345 have at least
   one point where Q decreases as V falls (4,994 of 2,467,600 point-steps). Most are tiny (< 1 mAh).
-- **Six curves in batch 1 at cycles 12–13 are corrupt** (values far outside 0–1.1 Ah):
-  b1c3 cycle 12 (max 41.4 Ah), b1c4 cycle 12 (max 43.9 Ah), b1c20 cycle 13 (−4.8 to 31.0 Ah),
-  b1c21 cycle 13 (−7.6 to 31.0 Ah), and b1c0 cycle 12 (min −0.17 Ah). They pass the `isfinite` /
-  length check, so they are kept.
-- Two of them, **b1c21 cycle 13 and b1c3 cycle 12, are training cells inside the PCA fit window
-  (cycles 11–100)**. Their drift norms are 380 and 344, against a median of 0.16 over the 3,690
+- **Six batch-1 curves are corrupt.** Rule: values outside −0.05…1.2 Ah, or a step of more than 0.1 Ah
+  inside one curve. They are b1c3 cycle 12 (max 41.4 Ah), b1c4 cycle 12 (max 43.9 Ah), b1c20 cycle 13
+  (−4.8 to 31.0 Ah), b1c21 cycle 13 (−7.6 to 31.0 Ah), b1c0 cycle 12 (min −0.17 Ah) and b1c36 cycle 73
+  (a 0.55 Ah step inside the curve). They pass the `isfinite` / length check, so they are kept.
+  (Correction 2026-12-19: the first version of this note said "six" but listed only five.)
+- Three of them (b1c21 cycle 13, b1c3 cycle 12, b1c36 cycle 73) belong to training cells inside the PCA fit window. **The first two, b1c21 cycle 13 and b1c3 cycle 12,
+  (cycles 11–100), dominate it.** Their drift norms are 380 and 344, against a median of 0.16 over the 3,690
   training curves, so **they account for 99.9 % of the total sum of squares the PCA sees**.
   Diagnostic only (not a change to the model): refitting the PCA without the 18 training curves with
   norm > 1 changes the explained-variance ratios from (95.9, 4.0, 0.0, 0.0, 0.0) % to
